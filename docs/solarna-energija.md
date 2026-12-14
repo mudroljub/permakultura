@@ -1,59 +1,36 @@
 # Solarna energija
 
-Sunce se na imanju može koristiti na tri načina, od najjeftinijeg ka najskupljem: **pasivno** (raspored i oblik zgrada, staklenik, sušenje), **toplotno** (zagrevanje vode i vazduha) i **električno** (fotonaponski paneli).
+Za voćnjak bez mreže koji treba samo da podigne vodu, kreni od **solarne pumpe sa regulatorom koja radi danju i puni rezervoar**. Ako potrošač može da radi samo kad ima dovoljno sunca, možeš izostaviti i bateriju i skladištenje vode. Na priključenom objektu računaj koliko dnevne potrošnje možeš da pokriješ malim mrežnim sistemom.
 
-## 1. Pasivno i toplotno korišćenje (najjeftinije)
+## Pasivno i toplotno korišćenje
 
-- **Orijentacija:** duža strana kućice, staklenika i šupe ka jugu (±30°). Prozori najviše na jugu, malo na severu.
-- **Staklenik ili plastenik uz južni zid** kućice: zimi greje, leti se zasenči ili otvori.
-- **Solarna sušara** za voće i bilje: drvena kutija sa crnim limom ispod providne ploče; vazduh se zagreva i prolazi kroz police sa voćem. Najkorisnija solarna stvar u voćnjaku.
-- **Solarni tuš:** crni rezervoar ili crevo na krovu, za leto dovoljno.
-- **Solarni kolektor za toplu vodu:** termosifonski sistem (rezervoar iznad kolektora, voda kruži sama, bez pumpe) je najjednostavniji; zimi se mora zaštititi od smrzavanja (prazni se ili koristi antifriz).
+- **Kućica i plastenik.** Pristup zimskom suncu i spoljna letnja zasena planiraju se zajedno. Plasteniku obezbedi provetravanje tokom toplih dana. [Toplotna zaštita kućice](kucica.md)
+- **Solarna sušara.** Tamni kolektor greje vazduh koji prolazi oko plodova. Za sušenje hrane koristi materijale prikladne za kontakt sa hranom i proverene uslove sušenja za konkretnu vrstu.
+- **Topla voda.** Termosifonski kolektor radi prirodnom cirkulacijom kada je rezervoar iznad kolektora. Pri izboru proveri zaštitu od mraza, pregrevanja i previsokog pritiska, kao i nosivost podloge.
 
-## 2. Struja iz panela: osnove
+## Procena proizvodnje
 
-- Panel daje jednosmernu struju (DC). Snaga na etiketi (Wp) važi za idealno sunce; u praksi u Srbiji 1 kWp panela daje okvirno **1.100–1.400 kWh godišnje** (proveri za svoju lokaciju u alatu [PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/)).
-- Leti dnevno oko 5–6 kWh po kWp, zimi 1–2 kWh.
-- Najbolji nagib za celu godinu je oko 30–35° ka jugu; istok–zapad daje manje ukupno, ali ravnomernije tokom dana.
-- Senka i na delu jednog panela obara proizvodnju celog niza; postavljaj na mesto bez senke od 9 do 16 h.
+U [PVGIS-u Evropske komisije](https://re.jrc.ec.europa.eu/pvg_tools/en/) unesi lokaciju, orijentaciju, nagib i snagu panela pa pogledaj **mesečnu** proizvodnju. Za navodnjavanje je bitan protok pumpe tokom sušnog perioda. Za električne potrošače proveri i kada rade tokom dana. Sati sa senkom od okolnog drveća i objekata i startni zahtevi motora utiču na ostvarivu proizvodnju i rad.
 
-## 3. Najjeftinije varijante: proizvodnja samo danju, bez baterija
+## Dnevne varijante bez baterije
 
-Baterija je obično najskuplji i najkraće trajan deo sistema. Bez nje struja postoji samo dok sija sunce, pa se potrošnja prilagođava suncu, a umesto baterije se skladišti **voda, toplota ili gotov proizvod**.
-
-### A. Panel direktno na potrošač (bez invertora, bez mreže)
-
-Najjednostavnije i najjeftinije za imanje bez struje.
-
-| Potrošač | Kako | Šta se skladišti umesto struje |
+| Potreba | Najjednostavniji sklop za poređenje | Šta proveriti pre kupovine |
 |---|---|---|
-| **Solarna pumpa za vodu** (DC, potapajuća ili površinska) | panel → regulator pumpe → pumpa | voda u rezervoaru na višem mestu; zaliva se gravitacijom i noću |
-| **Grejač vode** (DC grejač ili poseban MPPT regulator za grejač) | panel → regulator → grejač u bojleru | topla voda u dobro izolovanom bojleru |
-| **Ventilator** (sušara, staklenik, potkrovlje) | panel 12/24 V → DC ventilator | radi baš kad je najtoplije, bez regulatora |
-| **Električni pastir** | mali panel sa ugrađenom malom baterijom | |
+| Podizanje vode | PV paneli → regulator solarne pumpe → pumpa | krivu pumpe, ulazni napon regulatora, zaštitu od rada na suvo i zaustavljanje pri punom rezervoaru |
+| Provetravanje sušare ili plastenika | PV panel i ventilator predviđen za direktno solarno napajanje ili usklađeni regulator | start i dozvoljeni raspon napona, zasenu i rezervno pasivno provetravanje |
+| Topla voda | termosifonski kolektor ili namenski fotonaponski sistem za grejanje vode | kompletnu cenu, termostat, sigurnosne elemente i zimsku zaštitu |
+| Dnevna potrošnja priključenog objekta | paneli i mrežni invertor ili mali sistem sa mikroinvertorom | dnevni profil potrošnje, cenu montaže i uslove priključenja |
 
-Pumpa i rezervoar za vodu su za voćnjak najkorisnija kombinacija: sunce je jako upravo kad je suša i treba zalivati.
+### Primer za pumpu
 
-### B. Mrežni sistem bez baterije (ako postoji priključak na mrežu)
+Za prebacivanje **600 l dnevno** u rezervoar, ako pumpa u praksi radi četiri sata, prosečan potreban protok je **150 l/h**. Ako je visinska razlika 8 m između najnižeg radnog nivoa izvora i uliva u rezervoar, na tih 8 m dodaj gubitke u crevu, filteru i spojevima. Traži krivu i podatke o dnevnoj isporuci vode pri takvoj visini i očekivanom suncu. Maksimalni protok i maksimalna visina na etiketi opisuju različite radne tačke. [FAO, solarno navodnjavanje sa rezervoarom](https://www.fao.org/americas/news/news-detail/antiguan-farmers-trained/en) · [Izbor sistema za navodnjavanje](navodnjavanje/SISTEMI.md)
 
-Paneli + mrežni invertor: struja se troši u kući danju, a višak ide u mrežu. Kad nema sunca, struja dolazi iz mreže.
+### Kada postoji mreža
 
-- U Srbiji postoji status **kupac-proizvođač (prozjumer)**: proizvedeni višak se obračunava sa potrošnjom. Pravila i obračun se menjaju, pa proveri aktuelne uslove kod snabdevača i operatora distributivnog sistema (Elektrodistribucija Srbije) pre kupovine.
-- Mrežni invertor se sam isključi kad mreža nestane (zaštita radnika na vodu), pa **bez baterije ne radi u nestanku struje**.
-- Sistem mora da projektuje i priključi ovlašćeni izvođač; za priključenje je potrebna saglasnost distribucije.
+Standardni mrežni invertor se isključuje kad mreža nestane. I mali sistem sa mikroinvertorom planiraj prema postupku EDS-a za dato merno mesto. Pre kupovine traži od izvođača da potvrdi prihvatljiv način priključenja i opremu. U računici odvoj direktno potrošene kilovat-sate od viška predatog mreži i proveri stavke koje ostaju na računu. [Elektrodistribucija Srbije, postupak za domaćinstva](https://www.elektrodistribucija.rs/usluge/postupak-prikljucenja-na-dsee/postupak-sticanja-statusa-kupca-proizvodjaca/domacinstva_sa_direktnim_merenjem) · [EPS, obračun za domaćinstva](https://www.eps.rs/lat/Stranice/Kupci-Proizvodjaci/domacinstva-gs/pitanja-kp_LAT.aspx)
 
-### C. „Balkonski” mali sistem (1–2 panela sa mikroinvertorom)
+## Kako uporediti ponude
 
-Jeftin ulaz: 1–2 panela, mikroinvertor koji se uključuje u utičnicu, pokriva stalnu dnevnu potrošnju (frižider, pumpa, ruter). U nekim zemljama EU je pojednostavljeno dozvoljen; **u Srbiji proveri da li je dozvoljen bez prijave** pre ugradnje, jer neprijavljen priključak na mrežu može biti nezakonit i opasan.
-
-## 4. Kako uštedeti
-
-- Prvo smanji potrošnju (LED, frižider A klase, bojler sa termostatom), pa tek onda dimenzioniši panele.
-- Polovni paneli (posle 10–15 godina rade sa 80–90 % snage) su često znatno jeftiniji po vatu; proveri ih multimetrom na suncu.
-- Paneli na zemlji (drveni ram) jeftiniji su od krovne konstrukcije i lakši za čišćenje snega; ograđeni, da ih ne oštete životinje.
-- Paneli iznad staze ili nad kokošinjcem daju i hlad (agrivoltaika u malom).
-- Kablovi što kraći i dovoljno debeli: na 12 V gubici su veliki, za veće snage biraj 24 ili 48 V.
-
-## Bezbednost
-
-Ispravna jednosmerna struja iz niza panela može biti preko 300 V i ne gasi se sama. Za sve što se vezuje na mrežu ili ima napon iznad 60 V DC angažuj električara; koristi osigurače, prekidače za DC i uzemljenje rama.
+- Poredi cenu **celog ugrađenog sistema**: potrošač, paneli, regulator ili invertor, konstrukcija, kablovi, zaštita, eventualni rezervoar i montaža. Za pumpu uporedi litre po danu na stvarnoj visini dizanja. Za objekat uporedi koliko kWh godišnje trošiš dok ih paneli proizvode.
+- Polovne panele uporedi po ceni po izmerenoj snazi, stanju konektora i stakla, kompatibilnosti i garanciji. Samo merenje napona praznog hoda ne pokazuje snagu pod opterećenjem.
+- Neka električar dimenzioniše DC zaštitu, kablove, odvajanje i uzemljenje prema opremi. Kod montaže računaj opterećenje vetrom i snegom. Trošak baterije razmatraj kada je zaista potreban rad van sunčanih sati.

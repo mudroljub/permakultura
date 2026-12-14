@@ -20,20 +20,21 @@ Zemlja u voćnjaku se gradi odozgo, kao u šumi: lišće, malč i koren biljaka 
 | Pokošena trava | stalno dostupna | u tankim slojevima, inače truli bez vazduha |
 | Karton | guši travu | samo kao donji sloj, bez trake i sjajne boje |
 
-- Debljina 10–15 cm; obnavlja se jednom do dva puta godišnje.
+- Za sečku počni slojem od oko 5–8 cm. Sitnije i vlažne materijale dodaj tanje, a novi sloj tek kada se postojeći razloži ili se pojavi gola zemlja. [University of Minnesota Extension, malčiranje](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health)
 - Malč drži **10 cm od stabla**: inače kora truli, a miševi i voluharice glodaju stablo zaštićeni.
 - Sveža sečka na površini ne „krade” azot korenu; to se dešava tek ako se umeša u zemlju.
+
+![Presek malča od sečke sa odmakom od stabla i vidljivim korenovim vratom](slike/malc-oko-stabla.svg)
 
 ## Kompost
 
 - Odnos „zelenog” (sveža trava, ostaci povrća, stajnjak) i „smeđeg” (slama, lišće, karton, sečka) otprilike 1 : 2 do 1 : 3 po zapremini.
 - Vlažno kao isceđen sunđer; prevrtanje ubrzava proces, ali nije obavezno.
-- Za voćnjak je bolji kompost bogat drvenastim materijalom (gljive), a stajnjak ostaviti za povrće.
+- Za voćnjak koristi zreo kompost. Kod komposta od stajnjaka u ukupnu prihranu uračunaj hraniva iz komposta, posebno fosfor.
 
 ## Prihrana iz sopstvenih biljaka
 
-- **Gavez (Symphytum):** seče se 3–4 puta godišnje i baca pod krošnju; listovi su bogati kalijumom. Od lišća se pravi i tečno đubrivo (potopiti u vodu 3–4 nedelje, razblažiti 1 : 10). Sadi se sterilna sorta 'Bocking 14', jer se obični gavez širi semenom.
-- **Kopriva:** tečno đubrivo bogato azotom (isti postupak), za mlade voćke u proleće.
+- **Gavez i kopriva:** otkos može da posluži kao površinski malč ili sastojak komposta. Sorte gaveza koje se ne šire semenom i dalje mogu da se umnože iz delova korena. Za utvrđeni nedostatak hraniva prati nalaz analize.
 - **Azotofiksatori:** detelina, lucerka, grahorica, kao i grmovi i drveće (vidi [nize-kulture.md](nize-kulture.md)). Kad se seku, deo korena odumire i pušta azot.
 - **Pepeo od drveta:** kalijum i kreč, samo na kiselom zemljištu i u maloj količini.
 
@@ -47,7 +48,9 @@ Zemlja u voćnjaku se gradi odozgo, kao u šumi: lišće, malč i koren biljaka 
 
 ## Kako znaš da ide na bolje
 
-- Više glista u jednoj lopati zemlje (10+ je dobro).
+- Uporedi mrvičastu strukturu i prisustvo glista na istim mestima i pri sličnoj vlažnosti tla.
 - Zemlja se mrvi u grudvice, miriše na šumu.
 - Voda posle kiše brže upije, a manje stoji.
 - Humus u analizi raste (sporo: desetinke procenta godišnje). Analizu ponavljaj na 3–4 godine.
+
+Za praćenje ponavljaj uzorkovanje istih zona u isto doba godine i na istoj dubini. Beleži malčiranje, dodata hraniva, zadržavanje vode i porast mladih stabala.

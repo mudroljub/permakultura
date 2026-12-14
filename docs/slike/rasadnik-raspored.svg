@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 440" role="img" aria-labelledby="title desc">
+<title id="title">Raspored rasadnika</title>
+<desc id="desc">Na severu su matičnjak i matične biljke, u sredini redovi školice, a dalje leje za setvu i reznice, zasena i radna zona.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#216b94"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#49784e"/></marker>
+</defs>
+<rect width="820" height="440" rx="20" fill="#faf9f3"/>
+<g font-family="system-ui, sans-serif">
+<text x="30" y="45" fill="#20382d" font-size="27" font-weight="700" text-anchor="start">Raspored rasadnika</text>
+<rect x="128" y="79" width="565" height="307" rx="8" fill="#f1eadc" />
+<rect x="144" y="94" width="529" height="35" rx="8" fill="#e2edd8" />
+<rect x="144" y="139" width="529" height="35" rx="8" fill="#e2edd8" />
+<text x="159" y="118" fill="#20382d" font-size="20" font-weight="700" text-anchor="start">Matičnjak klonskih podloga</text>
+<text x="159" y="163" fill="#20382d" font-size="20" font-weight="700" text-anchor="start">Matične biljke</text>
+<rect x="144" y="184" width="529" height="98" rx="8" fill="#d9edf5" />
+<path d="M165 203H477" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 11"/><path d="M165 222H477" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 11"/><path d="M165 241H477" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 11"/><path d="M165 260H477" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 11"/>
+<text x="494" y="240" fill="#20382d" font-size="20" font-weight="700" text-anchor="start">Školica</text>
+<rect x="144" y="294" width="166" height="42" rx="8" fill="#e8d7b8" />
+<rect x="319" y="294" width="197" height="42" rx="8" fill="#e8d7b8" />
+<rect x="525" y="294" width="148" height="42" rx="8" fill="#e2edd8" />
+<text x="227" y="321" fill="#20382d" font-size="20" font-weight="400" text-anchor="middle">Setva</text>
+<text x="417" y="321" fill="#20382d" font-size="20" font-weight="400" text-anchor="middle">Reznice</text>
+<text x="599" y="321" fill="#20382d" font-size="20" font-weight="400" text-anchor="middle">Zasena</text>
+<text x="147" y="368" fill="#20382d" font-size="18" font-weight="400" text-anchor="start">Radna zona · sanduci, saksije i kompost</text>
+<path d="M732 145V94" fill="none" stroke="#49784e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="733" y="168" fill="#20382d" font-size="16" font-weight="400" text-anchor="middle">Sever</text>
+<text x="145" y="417" fill="#465d52" font-size="16" font-weight="400" text-anchor="start">Šematski prikaz za oko 150 m²</text>
+</g>
+</svg>

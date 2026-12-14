@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" role="img" aria-labelledby="title desc">
+<title id="title">Malč oko mladog stabla</title>
+<desc id="desc">Prsten malča sa dve strane voćke. Korenov vrat je vidljiv, a sečka je odmaknuta od kore.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#216b94"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#49784e"/></marker>
+</defs>
+<rect width="820" height="320" rx="20" fill="#faf9f3"/>
+<g font-family="system-ui, sans-serif">
+<text x="30" y="45" fill="#20382d" font-size="27" font-weight="700" text-anchor="start">Malč oko mladog stabla</text>
+<path d="M35 202 H785 V282 H35 Z" fill="#e8d7b8" />
+<path d="M35 202H785" fill="none" stroke="#9c6139" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M70 202 Q89 181 111 180 H324 L356 190 V202Z" fill="#9c6139" />
+<path d="M464 202 V190 L493 180 H709 Q737 182 750 202Z" fill="#9c6139" />
+<path d="M410 91V172 Q409 192 390 202L370 209 M410 172 Q412 193 432 202L452 209" fill="none" stroke="#9c6139" stroke-linecap="round" stroke-linejoin="round" stroke-width="7"/>
+<path d="M398 198 Q355 229 309 239 M423 199 Q455 220 507 235" fill="none" stroke="#9c6139" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="65" y="130" fill="#20382d" font-size="20" font-weight="400" text-anchor="start">Oko 5–8 cm sečke</text>
+<path d="M177 140v33" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="714" y="125" fill="#20382d" font-size="20" font-weight="400" text-anchor="end">Vidljiv korenov vrat</text>
+<path d="M557 132l-117 56" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M356 257L395 257" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M351 262l10 -10" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M390 262l10 -10" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="375" y="280" fill="#20382d" font-size="16" font-weight="400" text-anchor="middle">oko 10 cm do kore</text>
+</g>
+</svg>

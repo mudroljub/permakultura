@@ -1,68 +1,43 @@
 # Kućica sa dobrom toplotnom zaštitom za zimu i leto
 
-Dobra kućica zimi gubi malo toplote, a leti sporo prima toplotu spolja. Za to su važni **oblik i položaj, debela izolacija bez prekida, zaptivenost i masa unutra**, ovim redom; materijali su tek na kraju.
+Za stalno ili često grejanu kućicu prvo nacrtaj kompaktan, izolovan i zaptiven omotač. Za letnji komfor u isto vreme planiraj **spoljnu zasenu, provetravanje i zaštitu od vlage**. Ako je kućica povremeno grejana, računaj i koliko brzo treba da se zagreje po dolasku.
 
-## 1. Oblik i položaj
+## Položaj i letnje pregrevanje
 
-- **Kompaktan oblik:** što bliže kocki ili kvadru, bez izbočina, erkera i lomova krova. Svaki ugao i izbočina povećavaju površinu kroz koju beži toplota i prave toplotne mostove.
-- **Južna orijentacija:** veći prozori na jugu (zimi greju), mali na severu, što manje na zapadu (leti pregrevaju popodne).
-- **Strehe na jugu:** prepust krova koji leti, kad je sunce visoko, zasenčuje prozore, a zimi propušta nisko sunce. Okvirno: dubina strehe oko 0,4 × visine prozora od donje ivice do strehe.
-- **Ukopavanje u padinu** (severni zid u zemlji): zemlja ublažava i zimu i leto.
-- **Listopadno drveće i loza** na jugu i zapadu: leti hlad, zimi sunce.
+- Na skici ucrtaj sunce i senke leti i zimi. Južno staklo može doprineti grejanju zimi uz dimenzionisanu strehu ili podesivu spoljnu zasenu. Na istoku i zapadu nisko sunce lakše prolazi ispod strehe, pa pomažu spoljne škure, roletne ili vertikalna zasena.
+- Za prozore uporedi **Uw celog prozora** i **g-vrednost stakla** (udeo Sunčeve energije koji prolazi). Uračunaj veličinu prozora, orijentaciju i montažu uz kontinuitet izolacije i zaptivanja. [DOE, osobine prozora](https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights)
+- Toplotna masa unutar izolacije ublažava dnevne oscilacije. Leti joj koristi noćno provetravanje kada je napolju hladnije. Pri povremenim zimskim dolascima masivna kućica sporije dostiže željenu temperaturu.
 
-## 2. Izolacija
+## Poređenje materijala i tehnika
 
-Cilj za malu, jeftinu, a toplu kućicu: koeficijent prolaza toplote **U ≈ 0,15–0,2 W/m²K** za zidove i ≈ **0,1–0,15** za krov (približno pasivna kuća). To znači okvirno 30–40 cm izolacije u zidovima i 40 cm u krovu.
+| Sklop | Gde ga vredi razmotriti | Šta proveriti u ponudi |
+|---|---|---|
+| Zidan zid sa kontinualnom spoljnom izolacijom | Poznata izvedba i masa unutar omotača | Sistem fasade, spoj s temeljem i krovom, detalje oko prozora |
+| Drveni skelet sa mineralnom vunom ili upuvanom celulozom | Laka konstrukcija i brzo zagrevanje prostora | Sloj preko stubova, gustinu ugradnje prema specifikaciji, zaptivanje i mogućnost sušenja zida |
+| Drvena vlakna kao dopunski sloj | Spolja preko skeleta ili kao deo projektovanog krova | Deklarisanu provodljivost, sistem zaštite od kiše i požara i cenu ugradnje |
+| Bale slame sa odgovarajućim malterom | Kada su dostupne suve bale, prostor za deblji zid i iskusan izvođač | Skladištenje i kontrolu vlage, odvajanje bala od tla, detalje oko otvora, nosivost i požarnu otpornost sklopa |
+| Konoplja-kreč kao ispuna | Kada ima dovoljno prostora za deblji sklop i vremena za sušenje | Nosivu konstrukciju, deklarisane osobine i redosled izvođenja |
+| Izolacija poda ili sokle otporna na vlagu i pritisak | Temeljna ploča, sokla i elementi u dodiru sa tlom | Deklarisanu čvrstoću, ponašanje u vodi, kontinuitet hidroizolacije i odvodnjavanje |
 
-**Leto je važno koliko i zima:** materijal mora ne samo da slabo provodi toplotu, nego i da je sporo propušta (fazni pomak, poželjno 10–12 h), da podnevna vrelina stigne unutra tek noću, kada se može izvetriti. Za to su dobri teži, vlaknasti materijali.
+Poredi **istu ciljnu U-vrednost celog sklopa**. Za orijentaciju, sloj izolacije od 20 cm sa deklarisanim λ = 0,040 W/(m·K) daje toplotni otpor R = 0,20 / 0,040 = **5 m²K/W**. Rezultat za zid zavisi i od ostalih slojeva, stubova i spojeva. Za cenu traži ponude po m² završenog sklopa, sa oblogama, trakama, radom i obradom spojeva. Projektant proverava zahteve prema nameni i vrsti objekta. [MGSI, pravilnik o energetskoj efikasnosti zgrada](https://www.mgsi.gov.rs/cir/dokumenti/pravilnik-o-energetskoj-efikasnosti-zgrada)
 
-| Materijal | Zima | Leto (fazni pomak) | Cena / napomena |
-|---|---|---|---|
-| **Bale slame** (zid ~45–50 cm, omalterisan blatom i krečom) | odlična | odlična | najjeftinije ako je slama lokalna; traži suv temelj i dobru strehu |
-| **Drvena vlakna** (ploče, upuvavanje) | odlična | odlična | skuplje; diše, dobro za krov |
-| **Celuloza** (upuvana reciklirana hartija) | odlična | vrlo dobra | povoljna; za drvene okvirne zidove i krov |
-| **Konoplja-kreč (hempcrete)** | dobra (traži veću debljinu) | vrlo dobra | sporo se suši; reguliše vlagu |
-| **Mineralna (kamena) vuna** | odlična | srednja | povoljna, negoriva |
-| **Stiropor / XPS** | odlična | slaba | jeftin; XPS dobar ispod temeljne ploče i za podzemne zidove, ne diše |
-| **Ovčja vuna** | dobra | srednja | lokalna, traži zaštitu od moljaca |
+## Spojevi, vlaga i ventilacija
 
-Najisplativija prirodna kombinacija: **drveni skelet ili bale slame + celuloza ili drvena vlakna u krovu + XPS ili pena-staklo šljunak ispod poda + malter od blata i kreča**.
+- Na preseku prati izolaciju oko celog prostora, posebno kod temelja, strehe, prozora i prodora instalacija. Kod tavana koji se ne greje, izolovanje i zaptivanje plafona često nudi jednostavniju izvedbu. [DOE, izolacija i zaptivanje](https://www.energy.gov/cmei/buildings/articles/energy-efficient-home-improvement-credit-insulation-and-air-sealing)
+- Ucrtaj neprekinut zaptivni sloj i odredi gde i kako sklop može da se suši. Položaj parne kočnice zavisi od klime, materijala i načina korišćenja. Za zid u zemlji reši hidroizolaciju i odvodnjavanje kao deo projekta. [DOE, kontrola prolaska vodene pare](https://bsesc.energy.gov/energy-basics/vapor-barriers)
+- Predvidi dovod i odvod vazduha, posebno za tuširanje i kuvanje. Za često korišćen objekat uporedi mehaničku ventilaciju sa povratom toplote i jednostavniji sistem prema realnim potrebama. Grejanje dimenzioniši prema gubicima objekta. Ako razmatraš peć, obuhvati projektovan dovod vazduha za sagorevanje, dimnjak i detektor ugljen-monoksida. [CPSC, ugljen-monoksid u objektima](https://www.cpsc.gov/safety-education/safety-guides/carbon-monoxide/carbon-monoxide-fact-sheet)
 
-## 3. Bez toplotnih mostova i promaje
+## Pre naručivanja
 
-- Izolacija neprekinuta oko cele kuće: zid prelazi u krov i u pod bez rupe. Najčešći propusti su spoj zida i temelja, oko prozora i na mestu gde krovne grede izlaze napolje.
-- **Zaptivenost:** unutrašnji sloj koji ne propušta vazduh (malter, OSB sa trakom na spojevima ili parna kočnica). Promaja kroz pukotine može izgubiti više toplote nego sama izolacija.
-- Kad je kuća zaptivena, potrebno je **kontrolisano provetravanje**; za malu kućicu dovoljan je mali rekuperator (provetravanje koje vraća toplotu) ili disciplinovano kratko provetravanje.
-- **Unutra paronepropusnije, spolja propusnije** (npr. unutra glina ili OSB, spolja drvena vlakna i kreč): vlaga iz kuće ne kondenzuje u zidu.
+1. U opštini proveri namenu parcele, dozvoljenu vrstu objekta i potreban postupak.
+2. Zapiši površinu, godišnje doba korišćenja, željenu temperaturu i raspoloživu struju.
+3. Traži dve ponude za isti obim. U obe traži presek temelja, zida i krova, U-vrednosti, detalje oko otvora i način letnje zasene.
+4. Pre zatvaranja slojeva proveri spojeve izolacije, zaptivanje i zaštitu od padavina. Za ukopan ili zeleni krov posebno proveri statiku, hidroizolaciju i odvodnjavanje.
 
-## 4. Prozori i vrata
+Za ostavu ukopanu u padinu, sa zemljanim pokrivačem preko krova, pogledaj [vodič za hobitsku kuću u voćnjaku](hobitska-kuca.md).
 
-- Troslojno staklo (U prozora ≈ 0,8 W/m²K ili manje) na severu, istoku i zapadu; na jugu bar dvoslojno niskoemisiono, bolje troslojno.
-- Prozor ugrađen u ravan izolacije, ne u ravan spoljnog zida, i dihtovan trakama.
-- Spoljne roletne ili škure na istoku i zapadu: zaštita od leta je mnogo bolja spolja nego zavesom unutra.
+## Dalje čitanje
 
-## 5. Masa unutra (za leto i za ravnomernu toplotu)
-
-Teški materijali **unutar izolacije** (pod od opeke ili kamena, zid od nepečene cigle, debeo glineni malter, peć od opeke) upijaju višak toplote danju i vraćaju je noću. Leti, uz noćno provetravanje (prozori otvoreni noću, zatvoreni danju), kuća ostaje sveža bez klime.
-
-## 6. Krov i pod
-
-- Krov je najveće mesto gubitka zimi i dobitka leti: najviše izolacije ide tu.
-- Svetla boja krova ili **ozelenjeni krov** smanjuje letnje pregrevanje; ventilisan sloj ispod krovnog pokrivača odnosi toplotu.
-- Pod: temeljna ploča izolovana odozdo (XPS ili šljunak od pena-stakla) ili podignut drveni pod izolovan celulozom, sa zaštitom od glodara (sitna žičana mreža).
-
-## 7. Grejanje i hlađenje
-
-- Dobro izolovana kućica od 20–30 m² zimi se greje malom pećicom na drva ili peletu, ili malom toplotnom pumpom vazduh-vazduh (koja leti hladi i može raditi na solarnu struju, vidi [solarna-energija.md](solarna-energija.md)).
-- Masovna peć (peć od opeke koja se loži kratko i jako, a greje ceo dan) se dobro slaže sa ovim tipom kuće.
-
-## Pre gradnje
-
-Proveri propise o gradnji na poljoprivrednom zemljištu u svojoj opštini (namena zemljišta, da li je potrebna dozvola ili prijava radova za pomoćni objekat). Za zidove od bala slame i druge prirodne tehnike pomaže kurs ili radionica: detalji (temelj, streha, malter) odlučuju koliko će kuća trajati.
-
-## Izvori
-
-- Passive House Institute (passivehouse.com) – načela pasivne kuće.
-- Chris Magwood: *Making Better Buildings* – poređenje prirodnih i klasičnih materijala.
-- Barbara Jones: *Building with Straw Bales* – gradnja balama slame.
-- Gernot Minke: *Building with Earth* – blato i glina u gradnji.
+- Chris Magwood, *Making Better Buildings*.
+- Barbara Jones, *Building with Straw Bales*.
+- Gernot Minke, *Building with Earth*.

@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 345" role="img" aria-labelledby="title desc">
+<title id="title">Propustan vetrobran</title>
+<desc id="desc">Vetar nailazi sa leve strane na mešoviti pojas drveća i žbunja. Deo vazduha prolazi kroz pojas, a voćke su iza njega.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#216b94"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#49784e"/></marker>
+</defs>
+<rect width="820" height="345" rx="20" fill="#faf9f3"/>
+<g font-family="system-ui, sans-serif">
+<text x="30" y="45" fill="#20382d" font-size="27" font-weight="700" text-anchor="start">Propustan vetrobran</text>
+<rect x="35" y="269" width="750" height="32" rx="8" fill="#e2edd8" />
+<path d="M36 268H784" fill="none" stroke="#49784e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<g transform="translate(263 268) scale(1.36)"><path d="M0 0 V-55 M0 -27 l-16 -14 M0 -22 l18 -22" fill="none" stroke="#9c6139" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-15" cy="-55" r="17" fill="#88ad72" /><circle cx="15" cy="-54" r="18" fill="#88ad72" /><circle cx="0" cy="-67" r="22" fill="#49784e" /></g>
+<g transform="translate(312 268) scale(1.72)"><path d="M0 0 V-55 M0 -27 l-16 -14 M0 -22 l18 -22" fill="none" stroke="#9c6139" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-15" cy="-55" r="17" fill="#88ad72" /><circle cx="15" cy="-54" r="18" fill="#88ad72" /><circle cx="0" cy="-67" r="22" fill="#49784e" /></g>
+<g transform="translate(365 268) scale(1.42)"><path d="M0 0 V-55 M0 -27 l-16 -14 M0 -22 l18 -22" fill="none" stroke="#9c6139" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-15" cy="-55" r="17" fill="#88ad72" /><circle cx="15" cy="-54" r="18" fill="#88ad72" /><circle cx="0" cy="-67" r="22" fill="#49784e" /></g>
+<g transform="translate(542 268) scale(0.63)"><path d="M0 0 V-55 M0 -27 l-16 -14 M0 -22 l18 -22" fill="none" stroke="#9c6139" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-15" cy="-55" r="17" fill="#88ad72" /><circle cx="15" cy="-54" r="18" fill="#88ad72" /><circle cx="0" cy="-67" r="22" fill="#49784e" /></g>
+<g transform="translate(626 268) scale(0.71)"><path d="M0 0 V-55 M0 -27 l-16 -14 M0 -22 l18 -22" fill="none" stroke="#9c6139" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-15" cy="-55" r="17" fill="#88ad72" /><circle cx="15" cy="-54" r="18" fill="#88ad72" /><circle cx="0" cy="-67" r="22" fill="#49784e" /></g>
+<g transform="translate(712 268) scale(0.63)"><path d="M0 0 V-55 M0 -27 l-16 -14 M0 -22 l18 -22" fill="none" stroke="#9c6139" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><circle cx="-15" cy="-55" r="17" fill="#88ad72" /><circle cx="15" cy="-54" r="18" fill="#88ad72" /><circle cx="0" cy="-67" r="22" fill="#49784e" /></g>
+<circle cx="221" cy="252" r="18" fill="#88ad72" />
+<circle cx="402" cy="249" r="20" fill="#88ad72" />
+<path d="M44 143H195" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M44 184H195" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M44 225H190" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M208 198C300 176 358 182 410 191S479 205 515 205" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M209 133C280 84 400 93 478 151" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<text x="45" y="118" fill="#20382d" font-size="18" font-weight="700" text-anchor="start">Dominantan vetar</text>
+<text x="322" y="325" fill="#20382d" font-size="18" font-weight="400" text-anchor="middle">Propustan pojas</text>
+<text x="634" y="325" fill="#20382d" font-size="18" font-weight="400" text-anchor="middle">Voćnjak niz vetar</text>
+</g>
+</svg>

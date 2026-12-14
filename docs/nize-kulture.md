@@ -6,11 +6,11 @@ U permakulturi voćka ne stoji sama u travi, nego u **gildi**: zajednici biljaka
 
 | Uloga | Šta radi | Primeri za naše podneblje |
 |---|---|---|
-| Azotofiksatori | preko bakterija na korenu vezuju azot iz vazduha | bela i crvena detelina, lucerka, grahorica, lupina, grašak, pasulj; grmovi: gumi (Elaeagnus multiflora), čičimak (Hippophae, traži i mušku biljku), amorfa; drveće: bagrem, crna jova (vlažna mesta), gledičija |
+| Azotofiksatori | preko mikroorganizama na korenu vezuju azot iz vazduha; deo azota postaje dostupan razlaganjem biljne mase | bela i crvena detelina, grahorica, lucerka na prikladnom tlu |
 | Malčeri (seci i baci) | daju mnogo lisne mase za malč | gavez 'Bocking 14', rabarbara, artičoka, čičak |
-| Akumulatori | dubokim korenom iznose hranljive materije | gavez, maslačak, hajdučka trava, cikorija, štavelj |
+| Duboko ukorenjene biljke | obezbeđuju pokrov i daju biomasu za košenje | cikorija, hajdučka trava |
 | Privlače korisne insekte | hrane oprašivače i predatore štetočina (bubamare, osolike muve, osice) | hajdučka trava, mirođija, komorač, morač, facelija, boražina, neven, kim, dragoljub |
-| Odbijaju štetočine | jak miris zbunjuje insekte, neki štite od voluharica | beli luk, vlašac, luk, kadifica, pelin (pazi, potiskuje susede), lavanda, tansi (vratić) |
+| Začinsko i jestivo bilje | daje dodatni prinos i cvet ako se ostavi da procveta | vlašac, mirođija, majčina dušica |
 | Potiskivači trave | gust pokrivač ili lukovice u krugu oko stabla da trava ne ulazi | narcisi i lukovi u prstenu po ivici krošnje, beli luk, gavez, jagode, zimzelen |
 | Prizemni pokrivači | čuvaju vlagu, guše korov | jagode, šumske jagode, majčina dušica, detelina, puzava nana (kontrolisati) |
 
@@ -26,8 +26,8 @@ U permakulturi voćka ne stoji sama u travi, nego u **gildi**: zajednici biljaka
 ```
 
 - Gavez i lukovice na **ivici krošnje** (tamo su upijajući koreni i tamo se baca malč).
-- Uz stablo (prvih 50 cm) samo malč i niski pokrivač, da ne bude vlage i skrovišta za glodare.
-- Jedan azotofiksirajući grm na 2–3 voćke; seče se svake godine i granje ostaje kao malč.
+- Uz mlado stablo ostavi pojas bez živog pokrivača, sa malčem odmaknutim od kore i vidljivim korenovim vratom. Biljke sa skice probaj van tog pojasa. [University of Minnesota Extension, uspostavljanje mladih stabala](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-newly-planted-trees-and-shrubs)
+- Posmatraj skicu kao izbor biljaka za probu. Zaštitu od voluharica, praćenje štetočina i prihranu planiraj zasebno, prema stanju voćke.
 
 ## Između redova
 
@@ -51,3 +51,7 @@ U permakulturi voćka ne stoji sama u travi, nego u **gildi**: zajednici biljaka
 - Gavez: proleće ili jesen, deljenjem korena.
 - Detelina i cvetne smeše: rano proleće ili krajem leta.
 - Grmovi: kad i voćke, tokom mirovanja (novembar–mart).
+
+## Probna sadnja između redova
+
+Na sunčanom, suvom delu probaj cvetnu traku sa hajdučkom travom i majčinom dušicom. Na svežijem delu u polusenci probaj šumske jagode van pojasa mladih voćaka. Travni međured sa detelinom se može kositi u smenama tako da uvek ostane deo u cvetu. Na maloj probnoj površini meri potrošnju vode, porast sadnica i vreme košenja pre nego što proširiš sadnju.

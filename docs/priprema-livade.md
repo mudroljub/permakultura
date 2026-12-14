@@ -14,7 +14,7 @@ Cilj nije „čista” zemlja, nego zemlja bez busena u pojasu sadnje, rastresit
 
 ## 1. Analiza zemljišta
 
-Uzmi 10–15 poduzoraka sa dubine 0–30 cm sa cele parcele (cik-cak), promešaj u jedan uzorak i odnesi u poljoprivrednu laboratoriju (u Srbiji: poljoprivredne stručne službe i instituti). Traži: pH, humus, fosfor, kalijum, kreč (CaCO₃), a po mogućnosti i teksturu.
+Na karti razdvoji delove parcele po nagibu, tipu zemlje i prethodnom korišćenju. Sa svakog ujednačenog dela uzmi više poduzoraka u cik-cak hodu i napravi odvojene zbirne uzorke za **0–30 cm i 30–60 cm**. Sa laboratorijom dogovori broj poduzoraka i parametre. Korisni su pH, humus, pristupačni fosfor i kalijum, CaCO₃ i tekstura. [PSSS, agrohemijska analiza zemljišta](https://www.psss.rs/forums/topic/agrohemijska-analiza-zemljista/)
 
 Većini voća odgovara pH 6–7. Kiselo zemljište (ispod 5,5) se kreči jesen pre sadnje, prema preporuci laboratorije. Na alkalnom zemljištu (preko 7,5, mnogo kreča) biraj otporne podloge i ne kreči.
 
@@ -23,7 +23,7 @@ Većini voća odgovara pH 6–7. Kiselo zemljište (ispod 5,5) se kreči jesen p
 Test lopatom: iskopaj rupu 40 cm i pogledaj da li ima tvrdog sloja (taban pluga) i dokle idu koreni trave. Ako je sloj zbijen:
 
 - mehanički: jedan prolaz podrivača (ne pluga) po pravcu redova, kada je zemlja suva;
-- biološki: godinu dana pre sadnje posej biljke dubokog korena (rotkva krmna ili daikon, lucerka, suncokret), koje probijaju zbijeni sloj.
+- biološki: godinu dana pre sadnje posej biljke dubokog korena (rotkva krmna ili daikon, lucerka, suncokret), koje mogu postepeno poboljšati strukturu. Pre sadnje proveri dokle im je stigao koren.
 
 ## 3. Uklanjanje busena u pojasu sadnje
 
@@ -40,12 +40,16 @@ Višegodišnji korovi (pirevina, palamida, ambrozija) traže upornost: duži per
 
 ## 4. Popravka zemlje pre sadnje
 
-- Kompost ili dobro zgoreli stajnjak raširi po pojasu, 3–5 cm, **ne** u dno sadne jame (svež stajnjak u jami pali koren).
+- Zreo kompost ili zgoreli stajnjak rasporedi površinski po pojasu u količini usklađenoj sa analizom tla i sadržajem hraniva. Sadnu jamu zatrpaj zemljom sa mesta sadnje.
 - Ako analiza pokaže nizak fosfor ili kalijum, dodaj prirodna đubriva (koštano brašno, pepeo od drveta – samo na kiselom zemljištu) po preporuci laboratorije.
-- Na vrlo peskovitom ili vrlo glinastom zemljištu najviše pomaže organska materija; pesak u glinu ne pomaže (pravi beton).
+- Organska materija može poboljšati strukturu površinskog sloja. Ako voda dugo stoji u teškom tlu, proveri drenažu i uskladi izbor mesta i podloge pre sadnje.
 
 ## 5. Posle pripreme
 
 - Obeleži mesta za sadnju kočićima prema planu.
 - Između redova trava se kosi i pokošena baca u pojas redova kao malč („kosi i baci”).
 - Mesta za gildu oko svake voćke ostaju pod malčem, spremna za [niže kulture](nize-kulture.md).
+
+## Proba pre veće sadnje
+
+Obeleži prvi red, pokosi međured i isprobaj jedan način suzbijanja busena. Posle jače kiše proveri gde se voda zadržava, a u sušnom periodu isprobaj zalivanje na kraju reda. Pre proširenja proveri da ima mesta za odrasle krošnje, oprašivače, košenje i održavanje razvoda. [Penn State Extension, planiranje i sadnja voćnjaka](https://extension.psu.edu/beginning-grower-planning-and-planting-an-orchard)

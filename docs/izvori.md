@@ -37,10 +37,18 @@
 
 ## Lokalni podaci (Srbija)
 
-- Republički hidrometeorološki zavod (RHMZ Srbije) – mesečne padavine i datumi mrazeva za najbližu stanicu.
+- [RHMZ, klimatologija](https://www.hidmet.gov.rs/latin/meteorologija/klimatologija.php) i [meteorološki godišnjaci](https://www.hidmet.gov.rs/ciril/meteorologija/klimatologija_godisnjaci.php) – padavine i temperature po stanicama.
 - Poljoprivredne stručne službe (PSS) u okrugu – analiza zemljišta i lokalne preporuke za sorte.
 - Institut za voćarstvo Čačak – sorte i podloge za naše podneblje.
 
 ## Napomena o pouzdanosti
 
 Mnoge preporuke o gildama potiču iz prakse i blogova, ne iz istraživanja; uloge biljaka (npr. „odbija štetočine”) su delom iskustvene. Brojke u ovim dokumentima (razmaci, količine vode) su okvirne i treba ih proveriti sa lokalnom stručnom službom i sopstvenim posmatranjem.
+
+## Projektovanje i tehničke provere
+
+- [PSSS, agrohemijska analiza zemljišta](https://www.psss.rs/forums/topic/agrohemijska-analiza-zemljista/) i [Penn State Extension, planiranje i sadnja voćnjaka](https://extension.psu.edu/beginning-grower-planning-and-planting-an-orchard).
+- [FAO, skupljanje kišnice sa krova](https://www.fao.org/family-farming/detail/en/c/1619225/) i [FAO, sistem kap po kap](https://www.fao.org/4/s8684e/s8684e07.htm).
+- [USDA, projektovanje gustine vetrobrana](https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an36w03.pdf) i [RHS, kruškina rđa](https://www.rhs.org.uk/disease/pear-rust).
+- [JRC, PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) i [EPS, postupak za kupca-proizvođača](https://www.eps.rs/lat/snabdevanje/Stranice/kupac-proizvodjac.aspx).
+- [MGSI, energetska efikasnost zgrada](https://www.mgsi.gov.rs/cir/dokumenti/pravilnik-o-energetskoj-efikasnosti-zgrada) i [DOE, kontrola prolaska vodene pare](https://bsesc.energy.gov/energy-basics/vapor-barriers).

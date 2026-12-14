@@ -1,53 +1,34 @@
 # Skupljanje i zadržavanje vode
 
-Najjeftiniji rezervoar je sama zemlja: svaki procenat humusa više zadržava znatno više vode. Zato je redosled: **uspori → raširi → upij** vodu na placu, pa tek onda skladišti višak.
+Prvo pogledaj gde se voda upija, gde stoji i kuda otiče posle jake kiše. Pokrov tla i organski malč pomažu da deo vode ostane dostupan korenu. Rezervoar pokriva period kada kiša izostane, a preliv vodi višak do mesta koje može da ga primi.
 
-## 1. Voda sa krova (cisterne)
+## Voda sa krova
 
-**Koliko se može skupiti:**
+`Priliv (l) = tlocrtna površina krova (m²) × padavine (mm) × koeficijent oticanja`
 
-`litara godišnje = površina krova (m²) × godišnja kiša (mm) × koeficijent oticanja`
+Jedan milimetar kiše na kvadratnom metru daje jedan litar pre gubitaka. Za krov od 100 m² i koeficijent 0,8, kiša od 20 mm daje oko **1.600 l**, a zbir od 650 mm daje oko **52.000 l godišnje** pre odbijanja prve vode i preliva. Koeficijent zavisi od pokrivača i stanja oluka. [FAO, skupljanje kišnice sa krova](https://www.fao.org/family-farming/detail/en/c/1619225/)
 
-Koeficijent: lim i crep 0,8–0,9; ravni krov sa šljunkom 0,5–0,6. Računa se tlocrtna površina krova, ne kosa.
+### Dimenzionisanje rezervoara
 
-Primer: krov 100 m², 650 mm kiše, koeficijent 0,8 → **oko 52.000 l godišnje**.
+1. Uzmi padavine najbliže stanice za nekoliko godina, uključujući sušnu. Za malo bure koristi dnevne padavine ako ih imaš jer mesečni zbir krije pojedinačne pljuskove i prelivanje.
+2. Izmeri koliko vode potroši jedno zalivanje i koliko ih treba u sušnoj nedelji. Primer računice: 50 stabala × 20–40 l nedeljno × 8 nedelja = **8–16 m³** bez dopune. Količina po stablu ovde služi za računicu. U praksi proveri vlažnost u zoni korena i prilagodi je veličini stabla, tlu i vremenu.
+3. Za svaki interval upiši početnu zalihu, priliv, preliv i potrošnju. Ako kiša prethodi zalivanju, raspoloživa voda je manja od dva broja: kapacitet rezervoara ili zaliha plus priliv. Od nje oduzmi potrošnju. Svaki manjak znači da treba veća zaliha, manja zona ili dopunski izvor.
 
-**Koliki rezervoar:** voda je potrebna leti, kada kiše malo pada, pa rezervoar treba da pokrije letnji manjak. Gruba računica: broj sušnih nedelja × nedeljna potreba. Mlada voćka u suši prve 2–3 godine traži oko 20–40 l nedeljno, jednom, obilno; za 50 mladih voćaka i 8 sušnih nedelja to je 8.000–16.000 l. Proveri lokalne podatke o kiši po mesecima (RHMZ Srbije), jer prosek krije sušne godine.
+### Postavljanje i održavanje
 
-**Dobra praksa:**
-- Prva voda sa krova (prašina, lišće) odvaja se uređajem za „prvu kišu” ili mrežicom na oluku.
-- Rezervoar zaštićen od svetla (inače alge) i zatvoren (komarci).
-- Preliv iz rezervoara se ne baca u kanal nego vodi u jarak, baru ili lehu.
-- Rezervoar postaviti više od voćnjaka ako je moguće, da voda ide sama, bez pumpe.
+![Put kišnice od oluka preko odvajača prve kiše u rezervoar, sa posebnim prelivom i odvodom ka navodnjavanju](slike/tok-kisnice.svg)
 
-## 2. Voda u zemlji (zemljani radovi)
+- Mrežica na oluku zadržava lišće. Odvajač prve kiše skreće početni, zaprljani deo oticanja. Rezervoar zatvori, zaštiti od svetla i stavi mrežicu protiv komaraca na otvore. Sakupljenu vodu koristi prvenstveno za zalivanje pri tlu. Drži instalaciju odvojenu od pijaće vode. [CDC, skupljanje kišnice](https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html)
+- Izaberi rezervoar poznatog porekla i sadržaja. Pun rezervoar od 1.000 l nosi oko tonu vode, uz sopstvenu masu. Postavi ga na ravnu, nosivu osnovu. Za podignut rezervoar proveri nosivost i stabilnost postolja.
+- Odvedi preliv od objekata, staza i susedne parcele. Upijajuća leja ima smisla gde tlo može da primi vodu i gde višak ima bezbedan izlaz. Pregledaj oluk, filter i preliv posle jakih kiša. Pred mraz isprazni izložene delove koji mogu da se oštete.
 
-### Jarak po izohipsi (swale)
+## Voda u zemlji
 
-Plitak kanal iskopan tačno po izohipsi (ravno, bez pada), sa nasipom od iskopane zemlje na nizbrdnoj strani. Voda se u njemu zaustavi i polako upije u zemlju, pa se pod nasipom stvori vlažna zona.
+- **Male mere.** Počni malčem i travnim pokrovom između redova. Na blagoj padini mala, plitka potkovica nizbrdo od stabla može da uspori oticanje. Ostaviti izlaz za višak i slobodan prostor kod korenovog vrata. [Nega zemljišta](zemljiste.md)
+- **Jarak po izohipsi (swale).** Zadržava vodu za upijanje. Izbor trase zavisi od nagiba, propusnosti, slivne površine i stabilnosti tla. Pre kopanja proveri kuda odlazi voda kad se jarak napuni. Na tlu gde voda dugo stoji, u blizini objekata ili na nestabilnoj padini, prvo traži procenu terena.
+- **Keyline obrada.** Način planiranja obrade prema reljefu. Izvodljivost zavisi od oblika padine, dubine tla i smerova oticanja. [Izvori za zemljane radove](izvori.md#voda)
+- **Bara ili kolektorski bazen.** Pre iskopa odredi dotok, kapacitet, preliv, pristup i zaštitu od pada. Nasip i ispust traže stručnu procenu, a primenljive lokalne uslove proveri pre radova.
 
-- Voćke se sade **na nasip ili tik ispod njega**, ne u kanal (koren ne podnosi stajaću vodu).
-- Kanal i nasip se odmah pokriju malčem i zasejavaju, da se ne erodiraju.
-- Svaki jarak mora imati **siguran preliv** (obloženo kamenom ili travom mesto) za veliku kišu.
-- Nisu za: vrlo strme padine (preko ~15–20 %), teško glinasto zemljište sa vodom koja stoji (tu je bolji jarak sa blagim padom koji vodu odvodi), klizišta.
-- Trasa se obeležava A-ramom, vodenom libelom ili laserskim nivelirom; greška od nekoliko centimetara stvara bare na jednom kraju.
+## Od rezervoara do stabla
 
-### Keyline obrada
-
-Na blagim padinama: duboko rastresanje zemlje (podrivač, ne plug) u linijama blago nagnutim od doline ka grebenu, da voda klizi iz vlažnih dolina ka suvljim grebenima. Ne prevrće zemlju, samo otvara pukotine kojima voda i koren ulaze dublje. Dobar izbor za veće površine gde jarci nisu praktični.
-
-### Bara ili jezerce
-
-Na najnižoj sigurnoj tački, gde se sliva voda iz jaraka. Služi za zalivanje, stanište za žabe (jedu puževe) i vilinske konjice, pojilište za ptice. Za veće bare (preko par stotina m³) proveri propise i stabilnost nasipa.
-
-### Male mere oko svake voćke
-
-- **Polumesec (half-moon):** mali nasip u obliku potkovice ispod voćke na padini, otvoren uzbrdo.
-- **Malč** 10–15 cm (slama, sečka, lišće): smanjuje isparavanje više nego bilo šta drugo.
-- **Udubljenje oko sadnice** na ravnom terenu, da se kiša ne sliva od stabla.
-
-## 3. Zalivanje
-
-- Retko i obilno, ne malo i često: koren tako ide u dubinu.
-- Kap po kap iz cisterne gravitacijom radi i sa malim pritiskom.
-- Od treće–četvrte godine voćka na dobro pripremljenom terenu uglavnom ne traži zalivanje, osim u ekstremnoj suši.
+Gravitacija daje približno **0,1 bar po metru** između nivoa vode i kapljača dok voda miruje. Pri radu deo pritiska odlazi na filter, ventile i cevi. Isprobaj kraj najnepovoljnijeg reda pri skoro praznom rezervoaru. Količina i ritam zalivanja zavise od tla, vremena i starosti voćke. Proveri da li je voda ovlažila zonu aktivnog korena i prilagodi sledeće zalivanje. [Pritisak i protok](navodnjavanje/navodnjavanje.md#pritisak-i-protok) · [Izbor sistema](navodnjavanje/SISTEMI.md)

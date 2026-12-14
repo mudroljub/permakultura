@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 445" role="img" aria-labelledby="title desc">
+  <title id="title">Presek ukopane hobitske kuće</title>
+  <desc id="desc">Kuća je ukopana u padinu i prekrivena zemljom. S leva je ulaz sa pristupne staze, a s desne strane prirodni teren. Prikazan je koncept, bez građevinskih dimenzija.</desc>
+  <rect width="820" height="445" rx="20" fill="#faf9f3"/>
+  <g font-family="system-ui, sans-serif" fill="#20382d">
+    <text x="30" y="45" font-size="27" font-weight="700">Presek ukopane hobitske kuće</text>
+    <path d="M35 319H266V197C355 178 430 148 524 135S697 109 785 91V376H35Z" fill="#e8d7b8"/>
+    <path d="M35 319H266 M266 197C355 178 430 148 524 135S697 109 785 91" fill="none" stroke="#49784e" stroke-width="5"/>
+    <path d="M263 316V223H592V324H263" fill="#faf9f3" stroke="#20382d" stroke-width="9"/>
+    <path d="M263 219H599V329" fill="none" stroke="#216b94" stroke-width="3" stroke-dasharray="5 5"/>
+    <path d="M263 259v58" stroke="#faf9f3" stroke-width="12"/>
+    <path d="M245 319h20" stroke="#9c6139" stroke-width="4"/>
+    <text x="493" y="98" font-size="18">Padina iznad objekta</text>
+    <text x="358" y="182" font-size="17">Zemljani pokrivač</text>
+    <text x="347" y="281" font-size="20" font-weight="700">Ukopana ostava</text>
+    <text x="36" y="273" font-size="18">Ulaz sa niže strane</text>
+    <path d="M187 278L248 290" fill="none" stroke="#465d52" stroke-width="2"/>
+    <text x="612" y="234" font-size="16">Hidroizolacija</text>
+    <path d="M620 241l-17 10" fill="none" stroke="#465d52" stroke-width="2"/>
+    <circle cx="610" cy="344" r="9" fill="#d9edf5" stroke="#216b94" stroke-width="3"/>
+    <text x="630" y="351" font-size="16">Drenaža*</text>
+    <text x="30" y="408" font-size="15">* Pad i ispust drenaže određuju se projektom. Prikaz nije tehnički presek.</text>
+  </g>
+</svg>

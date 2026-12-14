@@ -55,3 +55,11 @@ Voćnjak bez struje i vode. I bez hladovine. Voćke su spržene, zakržljale i r
 ### Sakupljanje kišnice
 
 Napraviti neku površinu za sakupljanje kiše u rezervoar ili bazen, pa zalivati gravitaciono ili solarnom pumpom.
+
+## Zajednički proračun za sve scenarije
+
+- **Potreba zone.** Zbir protoka svih istovremeno aktivnih kapljača daje potreban protok. Na primer, 20 stabala × 2 kapljača × 2 l/h = **80 l/h** pri propisanom radnom pritisku. Za 10 l po stablu u tom primeru potrebno je **2,5 sata i 200 l**. Proveri stvarni protok i količinu u probnoj zoni.
+- **Izbor pumpe.** Na krivoj pumpe nađi radnu tačku za protok zone i ukupnu visinu dizanja. Na visinsku razliku dodaj gubitke u cevima, filteru i spojnicama i pritisak potreban na ulazu u zonu, izražen kao visina vodenog stuba. Za pumpu koja samo puni otvoren rezervoar, krajnja tačka je uliv u rezervoar.
+- **Filtriranje i podela na zone.** Filter biraj prema vodi i zahtevu proizvođača kapljača. Predvidi pristup filteru i ispust za pranje krajeva vodova. Odvoj zone koje imaju različite visine, dužine ili potrebe za vodom. [FAO, navodnjavanje kap po kap](https://www.fao.org/4/s8684e/s8684e07.htm)
+- **Automatika.** Kontroler treba da zaustavi pumpu pri niskom nivou vode i da spreči rad protiv zatvorenog razvoda. Pre izbora tajmera ili pametne utičnice za motor proveri dozvoljeno induktivno opterećenje i startnu struju. Za stalnu instalaciju kod vode električar bira upravljanje motorom i zaštitu prema pumpi i uslovima montaže.
+- **Proba.** Pusti prvo jednu zonu. Proveri protok na kraju reda, signal niskog nivoa, zatvaranje i ponovno pokretanje posle prekida napajanja. Za rezervoar dodatno proveri zaustavljanje punjenja i putanju preliva. [Merenje na razvodu](navodnjavanje.md#merenje-pre-izbora-razvoda) · [Solarna pumpa bez baterije](../solarna-energija.md#dnevne-varijante-bez-baterije)

@@ -1,6 +1,6 @@
 # Ograde, žive ograde, zasene i vetrobrani
 
-Ograda u permakulturi nije samo granica. Žičana ograda štiti od životinja odmah, živa ograda vremenom preuzima još i zaštitu od vetra, hranu, stanište za korisne životinje i drvo, a zasena štiti mlade biljke dok ne ojačaju. Najbolje rešenje je obično **žičana ograda odmah, živa ograda uz nju**, koja posle 5–10 godina preuzme većinu posla.
+Ograda u permakulturi nije samo granica. Žičana ograda štiti od životinja odmah, živa ograda vremenom preuzima još i zaštitu od vetra, hranu, stanište za korisne životinje i drvo, a zasena štiti mlade biljke dok ne ojačaju. Kad je potrebna neposredna zaštita, postavi žičanu ogradu i ostavi prolaz za održavanje živice. Kad živica poraste, proveri da li je mreža i dalje potrebna protiv životinja koje dolaze na plac.
 
 ## Uloge u sistemu
 
@@ -31,8 +31,8 @@ Ograda u permakulturi nije samo granica. Žičana ograda štiti od životinja od
 
 Mešati **više vrsta**: duže cvetanje i plodonošenje, više ptica, manje bolesti.
 
-- **Trnovite (brana za životinje):** glog, trnjina, divlja ruža (šipurak), divlja kruška, gledičija (azotofiksator), dunjarica (Pyracantha).
-- **Jestive:** drenjina, leska, zova, aronija, gumi (azotofiksator), čičimak (azotofiksator, sušna i peskovita mesta), oskoruša, jarebika.
+- **Trnovite (brana za životinje):** glog, trnjina, divlja ruža (šipurak), divlja kruška, gledičija, dunjarica (Pyracantha).
+- **Jestive:** drenjina, leska, zova, aronija, gumi (azotofiksator), pasji trn (Hippophae, azotofiksator, sušna i peskovita mesta), oskoruša, jarebika.
 - **Gusta, za oblikovanje:** grab, kalina (Ligustrum), klen, bukva.
 - **Visoki sprat vetrobrana:** lipa, divlja trešnja, hrast, klen, crni jasen; na vlažnim mestima crna jova i vrba.
 
@@ -47,16 +47,18 @@ Mešati **više vrsta**: duže cvetanje i plodonošenje, više ptica, manje bole
 
 - Rez jednom godišnje, krajem zime (ne u vreme gnežđenja ptica, mart–avgust).
 - Posle 7–10 godina ograda se **polaže (pletenje, hedge laying)**: stabla se zaseku pri dnu, polože koso i upletu među kočiće; iz panjeva izbijaju novi izdanci, ograda postaje gusta od zemlje.
-- Glog i trnjina su domaćini nekih bolesti voćaka (bakteriozna plamenjača, monilija), ali ih ima svuda u prirodi; drži ih bar nekoliko metara od jabuka i krušaka i seci zaražene grane.
+- Ako su u voćnjaku ili okolini prisutne bolesti koje se javljaju i na žbunju, izbor vrsta za živicu proveri sa lokalnim savetodavcem.
 
 ## Vetrobrani
 
-- **Propusnost 40–50 %** je najbolja: gust zid (puna ograda, gust četinarski red) pravi vrtloge iza sebe, a propusni pojas usporava vetar ravnomerno.
+![Vetar nailazi na propustan pojas drveća i žbunja, a voćke su niz vetar](slike/vetrobran.svg)
+
+- Za zaštitu useva polazna tačka je **40–60% optičke gustine** gledano kroz vetrobran. Pogledaj ga posebno leti i zimi, pošto se gustina listopadnog pojasa menja. [USDA, projektovanje gustine vetrobrana](https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an36w03.pdf)
 - Štiti pojas iza sebe dug oko **10–15 puta svoje visine** (najjače 2–5 visina iza), i malo ispred sebe. Pojas visok 8 m štiti oko 80–120 m.
 - Postavlja se **poprečno na dominantni i olujni vetar** (u Srbiji često košava sa jugoistoka i severozapadni vetrovi; proveri na svom placu).
 - Dužina bar 10 puta veća od visine; inače vetar obilazi oko krajeva.
 - Najbolji je višeredni pojas: spolja grmlje, u sredini visoko drveće, prema voćnjaku srednje drveće.
-- Razmak od voćaka bar **1–1,5 visine vetrobrana** ili rov/sečenje korena na pola puta, da koren vetrobrana ne odnese vodu voćkama.
+- Za razmak od prvog reda proceni senku i širinu krošnje u zrelosti, prostor za prolaz i konkurenciju za vodu. Ostavi pristup i za održavanje obe strane ograde.
 - **Ne zatvaraj donju stranu padine:** hladan vazduh se u prolećnim noćima sliva niz padinu kao voda. Gust pojas na dnu ga zadrži i od voćnjaka napravi mrazište. Na nižoj strani ostavi otvore ili podigni krošnju (bez grana do 1,5–2 m).
 - Gore na padini gust pojas, naprotiv, skreće hladan vazduh koji dolazi odozgo oko voćnjaka.
 
@@ -65,7 +67,7 @@ Mešati **više vrsta**: duže cvetanje i plodonošenje, više ptica, manje bole
 - **Krečenje stabala** (kreč sa malo gline) krajem jeseni: štiti koru od zimskih pukotina, kada sunce danju zagreje južnu stranu stabla, a noću se smrzne. Najjeftinija i najvažnija zaštita mladih voćaka.
 - **Mreža za zasenu 30–50 %** za rasad, bobičasto voće i povrće u julu–avgustu, i za tek posađene sadnice na vrućim, južnim padinama prvo leto.
 - **Protivgradna mreža** (crna ili bela) kod vrednih zasada daje i blagu zasenu; skupa je, isplati se samo za gusti zasad.
-- **Živa zasena:** suncokret, kukuruz, topinambur ili grmovi gumi i čičimak na jugozapadnoj strani mladih sadnica prvih godina; seku se kad voćka ojača.
+- **Živa zasena:** suncokret, kukuruz, topinambur ili grmovi gumi i pasji trn na jugozapadnoj strani mladih sadnica prvih godina; seku se kad voćka ojača.
 - Ne zasenjuj voćke trajno: za cvet i slatke plodove traže punu svetlost.
 
 ## Četinari kao ograda i zaštita voćnjaka
@@ -76,9 +78,9 @@ Mogu, ali uz oprez i retko kao glavna ograda.
 
 **Mane:**
 
-- **Kleke (Juniperus: sabina, virginiana, chinensis i ukrasne sorte) su domaćin kruškine rđe** (Gymnosporangium sabinae): gljiva prezimljava na kleki i u proleće zarazi kruške. **Ne sadi kleke u blizini krušaka** (spore idu stotinama metara). Slično, neke kleke prenose rđe na jabuke i dunje.
+- **Pojedine kleke su domaćini kruškine rđe** (*Gymnosporangium sabinae*). Rizik zavisi od vrste ili sorte kleke, a spore vetar može doneti i sa drugih parcela. U novom vetrobranu uz kruške izaberi drugu vrstu. [RHS, kruškina rđa](https://www.rhs.org.uk/disease/pear-rust)
 - Gust četinarski red pravi vrtloge i, na dnu padine, **mrazište** (vidi gore).
-- Veliko zasenjivanje i jaka konkurencija za vodu, a ništa ne vraćaju zemlji (opale iglice sporo trule).
+- Visoke vrste mogu da prave dugu senku i da se takmiče sa voćkama za vodu. Uračunaj dimenzije odraslog stabla.
 - Malo hrane za oprašivače i korisne insekte.
 - **Lako gore:** tuje i čempresi su vrlo zapaljivi; ne uz kuću ni uz šupu.
 - Tuja i smrča teško podnose letnje suše (smrča se suši i napada je potkornjak na nižim nadmorskim visinama).
@@ -87,8 +89,8 @@ Mogu, ali uz oprez i retko kao glavna ograda.
 **Ako ih želiš:**
 
 - Kao **jedan red na spoljnoj strani** višerednog pojasa, sa strane zimskog vetra, a listopadno i jestivo grmlje prema voćnjaku.
-- Ne na donjoj strani padine i bar 1,5 visine od voćaka.
+- Postavi ih tako da hladan vazduh ima izlaz niz padinu i da voćke dobijaju dovoljno sunca.
 - Dobar izbor su **crni bor** (podnosi sušu i siromašno zemljište) i **Pančićeva omorika** (domaća, otporna); izbegavati kleke (i borovicu, koja je takođe kleka), tuje i smrču na suvim mestima.
-- Proređivati, da propusnost ostane oko 40–50 %.
+- Pre sadnje probaj propusnu mrežu na izloženom delu i zabeleži kako se ponašaju vetar i senka. Razmak četinara odredi prema njihovoj odrasloj širini, a praznine pri tlu po potrebi popuni žbunjem.
 
 Za voćnjak je obično bolja **mešana listopadna živa ograda** sa nekoliko četinara u njoj nego čist četinarski zid.

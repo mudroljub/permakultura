@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 330" role="img" aria-labelledby="title desc">
+<title id="title">Protok vazduha kroz plastenik</title>
+<desc id="desc">Hladniji vazduh ulazi kroz otvorene bokove, a topliji izlazi preko visokog otvora ako ga konstrukcija ima.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#216b94"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#49784e"/></marker>
+</defs>
+<rect width="820" height="330" rx="20" fill="#faf9f3"/>
+<g font-family="system-ui, sans-serif">
+<text x="30" y="45" fill="#20382d" font-size="27" font-weight="700" text-anchor="start">Protok vazduha kroz plastenik</text>
+<rect x="115" y="257" width="590" height="28" rx="8" fill="#e8d7b8" />
+<path d="M186 205Q217 117 323 91Q369 80 392 79L426 80Q570 88 634 205V257H186Z" fill="#d9edf5" opacity=".65"/>
+<path d="M186 205Q219 109 323 91Q366 80 388 79 M433 81Q575 92 634 205" fill="none" stroke="#49784e" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<path d="M186 205v52M634 205v52" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="6 8"/>
+<path d="M52 225H244" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M768 225H576" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+<path d="M278 219Q330 216 361 172T404 106" fill="none" stroke="#49784e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<path d="M407 116V66" fill="none" stroke="#49784e" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#b)"/>
+<text x="36" y="197" fill="#20382d" font-size="18" font-weight="400" text-anchor="start">Ulaz sa boka</text>
+<text x="784" y="197" fill="#20382d" font-size="18" font-weight="400" text-anchor="end">Ulaz sa boka</text>
+<text x="424" y="69" fill="#20382d" font-size="17" font-weight="400" text-anchor="start">Visoki otvor, ako postoji</text>
+<text x="410" y="312" fill="#465d52" font-size="16" font-weight="400" text-anchor="middle">Šematski poprečni presek</text>
+</g>
+</svg>

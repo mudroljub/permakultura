@@ -81,3 +81,11 @@ Naš zeleni automatski tajmer ima ženski navoj 3/4″ na ulazu i muški navoj 3
 - Da bi priključili tajmer na kuhinjsku slavinu, potreban je adapter: muški navoj G 1/2″ -> muški navoj 3/4″.
 - Da bi priključili tajmer na našu baštensku slavinu G 1″ potreban je adapter: ženski navoj 1″ -> muški navoj 3/4″ (nakon čega ide ženski navoj tajmera).
 - Da bi priključili tajmer na baštensku slavinu G 3/4″ nije potreban adapter (direktno ide ženski navoj tajmera).
+
+## Merenje pre izbora razvoda
+
+1. Zabeleži najniži radni nivo izvora vode, visinu najvišeg kapljača i dužinu najduže trase. Za gravitacioni razvod to je polazna tačka za najmanji raspoloživi pritisak.
+2. Na kraju planirane trase izmeri vreme punjenja kofe i izračunaj protok kao `litri × 3.600 / sekunde` u l/h. Merenje na otvorenom kraju daje orijentaciju. Za proveru radnog pritiska meri sa otvorenom zonom i ugrađenim filterom, tajmerom i kapljačima.
+3. Postavi posudice ispod prvog i poslednjeg kapljača i uporedi količinu za isto vreme. Ponovi pri niskom nivou vode i proveri zemlju posle zalivanja. Ako je razlika velika, proveri filter, suženja i visinske razlike. Po potrebi podeli razvod na kraće zone ili izaberi kapljače za dostupan pritisak.
+
+[FAO, elementi sistema kap po kap i filtriranje](https://www.fao.org/4/s8684e/s8684e07.htm) · [Izbor sistema](SISTEMI.md) · [Očuvanje vode](OCUVANJE_VODE.md)

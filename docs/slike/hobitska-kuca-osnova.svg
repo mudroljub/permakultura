@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" role="img" aria-labelledby="title desc">
+<title id="title">Probna osnova pomoćne kućice</title>
+<desc id="desc">Unutrašnja osnova od 3,5 puta 5 metara. Od vrata se ulazi u slobodan prolaz između polica, kolica i radnog stola.</desc>
+<defs>
+<marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#216b94"/></marker>
+<marker id="b" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M0 0 10 5 0 10Z" fill="#49784e"/></marker>
+</defs>
+<rect width="820" height="500" rx="20" fill="#faf9f3"/>
+<g font-family="system-ui, sans-serif">
+<text x="30" y="45" fill="#20382d" font-size="27" font-weight="700" text-anchor="start">Probna osnova pomoćne kućice</text>
+<rect x="302" y="105" width="220" height="314" rx="8" fill="#fffdf7" />
+<path d="M302 105h51m52 0h52m30 0h35v314H302V105" fill="none" stroke="#20382d" stroke-linecap="round" stroke-linejoin="round" stroke-width="5"/>
+<path d="M457 105h30" fill="none" stroke="#216b94" stroke-linecap="round" stroke-linejoin="round" stroke-width="6"/>
+<path d="M353 105v49m0 0a49 49 0 0 0 49 -49" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 4"/>
+<rect x="316" y="168" width="42" height="60" rx="8" fill="#f1eadc" />
+<rect x="461" y="131" width="47" height="91" rx="8" fill="#e8d7b8" />
+<rect x="316" y="271" width="41" height="97" rx="8" fill="#e2edd8" />
+<rect x="465" y="342" width="42" height="60" rx="8" fill="#f1eadc" />
+<path d="M392 165v190" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="4 8"/>
+<path d="M302 446L522 446" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M297 451l10 -10" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M517 451l10 -10" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<path d="M270 105L270 419" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M265 110l10 -10" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" /><path d="M265 424l10 -10" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="415" y="477" fill="#20382d" font-size="20" font-weight="700" text-anchor="middle">3,5 m</text>
+<text x="231" y="270" fill="#20382d" font-size="20" font-weight="700" text-anchor="middle">5 m</text>
+<text x="296" y="86" fill="#20382d" font-size="17" font-weight="400" text-anchor="start">Vrata</text>
+<path d="M342 82l32 15" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="527" y="87" fill="#20382d" font-size="17" font-weight="400" text-anchor="start">Prozor</text>
+<path d="M520 84l-42 14" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="221" y="188" fill="#20382d" font-size="17" font-weight="400" text-anchor="end">Kolica</text>
+<path d="M228 193h78" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="580" y="180" fill="#20382d" font-size="17" font-weight="400" text-anchor="start">Radni sto</text>
+<path d="M569 185h-54" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="220" y="312" fill="#20382d" font-size="17" font-weight="400" text-anchor="end">Police</text>
+<path d="M227 316h76" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="579" y="375" fill="#20382d" font-size="17" font-weight="400" text-anchor="start">Duži alat</text>
+<path d="M568 380h-54" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+<text x="574" y="257" fill="#20382d" font-size="17" font-weight="400" text-anchor="start">Slobodan prolaz</text>
+<path d="M564 264H404" fill="none" stroke="#465d52" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+</g>
+</svg>

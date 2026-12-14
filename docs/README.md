@@ -1,6 +1,10 @@
 # Permakulturni voćnjak: baza znanja
 
-Cilj: od prazne livade ili njive napraviti voćnjak koji vremenom sam održava plodnost zemlje, vodu i ravnotežu štetočina, uz što manje spoljnih ulaganja. Tekst pretpostavlja umereno-kontinentalnu klimu (Srbija i okolina): kasni prolećni mrazevi, letnje suše, oko 550–750 mm kiše godišnje.
+Cilj je voćnjak koji uz što manje spoljne vode i drugih ulaganja održava plodnost tla i redovno rađa. Vodiči polaze od uslova u Srbiji i okolini. Padavine, kasne mrazeve i trajanje letnje suše proveri za svoj plac.
+
+![Mladi voćnjak sa malčiranim stablima, pristupnom stazom i malim rasadnikom uz plastenik](slike/vocnjak-i-rasadnik.png)
+
+*Konceptualni prikaz voćnjaka i rasadnika.*
 
 ## Redosled rada
 
@@ -15,13 +19,24 @@ Cilj: od prazne livade ili njive napraviti voćnjak koji vremenom sam održava p
 | 7 | [Ograde, žive ograde, zasene i vetrobrani](ograde-i-vetrobrani.md) | žičana ograda pre sadnje, živa ograda u prvoj jeseni |
 | 8 | [Solarna energija](solarna-energija.md) | pre gradnje i opremanja |
 | 9 | [Kućica sa dobrom izolacijom](kucica.md) | pre gradnje |
+| 10 | [Sopstveni rasadnik](rasadnik.md) | 1–2 godine pre glavne sadnje |
+| 11 | [Životinje u voćnjaku](zivotinje.md) | od sadnje, uz zaštitu stabala |
+| 12 | [Oprašivači i korisni insekti](oprasivaci.md) | od prve godine |
+| 13 | [Šumska bašta](sumska-basta.md) | od 3. godine nadalje |
+| 14 | [Kruženje materije: kompostni toalet, sive vode, biougalj](kruzenje-materije.md) | uz kućicu i od prve rezidbe |
+| 15 | [Berba, čuvanje i prerada](berba-i-prerada.md) | od prvog roda |
+| 16 | [Otpornost na klimatske promene](klimatska-otpornost.md) | pri izboru vrsta i sorti |
+| 17 | [Propisi, podsticaji i prodaja](propisi-i-prodaja.md) | pre ulaganja i prodaje |
+| 18 | [Plastenik](plastenik.md) | pre prve setve rasada |
+| 18 | [Hobitska kuća kao pomoćni objekat](hobitska-kuca.md) | pri izboru mesta i pre gradnje |
+
+**Navodnjavanje** · [Pritisak, protok i spojnice](navodnjavanje/navodnjavanje.md) · [Izbor sistema](navodnjavanje/SISTEMI.md) · [Očuvanje vode](navodnjavanje/OCUVANJE_VODE.md) · [Tehnike](navodnjavanje/TEHNIKE.md) · [Pojmovnik](navodnjavanje/POJMOVNIK.md)
 
 [Izvori i dalje čitanje](izvori.md)
 
 ## Ukratko
 
-- Prvo posmatraj plac godinu dana: odakle duva vetar, gde se zadržava mraz i voda, gde je sunce.
-- Voda pre drveća: zemljani radovi (jarci po izohipsi, bare) rade se pre sadnje, jer kasnije smetaju korenju.
-- Zemlja se ne ore svake godine; travni pokrivač i malč čuvaju strukturu i život u zemlji.
-- Svaka voćka dobija „gildu”: biljke koje joj vezuju azot, daju malč, privlače oprašivače i odbijaju štetočine.
-- Raznovrsnost vrsta i sorti je glavna zaštita od bolesti, mraza i loše godine.
+- Posmatraj plac u različitim sezonama. Obeleži gde stoji voda, odakle duva vetar i gde se zadržava mraz.
+- Pre kupovine sadnica proveri vodu, nalaz analize tla, kompatibilnost oprašivača i put za košenje. Ako su potrebni zemljani radovi, planiraj ih pre sadnje.
+- Počni jednim redom. Pokrij tlo, ostavi slobodan prostor oko mladih stabala i isprobaj cvetne ili jestive trake između redova.
+- Izmeri vodu i vreme održavanja prve sezone pa prema rezultatu proširi zasad.

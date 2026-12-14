@@ -28,3 +28,10 @@
 ## Alati
 
 - kultivator ili freza za obradu tla
+
+## Redosled za probu na terenu
+
+1. Zadrži travni pokrov između redova, smanji konkurenciju neposredno oko mladog stabla i obnovi organski malč. Debljinu i odmak od kore prilagodi materijalu. [Malč i nega tla](../zemljiste.md#malč)
+2. Posle probnog zalivanja iskopaj malu kontrolnu rupu van korenovog vrata, unutar zalivane zone. Proveri dokle je prodrla vlaga. Ako voda otiče niz padinu ili se zadržava na površini, razdeli zalivanje na kraće cikluse i ponovi proveru.
+3. Proveri da li je uzrok stajanja vode zbijen sloj ili slaba prirodna drenaža. Podrivanje ima smisla kada je potvrđena zbijenost i kada je tlo dovoljno suvo da se lomi. U zoni korena postojećih voćaka prednost imaju pokrov tla i izbegavanje prolaza mašinama po mokrom.
+4. Veće zahvate za prihvat i preusmeravanje vode proceni posle posmatranja jakih kiša. [Kišnica, preliv i zemljani radovi](../kisnica.md#voda-u-zemlji)
