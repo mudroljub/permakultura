@@ -1,0 +1,46 @@
+# Izvori i dalje čitanje
+
+## Knjige
+
+- Bill Mollison: *Permaculture: A Designers' Manual* – osnovni udžbenik.
+- Toby Hemenway: *Gaia's Garden* – gilde i šumska bašta za male površine.
+- Martin Crawford: *Creating a Forest Garden* – šumska bašta u umerenoj klimi.
+- Stefan Sobkowiak: *The Permaculture Orchard* (knjiga i film) – komercijalni permakulturni voćnjak u hladnoj klimi.
+- Michael Phillips: *The Holistic Orchard* – zdravlje voćaka bez hemije.
+- Brad Lancaster: *Rainwater Harvesting for Drylands and Beyond* (vol. 1 i 2) – skupljanje vode i zemljani radovi.
+- Douglas Barnes: *The Permaculture Earthworks Handbook* – projektovanje jaraka, bara i nasipa.
+- P. A. Yeomans: *Water for Every Farm* – keyline sistem.
+
+## Priprema terena i zemljište
+
+- [Penn State Extension: Prepare fields for fruit trees](https://extension.psu.edu/start-farming-establishing-farmers-prepare-fields-for-fruit-trees)
+- [Penn State Extension: Orchard site preparation – bio-renovation](https://extension.psu.edu/orchard-site-preparation-bio-renovation)
+- [ATTRA/NCAT: Soils and Sites for Organic Orchards and Vineyards](https://www.ncat.org/publication/soils-and-sites-for-organic-orchards-and-vineyards/)
+- [Ontario: Soil management for orchards and vineyards](https://www.ontario.ca/page/soil-management-orchards-and-vineyards)
+- [University of Vermont: Non-chemical weed management in orchards (PDF)](https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/UVFRT005_NonChemWeedMgmt.pdf)
+- [KPU: Pasture to Production (PDF)](https://www.kpu.ca/sites/default/files/Pasture%20to%20Production%20Booklet_final.pdf)
+- [Michigan State University: Organic orchard planning (PDF)](https://www.canr.msu.edu/foodsystems/uploads/files/organic-orchard-planning.pdf)
+
+## Gilde i niže kulture
+
+- [University of Wisconsin Driftless: Forest Garden Guilds (PDF)](https://www.driftless.wisc.edu/wp-content/uploads/sites/332/2013/08/Forest-Garden-Guilds.pdf)
+- [James Madison University: Plant Guilds](https://sites.lib.jmu.edu/foodforest/?p=91)
+- [Stark Bro's: How to Build a Fruit Tree Guild](https://starkbros.com/growing-guide/article/how-to-build-a-fruit-tree-guild)
+- [Southern Exposure: Planning a Fruit Tree Guild](https://www.southernexposure.com/blog/2018/01/planning-a-fruit-tree-guild)
+
+## Voda
+
+- [Chelsea Green: How to Design Swales for Optimum Water Flow](https://www.chelseagreen.com/blog/design-swales-for-optimum-water-flow/)
+- [Ag Water Stewards: Keyline design](https://agwaterstewards.org/practices/keyline_design)
+- [Harvesting Rainwater (Lancaster): proračuni, dodatak 3 (PDF)](https://www.harvestingrainwater.com/wp-content/uploads/2006/05/Rainwater-Harvesting-For-Drylands-and-Beyond-Volume-1-Appendix-3.pdf)
+- [University of Warwick: Sizing rainwater tanks](https://warwick.ac.uk/fac/sci/eng/research/grouplist/structural/dtu/rwh/sizing)
+
+## Lokalni podaci (Srbija)
+
+- Republički hidrometeorološki zavod (RHMZ Srbije) – mesečne padavine i datumi mrazeva za najbližu stanicu.
+- Poljoprivredne stručne službe (PSS) u okrugu – analiza zemljišta i lokalne preporuke za sorte.
+- Institut za voćarstvo Čačak – sorte i podloge za naše podneblje.
+
+## Napomena o pouzdanosti
+
+Mnoge preporuke o gildama potiču iz prakse i blogova, ne iz istraživanja; uloge biljaka (npr. „odbija štetočine”) su delom iskustvene. Brojke u ovim dokumentima (razmaci, količine vode) su okvirne i treba ih proveriti sa lokalnom stručnom službom i sopstvenim posmatranjem.
