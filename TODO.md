@@ -24,5 +24,6 @@ Baza znanja za voćnjak koji uz što manje spoljnih ulaganja održava vodu, plod
 | 18 | Propisi, podsticaji i prodaja | [Propisi, podsticaji i prodaja](docs/propisi-i-prodaja.md) | ✅ Done |
 | 19 | Pravljenje hobitske kuće kao pomoćnog objekta u voćnjaku | [Hobitska kuća](docs/hobitska-kuca.md) | ✅ Done |
 | 20 | Plastenik: uloge, prednosti i mane | [Plastenik](docs/plastenik.md) | ✅ Done |
+| 21 | Proizvodnja rakije i vina | [Rakija i vino](docs/rakija-i-vino.md) | ✅ Done |
 
 [Pregled baze znanja](docs/README.md) vodi kroz redosled rada. Status se odnosi na dokumentovanje tema. Za primenu na placu koriste se lokalna merenja i proračuni iz vodiča.

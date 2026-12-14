@@ -67,6 +67,8 @@ Pravilo pri izboru sorti: za svaku glavnu vrstu biraj bar **ranu, srednju i kasn
 
 ### Rakija i voćna vina
 
+Ceo postupak je u [rakija-i-vino.md](rakija-i-vino.md).
+
 - Za rakiju se voće (šljiva, kajsija, dunja, jabuka, kruška) fermentiše u kljuk 2–4 nedelje, pa destiliše.
 - Bezbednost destilata zahteva kontrolisan proces i proveru sadržaja metanola. Uklanjanje prvenca samo po sebi ne daje tu potvrdu. [Pregled istraživanja metanola u voćnim destilatima](https://www.mdpi.com/1420-3049/26/9/2585)
 - Pečenje za sopstvene potrebe i za prodaju podleže različitim propisima (registracija, akcize); vidi [propisi-i-prodaja.md](propisi-i-prodaja.md).
