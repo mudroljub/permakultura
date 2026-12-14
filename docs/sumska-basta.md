@@ -8,7 +8,7 @@ U našoj klimi, sa manje sunca nego u tropima, **svetlost je glavno ograničenje
 
 | Sprat | Visina | Vrste |
 |---|---|---|
-| Visoko drveće | 10–25 m | orah, pitomi kesten (kiselo zemljište), lipa, divlja trešnja, oskoruša, crna jova (vlažno), gledičija (azot) |
+| Visoko drveće | 10–25 m | orah, pitomi kesten (kiselo zemljište), lipa, divlja trešnja, oskoruša, crna jova (vlažno), gledičija |
 | Niže drveće | 4–10 m | jabuka i kruška na srednjim podlogama, šljiva, višnja, dunja, mušmula, kaki (zaklonjen), dud, jarebika, dren |
 | Žbunje | 1–4 m | leska, ribizla, ogrozd, josta, aronija, zova, malina, kupina bez trnja, gumi i pasji trn (azot), šipak, borovnica (samo kiselo) |
 | Zeljaste biljke | 0,3–1,5 m | gavez, rabarbara, artičoka, kiselica, ljupčac, matičnjak, nana, žalfija, origano, lavanda |
@@ -16,6 +16,8 @@ U našoj klimi, sa manje sunca nego u tropima, **svetlost je glavno ograničenje
 | Korenasto | pod zemljom | čičoka (kontrolisati), beli luk, vlašac, ren, krompir na ivicama |
 | Puzavice | po drveću i ogradi | vinova loza, aktinidija (kivi, i otporni mini kivi), hmelj, bundeva u prvim godinama |
 | Gljive | u malču i trupcima | bukovače i šitake na trupcima hrasta i bukve, „vinska” šampinjonka (Stropharia) u sečki |
+
+![Presek šumske bašte sa višim stablima na severu, nižim drvećem, žbunjem i pokrivačima tla prema jugu](slike/spratovi-sumske-baste.svg)
 
 ## Raspored
 

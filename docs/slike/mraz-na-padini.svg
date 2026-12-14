@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" role="img" aria-labelledby="naslov opis">
+<title id="naslov">Kako prepoznati mrazište</title>
+<desc id="opis">U mirnoj i vedroj noći hladan vazduh klizi niz padinu i može da se zadrži u udolini. Dva merna mesta pomažu da se uporedi temperatura.</desc>
+<rect width="820" height="320" rx="20" fill="#faf9f3"/>
+<g font-family="system-ui, sans-serif" fill="#20382d">
+  <text x="28" y="44" font-size="27" font-weight="700">Kako prepoznati mrazište</text>
+
+  <path d="M35 132 Q230 137 379 228 T660 249 Q728 240 785 223 V286H35Z" fill="#e8d7b8"/>
+  <path d="M35 132 Q230 137 379 228 T660 249 Q728 240 785 223" fill="none" stroke="#49784e" stroke-width="4"/>
+  <path d="M373 219 Q490 190 700 239 Q586 282 421 253Z" fill="#d9edf5" opacity=".88"/>
+  <path d="M221 125q80 11 144 62M299 118q80 17 146 64" fill="none" stroke="#216b94" stroke-width="3" stroke-linecap="round"/>
+  <path d="M351 186l17 2-4-16m67 9 18 3-5-17" fill="none" stroke="#216b94" stroke-width="3"/>
+  <path d="M152 149v-36m430 143v-37" stroke="#20382d" stroke-width="3"/>
+  <circle cx="152" cy="111" r="6" fill="#faf9f3" stroke="#20382d" stroke-width="2"/>
+  <circle cx="582" cy="217" r="6" fill="#faf9f3" stroke="#20382d" stroke-width="2"/>
+  <text x="42" y="91" font-size="18">Merenje na padini</text>
+  <text x="477" y="145" font-size="18" fill="#216b94">Hladan vazduh</text>
+  <text x="594" y="217" font-size="18">Merenje u udolini</text>
+  <text x="40" y="309" font-size="15">Primer pri vedroj i mirnoj noći. Termometre postavi na istu visinu od tla.</text>
+</g>
+</svg>

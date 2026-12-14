@@ -4,9 +4,9 @@ Propisi i iznosi podsticaja se menjaju svake godine. Ovaj dokument daje mapu: **
 
 ## 1. Registracija poljoprivrednog gazdinstva (RPG)
 
-- Upis u **Registar poljoprivrednih gazdinstava** vodi Uprava za trezor (lokalna filijala). Gazdinstvo se upisuje sa zemljištem (u vlasništvu ili zakupu), kulturama i životinjama.
+- Zahtev za upis u **Registar poljoprivrednih gazdinstava** podnosi se elektronski kroz eAgrar. U prijavu unesi podatke o parcelama, kulturama i životinjama prema uputstvu. [UAP, postupak upisa](https://uap.gov.rs/cesta-pitanja/)
 - Upis je uslov za podsticaje, za prodaju na pijaci kao poljoprivredni proizvođač i za većinu programa.
-- Obnova registracije se radi svake godine (rok je obično do 31. marta); u obnovi se prijavljuju kulture na parcelama.
+- Obnovu za tekuću godinu podnesi preko eAgrara. Za podsticaje proveri rok i uslove konkretnog poziva. [UAP, obnova registracije](https://uap.gov.rs/poziv-poljoprivrednim-proizvodjacima-da-obnove-registracije-gazdinstava-za-tekucu-godinu/)
 - Fizičko lice može imati porodično poljoprivredno gazdinstvo bez osnivanja firme.
 
 ## 2. Podsticaji
@@ -28,7 +28,7 @@ Propisi i iznosi podsticaja se menjaju svake godine. Ovaj dokument daje mapu: **
 - **Period konverzije:** za višegodišnje zasade (voće) okvirno 3 godine pre nego što se plodovi prodaju kao organski. Za to vreme se radi po pravilima i vodi evidencija.
 - Dozvoljena sredstva su na posebnoj listi (npr. bakar u ograničenoj količini, sumpor, kaolin, Bacillus thuringiensis).
 - Sertifikacija košta (godišnja kontrola), pa se za malo imanje isplati samo ako se prodaje kao organsko po višoj ceni. Za sopstvene potrebe permakulturni voćnjak može raditi organski bez sertifikata, samo ne sme da se prodaje sa oznakom „organsko”.
-- Alternativa za malo imanje: **sistem participativne garancije (PGS)** i direktna prodaja kupcima koji dolaze na imanje.
+- Za stavljanje proizvoda u promet pod oznakom „organski proizvod” potreban je važeći sertifikat ovlašćene kontrolne organizacije. [Direkcija za nacionalne referentne laboratorije, organska oznaka](https://www.dnrl.minpolj.gov.rs/lat/o_nama/organska/nacionalni_znak.html)
 
 ## 4. Prodaja
 
@@ -37,7 +37,7 @@ Propisi i iznosi podsticaja se menjaju svake godine. Ovaj dokument daje mapu: **
 - **Rakija:** proizvodnja za prodaju traži registraciju proizvođača jakih alkoholnih pića, akcize i kontrolu kvaliteta. Pečenje za sopstvene potrebe se tretira drugačije; proveri važeći zakon pre pečenja.
 - **Sadni materijal** (sadnice iz rasadnika): prodaja traži upis u registar proizvođača sadnog materijala i zdravstveni pregled; vidi [rasadnik.md](rasadnik.md).
 - **Med:** registracija pčelinjaka; za prodaju na pijaci uslovi kao za druge proizvode životinjskog porekla.
-- **Porez:** prihod od prodaje sopstvenih poljoprivrednih proizvoda za fizička lica je obično oporezovan preko katastarskog prihoda, a ne posebno; za preradu i usluge (smeštaj) važe druga pravila. Pitaj knjigovođu ili PSS.
+- **Porez:** proveri obaveze sa knjigovođom za svoj status, vrstu proizvoda i kanal prodaje.
 
 ## 5. Gradnja, voda i ostalo
 
@@ -52,5 +52,5 @@ Propisi i iznosi podsticaja se menjaju svake godine. Ovaj dokument daje mapu: **
 
 - Ministarstvo poljoprivrede, šumarstva i vodoprivrede – [minpolj.gov.rs](https://www.minpolj.gov.rs/)
 - Uprava za agrarna plaćanja – [uap.gov.rs](https://uap.gov.rs/)
-- Uprava za trezor, Registar poljoprivrednih gazdinstava – [trezor.gov.rs](https://www.trezor.gov.rs/)
+- Portal za upis i obnovu poljoprivrednog gazdinstva – [eAgrar](https://erpg.eagrar.gov.rs/)
 - Poljoprivredna savetodavna i stručna služba Srbije – [psss.rs](https://www.psss.rs/)

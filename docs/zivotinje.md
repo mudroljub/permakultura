@@ -31,7 +31,7 @@
 
 ## Higijena i hrana
 
-- Između izlaska životinja i berbe plodova sa tla ili niskih grana ostavi razmak (u organskoj proizvodnji za sirov stajnjak važi 90–120 dana pre berbe). Plodove koji padnu na zemlju sa životinjama koristi samo za preradu.
+- Odvoji ispašu od berbe i čistih gajbica. Pre berbe pregledaj redove i izostavi plodove koji su mogli doći u kontakt sa izmetom. Uslove za raspored ispaše i primenu stajnjaka proveri prema načinu proizvodnje i prodaje. [FDA, higijena svežeg voća i povrća](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-guide-minimize-microbial-food-safety-hazards-fresh-fruits-and-vegetables)
 - Pojilica i hranilica na tvrdoj podlozi ili se sele, da se ne napravi blato.
 - Kokošiji stajnjak je jak (mnogo azota): na kompost, a ne svež uz koren.
 

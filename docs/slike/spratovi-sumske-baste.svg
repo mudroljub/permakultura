@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" role="img" aria-labelledby="naslov opis">
+<title id="naslov">Spratovi šumske bašte</title>
+<desc id="opis">Šematski presek od severa do juga. Visoko drveće je severno, zatim slede niža stabla i žbunje, a između ima mesta za svetlost, prolaz i prizemne biljke.</desc>
+<rect width="820" height="320" rx="20" fill="#faf9f3"/>
+<g font-family="system-ui, sans-serif" fill="#20382d">
+  <text x="28" y="44" font-size="27" font-weight="700">Spratovi šumske bašte</text>
+
+  <path d="M42 245H778" stroke="#5b8153" stroke-width="4"/>
+  <path d="M170 245v-98m0 49-35-36m35 38 38-40M360 245v-62m0 37-23-21m23 20 25-24" stroke="#95653e" stroke-width="8" fill="none" stroke-linecap="round"/>
+  <circle cx="170" cy="121" r="53" fill="#49784e"/>
+  <circle cx="127" cy="149" r="35" fill="#739867"/>
+  <circle cx="205" cy="152" r="39" fill="#739867"/>
+  <circle cx="360" cy="171" r="36" fill="#6b925e"/>
+  <circle cx="333" cy="192" r="22" fill="#9ab982"/>
+  <circle cx="387" cy="192" r="24" fill="#9ab982"/>
+  <path d="M472 245c-9-23 8-45 30-41 14-15 38-6 39 8 22-7 39 12 32 33Z" fill="#739867"/>
+  <path d="M634 245q3-23 18-7 0-19 13-23 8 12 1 30m20 0q10-30 20-8 4-16 13-18 7 11 1 26m13 0q5-16 17-9v9" fill="#87aa72"/>
+  <circle cx="737" cy="97" r="21" fill="#e8bc61"/>
+  <path d="M717 127 660 162m71-19-49 38" stroke="#9c7029" stroke-width="2" stroke-dasharray="6 6"/>
+  <g font-size="18" text-anchor="middle">
+    <text x="168" y="277">Visoko drveće</text>
+    <text x="359" y="277">Niže drveće</text>
+    <text x="521" y="277">Žbunje</text>
+    <text x="690" y="277">Bilje i pokrivači tla</text>
+  </g>
+  <text x="43" y="302" font-size="15">Sever</text><text x="776" y="302" text-anchor="end" font-size="15">Jug</text>
+</g>
+</svg>

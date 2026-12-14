@@ -21,6 +21,8 @@ Voće cveta 2–3 nedelje. Oprašivači moraju preživeti ostatak godine, pa cve
 - Domaće divlje vrste hrane više vrsta insekata od ukrasnih punih cvetova (pune ruže, karanfili, kadifice punih cvetova nemaju polena).
 - **Cvetna traka** između redova: smeša facelije, heljde, deteline, korijandera i mirođije (ili domaća livadska smeša). Kosi naizmenično, da uvek jedna polovina cveta.
 
+![Naizmenična košnja dve trake: jedna ostaje u cvetu dok se druga oporavlja](slike/cvetne-trake-kosenje.svg)
+
 ### 2. Mesto za gnežđenje
 
 - **Oko 70 % vrsta divljih pčela gnezdi se u zemlji.** Ostavi nekoliko sunčanih mesta gole ili retko obrasle, ocedite zemlje, posebno na južnoj ivici, i nemoj ih malčirati ni gaziti.
@@ -31,8 +33,7 @@ Voće cveta 2–3 nedelje. Oprašivači moraju preživeti ostatak godine, pa cve
 
 ### 3. Bez otrova
 
-- Ne prskaj ni prirodnim insekticidima dok voće i podrast cvetaju. Ako mora, **uveče**, kad pčele ne lete, i pokosi cvetni podrast pre toga.
-- Piretrin, neem i sapun takođe ubijaju korisne insekte; koristi ih ciljano, samo na napadnutom delu.
+- Pri izboru sredstva prvo proveri da li je registrovano za kulturu i štetočinu. Sledi ograničenja sa etikete za cvetanje, prisustvo oprašivača, zanošenje sredstva i vreme primene. Uvažavaj i cvetni podrast i susedne zasade. [University of Minnesota Extension, zaštita oprašivača pri primeni pesticida](https://extension.umn.edu/agriculture/specialty-crops/pollination/pesticides)
 - Herbicidi uklanjaju cveće, a time i hranu oprašivača.
 
 ## Medonosne pčele

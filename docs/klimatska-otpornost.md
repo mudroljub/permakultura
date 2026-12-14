@@ -18,6 +18,8 @@ Voćnjak posađen danas raste 30–60 godina, pa se planira za klimu kakva će b
 
 ## Kasni mraz
 
+![Hladan vazduh se sliva u udolinu; dva termometra porede uslove na padini i u najnižem delu voćnjaka](slike/mraz-na-padini.svg)
+
 Kad blaga zima i topao mart pokrenu cvetanje ranije, mraz od –2 do –3 °C u aprilu uništi cvet.
 
 - **Položaj:** osetljive vrste na topliji, viši deo placa; nikad u mrazište (vidi [principi-i-planiranje.md](principi-i-planiranje.md)).
@@ -31,7 +33,7 @@ Kad blaga zima i topao mart pokrenu cvetanje ranije, mraz od –2 do –3 °C u 
 
 - Protivgradna mreža jedina pouzdano štiti, ali je skupa; isplati se za gust zasad i vredne sorte.
 - Raznovrsnost vrsta sa različitim vremenom zrenja smanjuje gubitak jednog nevremena.
-- Posle grada: odseći polomljene grane, prskati preparatom za zarastanje (npr. bakar u maloj dozi ili čaj od rastavića), proveriti štetu na kori.
+- Posle grada pregledaj koru i plodove, saniraj polomljene grane i zabeleži štetu. Za eventualni tretman proveri preporuku službe zaštite bilja, registraciju za konkretnu kulturu i karencu. [PSSS, sanacija voćnjaka posle grada](https://www.psss.rs/forums/topic/sta-raditi-posle-tuce-grada-u-vocnjaku-i-koje-mere-zastite-preduzeti/)
 - Kolci za mlada stabla, vetrobran za starija; jaki vetrovi lome preopterećene grane, pa proređuj plodove.
 
 ## Bolesti i štetočine u toplijoj klimi

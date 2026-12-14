@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 320" role="img" aria-labelledby="naslov opis">
+<title id="naslov">Košenje cvetnih traka naizmenično</title>
+<desc id="opis">U prvom prolazu ostavlja se jedna traka u cvetu. U sledećem prolazu kosi se druga traka tek kada prva opet cveta.</desc>
+<rect width="820" height="320" rx="20" fill="#faf9f3"/>
+<g font-family="system-ui, sans-serif" fill="#20382d">
+  <text x="28" y="44" font-size="27" font-weight="700">Košenje cvetnih traka naizmenično</text>
+
+  <rect x="40" y="80" width="355" height="173" rx="12" fill="#eff2ea"/>
+  <rect x="425" y="80" width="355" height="173" rx="12" fill="#eff2ea"/>
+  <g font-size="20" font-weight="700">
+    <text x="61" y="111">Prvi prolaz</text>
+    <text x="446" y="111">Naredni prolaz</text>
+  </g>
+  <rect x="64" y="130" width="307" height="40" rx="8" fill="#dddccf"/>
+  <rect x="64" y="188" width="307" height="40" rx="8" fill="#c9dfb5"/>
+  <rect x="449" y="130" width="307" height="40" rx="8" fill="#c9dfb5"/>
+  <rect x="449" y="188" width="307" height="40" rx="8" fill="#dddccf"/>
+  <g font-size="18">
+    <text x="80" y="156">Pokošeno</text><text x="80" y="214">Ostaje u cvetu</text>
+    <text x="465" y="156">Ponovo cveta</text><text x="465" y="214">Sada se kosi</text>
+    <text x="40" y="291">Zameni strane tek kad prethodno pokošena traka ponovo cveta.</text>
+  </g>
+</g>
+</svg>

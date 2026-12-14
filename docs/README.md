@@ -28,7 +28,7 @@ Cilj je voćnjak koji uz što manje spoljne vode i drugih ulaganja održava plod
 | 16 | [Otpornost na klimatske promene](klimatska-otpornost.md) | pri izboru vrsta i sorti |
 | 17 | [Propisi, podsticaji i prodaja](propisi-i-prodaja.md) | pre ulaganja i prodaje |
 | 18 | [Plastenik](plastenik.md) | pre prve setve rasada |
-| 18 | [Hobitska kuća kao pomoćni objekat](hobitska-kuca.md) | pri izboru mesta i pre gradnje |
+| 19 | [Hobitska kuća kao pomoćni objekat](hobitska-kuca.md) | pri izboru mesta i pre gradnje |
 
 **Navodnjavanje** · [Pritisak, protok i spojnice](navodnjavanje/navodnjavanje.md) · [Izbor sistema](navodnjavanje/SISTEMI.md) · [Očuvanje vode](navodnjavanje/OCUVANJE_VODE.md) · [Tehnike](navodnjavanje/TEHNIKE.md) · [Pojmovnik](navodnjavanje/POJMOVNIK.md)
 

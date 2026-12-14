@@ -1,6 +1,6 @@
 # Berba, čuvanje i prerada
 
-Samoodrživ voćnjak treba da hrani tokom cele godine, ne samo u avgustu. Zato se planiraju i **redosled zrenja** (vrste i sorte koje stižu jedna za drugom) i **čuvanje** (sveže, suvo, prerađeno).
+Raspored zrenja određuje kada treba organizovati berbu, pripremiti mesto za čuvanje ili dogovoriti preradu viška.
 
 ## Plan berbe po mesecima
 
@@ -24,7 +24,7 @@ Pravilo pri izboru sorti: za svaku glavnu vrstu biraj bar **ranu, srednju i kasn
 - Jabuke i kruške za čuvanje beru se pre pune zrelosti: peteljka se odvaja kad se plod podigne i blago okrene; seme je smeđe.
 - **Letnje kruške** se beru zelenije i dozrevaju u hladu nekoliko dana; ako sazru na stablu, postaju brašnaste iznutra.
 - Bere se po suvom vremenu, ujutru kad je hladno; plodovi za čuvanje se ne bacaju i ne gnječe (svaka modrica truli).
-- Otpalo i oštećeno voće odmah ide u preradu, životinjama ili na kompost (higijena, vidi [dobre-prakse.md](dobre-prakse.md)).
+- Za hranu i sok odvoji zdrave ubrane plodove. Trule ili buđave plodove i plodove sa mogućim kontaktom sa izmetom izdvoji iz toka hrane. [FDA, higijena svežeg voća](https://www.fda.gov/regulatory-information/search-fda-guidance-documents/guidance-industry-guide-minimize-microbial-food-safety-hazards-fresh-fruits-and-vegetables)
 
 ## Čuvanje svežeg voća
 
@@ -38,7 +38,7 @@ Pravilo pri izboru sorti: za svaku glavnu vrstu biraj bar **ranu, srednju i kasn
 
 - **Podrum:** taman, hladan, vlažan, sa provetravanjem; zemljani pod ili posude sa vodom za vlažnost. Plodovi u jednom sloju na letvicama ili umotani u novinski papir, da trulež ne prelazi sa ploda na plod; pregledati svake 2 nedelje.
 - **Jabuke i kruške odvojeno od povrća:** luče etilen, od koga krompir klija, a kupus i šargarepa postanu gorki.
-- Bez podruma: ukopan trap ili stari frižider zakopan u zemlju (izolovan i zaštićen od glodara).
+- Bez podruma: proveri uslove u postojećem hladnom, provetrenom prostoru pomoću termometra i higrometra. Ako uslovi znatno variraju, planiraj kraće čuvanje i češće preglede gajbica.
 
 ## Prerada
 
@@ -52,28 +52,28 @@ Pravilo pri izboru sorti: za svaku glavnu vrstu biraj bar **ranu, srednju i kasn
 
 ### Sokovi, kaša i ceđenje
 
-- Jabuke i kruške: mlin i presa (zajednička nabavka sa komšijama se isplati). Sok se pasterizuje na 75–80 °C i vruć se sipa u sterilne flaše.
+- Jabuke i kruške: mlin i presa. Za sok koji će stajati na sobnoj temperaturi upotrebi proveren postupak za tu vrstu soka, ambalažu i nadmorsku visinu. [NCHFP, termička obrada soka od jabuke](https://nchfp.uga.edu/how/can/canning-fruits-and-fruit-products/apple-juice/)
 - Ostatak posle ceđenja (trop) ide na kompost, kokoškama ili za sirće.
 
 ### Džem, pekmez, kompot
 
 - Pekmez od šljiva i džem od dunja zgušnjavaju se dugim kuvanjem, bez ili sa malo šećera.
-- Tegle sterilisane; posle punjenja okrenuti naopako ili sterilisati u vodenom kupatilu.
+- Za čuvanje na sobnoj temperaturi prati testirani recept, uključujući obradu napunjenih tegli u vodenom kupatilu i prilagođavanje postupka nadmorskoj visini. [NCHFP, konzervisanje džema i želea](https://nchfp.uga.edu/how/make-jam-jelly/jams-jellies-general-information/general-information-on-canning-jams-jellies-and-marmalades)
 - Pektin iz dunje i nezrelih jabuka zgušnjava džemove od drugog voća.
 
 ### Sirće
 
-- Od trulog ili oštećenog voća (bez buđi) i tropa: plodovi preliveni vodom sa malo šećera ili meda, pokriveni krpom, mešaju se svakih par dana. Posle alkoholnog vrenja (2–3 nedelje) ocedi; za još 1–2 meseca pojavi se „majka” sirćeta.
+- Za fermentaciju koristi zdravu sirovinu i proveren postupak. Za konzervisanje po testiranom receptu koristi sirće sa deklarisanom kiselošću koju recept traži.
 
 ### Rakija i voćna vina
 
 - Za rakiju se voće (šljiva, kajsija, dunja, jabuka, kruška) fermentiše u kljuk 2–4 nedelje, pa destiliše.
-- **Bezbednost:** prvi deo destilata („prvenac”, „glava”) sadrži najviše metanola i odbacuje se; kotao i cevi od bakra ili nerđajućeg čelika, nikad od pocinkovanog lima.
+- Bezbednost destilata zahteva kontrolisan proces i proveru sadržaja metanola. Uklanjanje prvenca samo po sebi ne daje tu potvrdu. [Pregled istraživanja metanola u voćnim destilatima](https://www.mdpi.com/1420-3049/26/9/2585)
 - Pečenje za sopstvene potrebe i za prodaju podleže različitim propisima (registracija, akcize); vidi [propisi-i-prodaja.md](propisi-i-prodaja.md).
 
 ### Zamrzavanje
 
-Bobičasto voće, višnje i šljive bez koštice se zamrzavaju raširene na tacni, pa sipaju u kese. Troši struju; na imanju sa solarnom strujom samo danju, zamrzivač mora biti dobro izolovan i pun (pun duže drži hladnoću).
+Bobičasto voće, višnje i šljive bez koštice se zamrzavaju raširene na tacni, pa sipaju u kese. Za stalno čuvanje obezbedi pouzdano napajanje i prati temperaturu zamrzivača.
 
 ## Izvori
 
