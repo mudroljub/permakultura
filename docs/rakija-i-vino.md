@@ -1,152 +1,45 @@
-# Rakija i vino
+# Vino i rakija
 
-Rakija i vino koriste plodove koji nisu za čuvanje ili prodaju (višak, sitni ili oštećeni plodovi), a ostaci (komina, trop, talog) se vraćaju na kompost. Kvalitet zavisi najviše od **zdrave, zrele sirovine i čistoće**; tehnika samo ne sme da pokvari ono što je voće donelo.
-
-Pre pečenja rakije ili prodaje vina proveri propise; vidi [propisi-i-prodaja.md](propisi-i-prodaja.md).
+Pre obrade odvoji zdrave zrele plodove, pripremi čiste posude za hranu, čist pribor za uzorkovanje, termometar i hidrometar. Svakoj turi dodeli oznaku. Za vino izaberi tehnološki postupak za vrstu grožđa ili voća. Ako je proizvod namenjen destilaciji, sa prerađivačem unapred dogovori kako se sirovina priprema, čuva, prevozi i analizira.
 
 ## Sirovina
 
-| Voće | Za šta | Napomena |
-|---|---|---|
-| Šljiva (požegača, crvena ranka, bistrica) | rakija (šljivovica) | potpuno zrela, sa stabla ili tek otresena; najbolja kad se peteljka lako odvaja |
-| Kajsija | rakija (kajsijevača) | aromatična, ali koštice ne lomiti |
-| Dunja | rakija (dunjevača), vino | tvrda; seckati ili mleti, sporije vri |
-| Jabuka, kruška (viljamovka) | rakija, jabukovača (cider), vino | mešati sorte za ukus i kiselinu |
-| Grožđe | vino, komovica od komine | šećer meriti refraktometrom |
-| Višnja, kupina, aronija, ribizla | voćno vino, liker | traže dodatak šećera i često vode |
-| Cvet zove | osvežavajuće penušavo piće („šampanjac od zove”) | kratko vrenje, flaše pod pritiskom (opasno, vidi dole) |
+| Sirovina | Izbor i priprema |
+|---|---|
+| Grožđe za vino | Ukloni nečistoću i buđave ili trule grozdove. Zabeleži sortu, temperaturu i početni šećer. Za belo vino planiraj presovanje i vrenje soka, za crno vrenje uz pokožicu prema postupku za stil. |
+| Jabuka, kruška, dunja ili bobičasto voće | Izaberi postupak prema vrsti i nameni. Pre korekcije sastava soka proveri šećer i kiselost. Za voćno vino nemoj prenositi količine vode, šećera ili sredstava iz recepta za drugo voće. |
+| Šljiva, kajsija ili drugo koštičavo voće za rakiju | Odvoji trule i buđave plodove. Koštice izdvoji prema tehnološkom postupku i izbegni njihovo drobljenje. Pre muljanja proveri zahteve prerađivača. |
 
-**Pravila za sirovinu:**
-- Samo zdravo, zrelo voće; **trulo i buđavo voće ne ide u kljuk**: daje loš ukus, više metanola i neželjenih materija.
-- Bez lišća, peteljki, zemlje i trave.
-- Šećer meri **refraktometrom** (°Brix) pre berbe: zrela šljiva okvirno 16–22 °Brix, grožđe za vino 20–24 °Brix. Od toga zavisi prinos alkohola.
-- Okvirno: **oko 17 g šećera po litru daje 1 % alkohola** u vinu. Od 100 kg dobrih šljiva dobija se okvirno 8–12 l rakije jačine oko 45 % (zavisi od šećera).
+[Penn State Extension, analize sirovine i vina](https://extension.psu.edu/wine-analytical-labs-how-your-winery-can-use-them) · [Evropska komisija, smernice za smanjenje etil-karbamata](https://eur-lex.europa.eu/eli/reco/2016/22/oj)
 
-## Rakija
+## Praćenje vrenja
 
-### 1. Priprema kljuka
-
-- Voće izmuljaj (zgnječi) u muljači ili tučkom, da sok i meso budu dostupni kvascima.
-- **Koštice ne lomiti.** Lomljene koštice koštičavog voća (šljiva, kajsija, višnja) otpuštaju materije od kojih u rakiji nastaje etil-karbamat, štetan za zdravlje, i ukus gorkog badema. Kod kajsije i višnje dobro je ukloniti deo koštica.
-- Posude: **inoks ili plastika za hranu** (oznaka za prehrambene proizvode), čiste i isprane. Ne metalne posude osim inoksa; nikad pocinkovane.
-- Puni do **¾ posude**; vrenje diže kljuk.
-
-### 2. Vrenje
-
-- Spontano vrenje divljim kvascima radi, ali je **selekcionisani kvasac** sigurniji (manje kvarenja, čistiji ukus).
-- Kod šljive i jabuke blago zakišeljavanje kljuka (prema uputstvu proizvođača sredstva za zakišeljavanje) štiti od kvarenja.
-- Temperatura **15–20 °C**; iznad 25 °C gube se arome i lakše se kvari.
-- Posuda zatvorena **vrenjačom** (ventil koji pušta CO₂, a ne pušta vazduh i mušice). Ako posuda nije zatvorena, klobuk (čvrsti deo koji izađe na površinu) potapaj jednom dnevno prvih dana.
-- Vrenje traje 2–4 nedelje (dunja duže). Završeno je kad prestane mehurenje, kljuk nije sladak i počne da se bistri.
-- **Peci što pre posle vrenja** (u roku od par nedelja). Prevreo kljuk koji dugo stoji uz vazduh postaje sirćetan.
-- **Pažnja: CO₂ iz vrenja** se skuplja u podrumu i jamama; u zatvorenom prostoru sa velikim količinama kljuka dobro provetri pre ulaska.
-
-### 3. Pečenje (destilacija)
-
-**Kazan:** bakarni kazan sa kapom i hladnjakom. Bakar vezuje neprijatne sumporne materije i smanjuje deo neželjenih materija. Kazan se nikad ne zatvara hermetički; mora postojati slobodan izlaz kroz hladnjak.
-
-**Prvo pečenje (meka rakija):**
-- Kljuk se zagreva polako; kod gustog kljuka mešati ili koristiti kazan sa mešalicom ili vodenim kupatilom, da ne zagori (zagoreo kljuk daje ukus koji se ne može ukloniti).
-- Destilat se hvata dok jačina mlaza ne padne na nekoliko procenata alkohola. Meka rakija ima okvirno 20–30 % alkohola.
-
-**Drugo pečenje (prepek):**
-- Meka rakija se ponovo peče polako.
-- **Prvenac (glava):** prvi deo destilata, okvirno **1–2 % zapremine** meke rakije, oštrog mirisa (acetaldehid, etil-acetat, deo metanola). Odvaja se i ne pije; može za čišćenje ili ogrev.
-- **Srce:** srednji deo, prava rakija. Hvata se dok jačina mlaza ne padne okvirno na 40–50 %, a miris i ukus ne postanu teški.
-- **Patoka (rep):** poslednji deo, slab i mutan; vraća se u sledeće pečenje.
-- Granice se određuju **alkoholometrom** (meri jačinu na 20 °C; preračun prema tablici za drugu temperaturu) i mirisom. Refraktometar ne meri alkohol u rakiji.
-
-### 4. Metanol i bezbednost destilata
-
-- Metanol nastaje iz pektina u kori i mesu voća. Ima ga u svakoj voćnoj rakiji; problem je kad ga je previše.
-- **Najviše pomaže dobra sirovina** (zdravo voće bez truleži), čisto i ne predugo vrenje i pečenje odmah posle vrenja. Odvajanje prvenca smanjuje neke neželjene materije, ali **samo po sebi ne garantuje** nizak metanol.
-- Za sigurnost i obavezno pre bilo kakvog davanja drugima: **laboratorijska analiza** (metanol, etil-karbamat, jačina). Neki zavodi i fakulteti (tehnologija vrenja) rade analize rakije za domaćinstva. [Pregled istraživanja metanola u voćnim destilatima](https://www.mdpi.com/1420-3049/26/9/2585)
-- **Požar:** pare alkohola su zapaljive. Pečenje na otvorenom ili u prostoru sa provetravanjem, dalje od otvorenog plamena osim ložišta, nikad bez nadzora, sa vodom ili aparatom za gašenje pri ruci.
-
-### 5. Razblaživanje i odležavanje
-
-- Rakija se **postepeno razblažuje** destilovanom ili mekom prokuvanom ohlađenom vodom do željene jačine (obično 40–45 %), u nekoliko koraka sa odmorom od nekoliko dana. Brzo razblaživanje zamuti rakiju.
-- Odležavanje: u staklu rakija ostaje bistra i voćna; u **buretu od hrasta ili duda** dobija boju i mekši ukus. Bar nekoliko meseci, bolje 1–2 godine i više.
-- Bure se pre punjenja potopi vodom da nabubri i ne curi.
-
-### Komovica
-
-Od komine grožđa posle presovanja (vidi vino) peče se komovica, kao i rakija od kljuka. Komina mora biti sveža i čuvana bez vazduha (sabijena, pokrivena), inače se brzo uskisne.
+1. Operi posudu i pribor i sanitiraj ih prema uputstvu za izabrano sredstvo. Napuni sud prema preporuci za sirovinu i fazu, uz prostor za penu. Tokom aktivnog vrenja obezbedi propisan izlaz ugljen-dioksida, na primer vrenjačom na odgovarajućoj posudi. Obezbedi provetravanje radnog prostora. U zatvorenu jamu, tank ili drugi prostor u kojem može biti nakupljen ugljen-dioksid ulaze samo obučene osobe uz postupak i proveru atmosfere. [OSHA, rizici u vinarijama i destilerijama](https://www.osha.gov/sites/default/files/enforcement/directives/den_cpl_04_00_002.pdf#page=9)
+2. Zabeleži početnu gustinu ili šećer, temperaturu i datum. Kada se stvara alkohol, za praćenje promene koristi hidrometar, uz očitavanje prema temperaturnoj korekciji iz uputstva. Alkohol utiče na očitavanje običnog refraktometra, pa neposredni °Brix tada nije mera preostalog šećera. Kod gustog kljuka dogovori sa prerađivačem način uzorkovanja i meru završetka vrenja.
+3. U istom intervalu ponavljaj merenja i beleži trend. Ako očitanje više ne pada, proveri temperaturu i očekivani kraj postupka. Stabilna gustina može označiti i zastoj. Mehurići i miris daju pomoćne tragove. Ako ima odstupanja od planirane gustine, buđi ili sumnje na kvarenje, izdvoji turu i proveri nalaz sa stručnom službom pre daljeg rada.
+4. Sačuvaj uz oznaku serije datum planiranog pretakanja, predaje ili flaširanja i podatak na osnovu kojeg si utvrdio završetak. Kad je ishod neizvestan ili se planira doslađivanje, proveri ostatak fermentabilnih šećera i stabilnost uz analizu ili savet enologa. [Penn State Extension, praćenje gustine i završne analize](https://extension.psu.edu/wine-analytical-labs-how-your-winery-can-use-them)
 
 ## Vino
 
-### Belo vino
+- **Belo vino.** Presuj zdravo grožđe, odvoji sok i izaberi režim bistrenja, kvasac i temperaturu prema postupku za sortu i stil.
+- **Crno vino.** Prati temperaturu mase i stanje klobuka. Kontakt pokožice i soka održavaj prema izabranom postupku, uz pristup sa bezbedne visine. Presuj kada postupak i merenja pokažu da je vreme, pa po potrebi dovrši vrenje pod vrenjačom.
+- **Posle primarne fermentacije.** Pretači u čist sud i ograniči kontakt sa vazduhom. Pre flaširanja proveri završetak vrenja i preostali šećer, kao i da li je malolaktička fermentacija predviđena u postupku. Ako se koristi sulfit, dozu uskladi sa izmerenim pH, sadržajem slobodnog SO₂ i stručnim uputstvom. Zabeleži rezultat analize i odluku o stabilizaciji.
+- **Flaširanje.** Za mirno vino koristi odgovarajuću ambalažu i tek potvrđeno stabilnu turu. Aktivno vrenje u zatvorenoj boci stvara pritisak. Za penušava pića koristi zaseban stručni postupak i ambalažu deklarisanu za projektovani pritisak. [Penn State Extension, analize posle fermentacije i pre flaširanja](https://extension.psu.edu/wine-analytical-labs-how-your-winery-can-use-them)
 
-1. **Berba** pri 20–24 °Brix, ujutru, u hladu.
-2. **Muljanje i runjenje** (uklanjanje peteljki) i **presovanje odmah**; za belo vino vri se sok, bez komine.
-3. **Taloženje šire** 12–24 h na hladnom, pa pretakanje bistrog dela sa taloga.
-4. **Vrenje** na **15–18 °C** u sudu sa vrenjačom, 2–4 nedelje. Niža temperatura čuva arome.
-5. Kad vrenje stane: **pretakanje** sa taloga u čist sud, **dopunjen do vrha**.
+## Rakija
 
-### Crno vino
+### Priprema za uslužnu destilaciju
 
-1. Muljanje i runjenje; komina (sok sa pokožicom i semenkama) vri zajedno, jer boja i tanin dolaze iz pokožice.
-2. Vrenje na **22–28 °C**, 5–10 dana. Klobuk (pokožica koja izlazi na površinu) **potapa se 2–3 puta dnevno**, inače se suši, kiseli i buđa.
-3. Presovanje kad vrenje oslabi; mlado vino dovrije u zatvorenom sudu sa vrenjačom.
-4. Komina ide na komovicu ili na kompost.
+Pre pripreme kljuka proveri lokalne propise i kao polaznu opciju dogovori uslužnu destilaciju kod stručnog prerađivača. Navedi vrstu, masu i stanje voća. Pitaj kako želi da primi sirovinu, kada je predaja i ko uzorkuje destilat. Predaj evidenciju o terminu i toku vrenja, predtretmanu i stanju koštica. Ne čekaj da se u gotovom kljuku razviju znaci kvarenja pre dogovora o poslu. [Propisi i nadležni izvori za Srbiju](propisi-i-prodaja.md)
 
-### Voćna vina i jabukovača
+### Metanol, etil-karbamat i bezbednost destilata
 
-- **Jabukovača (cider):** sok jabuka (mešavina slatkih i kiselih sorti) vri na 12–18 °C; jačina oko 5–7 %. Bez dodavanja šećera i vode.
-- **Vina od višnje, kupine, aronije, ribizle:** sok je kiseo i siromašan šećerom, pa se razblažuje vodom i doslađuje do ciljne jačine 11–13 % (oko 17 g šećera po litru za svaki procenat alkohola, računajući šećer koji već ima sok).
-- **Penušavo od zove:** cvetovi, voda, šećer, limun; kratko vrenje pa flaše. **Opasnost:** flaše pod pritiskom mogu da eksplodiraju; koristi debele flaše za penušava vina ili PET flaše i drži ih na hladnom, a pritisak otpuštaj.
+Metanol nastaje razgradnjom pektina, a njegova količina zavisi od sirovine i procesa. Miris, jačina i odvajanje prvog dela destilata ne potvrđuju da je metanol u granicama. Kod destilata koštičavog voća relevantan je i etil-karbamat. Njegovo nastajanje može biti povezano sa jedinjenjima iz koštica, pa njihovo drobljenje treba izbeći. [Blumenthal i saradnici, metanol u voćnim destilatima](https://www.mdpi.com/1420-3049/26/9/2585) · [Evropska komisija, etil-karbamat u destilatima](https://eur-lex.europa.eu/eli/reco/2016/22/oj)
 
-### Sumpor i zaštita
+Prerađivač mora da kontroliše vrele površine, protok para, zapaljivost i pritisak. Oprema se koristi prema nameni i uputstvu, uz obučene rukovaoce i zaštitu od požara. Turu obeleži i dogovori laboratorijsku proveru prema vrsti destilata i važećim zahtevima, uključujući alkoholnu jačinu i metanol, uz dodatne analize tamo gde su potrebne. Pre upotrebe ili distribucije pregledaj rezultat za tu seriju. [OSHA, požarni i pritisni rizici destilerija](https://www.osha.gov/sites/default/files/enforcement/directives/den_cpl_04_00_002.pdf#page=9)
 
-- Sumpor (kalijum-metabisulfit) štiti vino od oksidacije i kvarenja. Uobičajeno se dodaje pri muljanju i pri pretakanju, u malim, izmerenim dozama prema uputstvu.
-- Vino bez sumpora je moguće, ali traži besprekornu čistoću, zdravo grožđe, punjenje sudova do vrha i čuvanje na hladnom; češće se kvari.
-- Prazni sudovi i bureta se čuvaju čisti i suvi ili sumporisani, da ne bi buđali.
+| Serija i namena | Sirovina i priprema | Početno merenje i temperatura | Merenja tokom vrenja | Potvrda završetka i predaja | Analiza i odluka o čuvanju |
+|---|---|---|---|---|---|
+| | | | | | |
 
-### Nega posle vrenja
-
-- **Pretakanje:** prvo posle vrenja, drugo u decembru, treće u februaru–martu. Vino se skida sa taloga crevom bez mućenja.
-- **Sudovi stalno puni do vrha:** vazduh na površini daje cvet (belu prevlaku) i sirćetno vrenje.
-- Flaširanje bistrog i mirnog vina u proleće.
-- Čuvanje u tamnom podrumu na 10–15 °C.
-
-### Česte greške
-
-| Greška | Uzrok | Sprečavanje |
-|---|---|---|
-| Ukus na sirće | vazduh, mušice, nečistoća | vrenjača, puni sudovi, čistoća |
-| Vrenje zastane | prehladno, preslatko, nedostatak hranljivih materija za kvasac | 18–22 °C, selekcionisani kvasac i hrana za kvasac |
-| Miris na pokvareno jaje | sumporovodonik iz napregnutog kvasca | provetravanje mladog vina pri pretakanju, hrana za kvasac |
-| Mutno vino | pektin, belančevine | vreme i hladnoća; bistrenje (bentonit) |
-| Buđ, cvet | vazduh u sudu | dopunjavanje sudova |
-
-## Oprema
-
-- muljača (i runjača za grožđe), presa
-- posude od inoksa ili plastike za hranu, vrenjače, crevo za pretakanje
-- refraktometar (šećer u voću i širi), širomer, alkoholometar sa termometrom i tablicom
-- bakarni kazan sa hladnjakom (za rakiju), aparat za gašenje požara
-- bureta (hrast, dud) ili staklene balone, flaše, čepovi
-- sredstvo za čišćenje i sumporisanje
-
-## Kalendar
-
-| Mesec | Posao |
-|---|---|
-| jul | kajsija: kljuk za kajsijevaču |
-| avgust–septembar | šljiva: kljuk za šljivovicu; viljamovka |
-| septembar–oktobar | berba grožđa, vino, komovica; jabuke za jabukovaču |
-| oktobar–novembar | dunja; pečenje rakije od letnjih kljukova |
-| decembar | drugo pretakanje vina |
-| februar–mart | treće pretakanje, flaširanje belog vina; razblaživanje i odležavanje rakije |
-
-## Ostaci nazad u sistem
-
-- Komina, trop i talog posle pečenja (džibra): **ohladiti i kompostirati** sa slamom ili lišćem; ne izlivati u potok ili bunar. Džibra je kisela i vruća; ne sipati direktno na koren biljaka.
-- Koštice iz kljuka ne mlevene; kompostiraju se sporo.
-
-## Izvori
-
-- Poljoprivredni i Tehnološki fakultet (Beograd, Novi Sad), katedre za tehnologiju vrenja – udžbenici i analize rakije i vina.
-- Jeff Cox: *From Vines to Wines* – kućno vinarstvo.
-- Andrew Lea: *Craft Cider Making* – jabukovača.
-- [Pregled istraživanja metanola u voćnim destilatima (Molecules, 2021)](https://www.mdpi.com/1420-3049/26/9/2585)
+[Postupak za jabukovo sirće i ograničenja upotrebe](berba-i-prerada.md#sirće)

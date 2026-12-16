@@ -1,6 +1,8 @@
 # Sopstveni rasadnik
 
-Sopstveni rasadnik daje jeftine sadnice za voćnjak, živu ogradu i gilde. Iz njega izlaze sorte i podloge prilagođene placu i biljke za zamenu onih koje propadnu. Za voćnjak od 50 stabala i 100 m žive ograde rasadnik od **100–200 m²** je dovoljan. Prve sopstvene voćke su spremne za sadnju posle **2–3 godine**, pa se rasadnik pravi godinu-dve pre glavne sadnje ili uporedo sa njom: prvi red se sadi kupljenim sadnicama, a rasadnik popunjava praznine i širi zasad.
+Za povrće pogledaj [proizvodnju rasada od semena do presađivanja](proizvodnja-rasada.md).
+
+Izaberi jednu vrstu i način razmnožavanja. Pripremi zdrave matične biljke ili seme, čist alat, etikete i označenu leju ili posude. Veličinu rasadnika odredi prema broju istovremeno zauzetih mesta i ishodu probne ture. [NC State Extension, izbor načina razmnožavanja](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation)
 
 ## 1. Šta rasadnik proizvodi
 
@@ -73,7 +75,7 @@ Najlakši način za bobičasto voće i deo grmova.
 
 ### Zelene i poluodrvenjene reznice (letnje)
 
-Za gumi, pasji trn, lavandu, majčinu dušicu, aroniju: vrhovi dužine 10–15 cm u junu i julu, u smešu peska i komposta, pod zasenom i uz stalnu vlagu (providna kutija ili orošavanje). Teže je od zimskih reznica.
+Odaberi zdrav ovogodišnji izdanak u stadijumu prikladnom za vrstu. Bazu pripremi čistim rezom, ukloni listove koji bi bili u supstratu i umetni reznicu u rastresit, vlažan supstrat. Obezbedi svetliji zaklon bez direktnog sunca i redovno provetravanje. Pre presađivanja proveri da li je koren razvijen. Za lavandu i ruzmarin koristi [postupak po vrstama](reznice-aromaticnog-bilja.md). [NC State Extension, zelene i poluodrvenele reznice](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation)
 
 ### Izdanci, položenice i deljenje
 
@@ -105,13 +107,11 @@ Jedna matična biljka daje 3–10 podloga godišnje, 15–20 godina.
 | **Okulacija na budni pupoljak** | april–maj | ako zimsko kalemljenje nije uspelo |
 | **Okulacija na spavajući pupoljak** (T-okulacija, chip) | sredina jula–kraj avgusta | podloga u školici debljine olovke; najjeftiniji i najbrži način za veći broj sadnica |
 
-Postupak okulacije na spavajući pupoljak:
+Postupak T-okulacije:
 
-1. U julu–avgustu, kad kora podloge lako odvaja, na 10–15 cm iznad zemlje napravi rez u obliku T (ili izreži „čip”).
-2. Sa plemke uzmi pupoljak sa štitom kore, ubaci ga u rez, čvrsto poveži trakom za kalemljenje.
-3. Posle 2–3 nedelje: zelen, nabubreo petljak koji otpadne na dodir znači da se pupoljak primio.
-4. Krajem zime podlogu preseci odmah iznad pupoljka; tokom proleća lomi sve izdanke podloge.
-5. Do jeseni izraste jednogodišnja sadnica (prutić) od 1–1,5 m.
+1. Izaberi kompatibilnu podlogu u porastu, sa korom koja se lako odvaja, i zdrav zreo pupoljak iz rasta te sezone. Na glatkom delu podloge napravi plitak rez u obliku slova T. Ako se kora ne odvaja, koristi zasebno uputstvo za čip okulaciju.
+2. Izreži pupoljak sa štitom kore, uvedi ga u otvor i fiksiraj trakom za okulaciju prema tipu trake. Obeleži datum, sortu i podlogu.
+3. Po srastanju pregledaj da li je pupoljak živ, spoj čvrst, bez isušivanja ili usecanja trake. Pre početka rasta ukloni vezu ako se ne raspada sama i, prema postupku za izabranu vrstu i termin, preusmeri rast na primljeni pupoljak. Kada novi izdanak krene, uklanjaj konkurentne izdanke podloge. [NC State Extension, T-okulacija, čip okulacija i nega spoja](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation)
 
 Pravila koja odlučuju o uspehu: oštar nož, čiste ruke, kambijum podloge i plemke se moraju poklopiti bar sa jedne strane, spoj čvrsto vezan i zaštićen od isušivanja (voskom za kalemljenje), traka se olabavi kad spoj nabrekne.
 
@@ -159,9 +159,7 @@ Od godine 2 nadalje ciklus se ponavlja, pa rasadnik svake jeseni daje novu turu 
 
 ## 6. Koliko proizvesti
 
-`potreban broj = sadnice iz plana × 1,3`
-
-Dodatak od 30 % pokriva neuspeh kalemljenja (prvi put 30–50 % nije retko) i gubitke u prvoj godini voćnjaka. Za živu ogradu: dvostruki red na 30–50 cm daje oko **4–6 biljaka po metru**, tj. 100 m ograde traži 400–600 biljaka, što je najjači razlog za sopstveni rasadnik.
+U probnoj seriji podeli broj upotrebljivih sadnica brojem započetih. Kada imaš udeo veći od nule, podeli potreban broj sadnica tim udelom i zaokruži naviše radi procene koliko biljaka treba da započneš. Procenu ponovi ako menjaš sortu, metod ili uslove uzgoja. Za živu ogradu izmeri dužinu svakog planiranog reda i količinu računaj prema odabranom razmaku.
 
 ## 7. Alat i materijal
 
@@ -181,7 +179,7 @@ Dodatak od 30 % pokriva neuspeh kalemljenja (prvi put 30–50 % nije retko) i gu
 
 ## 9. Propisi
 
-Za sopstveno imanje rasadnik ne traži posebnu dozvolu. **Prodaja ili poklanjanje sadnog materijala** van gazdinstva u Srbiji podleže propisima o sadnom materijalu i zdravstvenoj zaštiti bilja (upis u registar proizvođača, zdravstveni pregled). Pre bilo kakve prodaje proveri uslove kod Ministarstva poljoprivrede (Uprava za zaštitu bilja).
+Pre prometovanja ili premeštanja sadnog materijala proveri da li za tu biljnu vrstu i namenu važe posebni uslovi. Za gajenje, registraciju i zdravstveni pregled u Srbiji pogledaj [propise i kontakt nadležne službe](propisi-i-prodaja.md#4-prodaja).
 
 ## Izvori
 

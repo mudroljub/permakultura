@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 405" role="img" aria-labelledby="title desc">
+  <title id="title">Korenov vrat i mesto kalemljenja pri sadnji</title>
+  <desc id="desc">Na preseku kalemljene sadnice mesto kalemljenja je iznad tla, korenov vrat u nivou tla, a koren se širi ispod površine bez savijanja nagore.</desc>
+  <rect width="640" height="405" rx="18" fill="#faf9f3"/>
+  <path d="M32 245H608V375H32Z" fill="#ead8b8"/>
+  <path d="M32 245H608" fill="none" stroke="#92734d" stroke-width="3"/>
+  <g fill="none" stroke="#755138" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M305 254Q280 266 260 282Q235 299 177 317M328 252Q364 268 389 294Q413 315 458 331M316 251Q313 282 330 305Q344 324 354 350" stroke-width="8"/>
+    <path d="M260 282Q224 275 198 284M245 291Q222 318 194 340M389 294Q417 281 447 291M418 319Q439 339 469 350M331 307Q303 315 285 335" stroke-width="4"/>
+  </g>
+  <path d="M310 178Q307 215 301 231Q297 243 284 252Q302 257 312 250Q324 256 343 253Q331 243 326 230Q321 217 322 174Z" fill="#ad845b" stroke="#755138" stroke-width="2"/>
+  <path d="M310 179Q308 170 316 160L319 102Q323 97 330 99L327 160Q327 172 322 178L317 184Z" fill="#ad845b" stroke="#755138" stroke-width="2"/>
+  <path d="M308 178Q315 174 324 174" fill="none" stroke="#755138" stroke-width="3"/>
+  <path d="M324 130Q341 124 351 112" fill="none" stroke="#755138" stroke-width="4" stroke-linecap="round"/>
+  <g fill="none" stroke="#465d52" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M317 177 277 154H245"/>
+    <path d="M329 240 382 205H401"/>
+    <path d="M499 250V273"/>
+  </g>
+  <g fill="#20382d" font-family="system-ui, sans-serif">
+    <text x="320" y="48" text-anchor="middle" font-size="28" font-weight="700">Dubina sadnje kalemljene voćke</text>
+    <text x="42" y="147" font-size="23" font-weight="700">Mesto kalemljenja</text>
+    <text x="42" y="176" font-size="20">iznad površine tla</text>
+    <text x="408" y="200" font-size="23" font-weight="700">Korenov vrat</text>
+    <text x="408" y="228" font-size="20">u nivou tla</text>
+    <text x="499" y="297" text-anchor="middle" font-size="20">Površina tla</text>
+  </g>
+</svg>

@@ -36,6 +36,12 @@ Na preseku za projektanta označi tri odvojene putanje vode.
 
 Drenaža odvodi vodu dok ispust funkcioniše. Hidroizolacija, nosiva konstrukcija i način zatrpavanja projektuju se prema uslovima tla i vode. Ako nema pouzdanog odvoda ili se voda zadržava, prvo uporedi druga mesta na placu za ukopani objekat. Nosivi zid uz nasip mora biti proračunat za bočni pritisak tla i vode i za opterećenja od vozila ili skladištenog materijala iznad. Kod zatvorenih prostora u dodiru sa tlom projektuj provetravanje i proveri potrebu za zaštitom od gasova iz tla, uključujući radon. [DOE, zaštita zidova ispod terena](https://bsesc.energy.gov/energy-basics/water-resistant-material) · [EPA, mere protiv ulaska radona pri gradnji](https://www.epa.gov/radon/radon-resistant-construction-basics-and-techniques)
 
+### Provera od praga do ispusta
+
+1. Uporedi kote ulaza, poda i trase odvoda. Projektantu prijavi gde se uočava visoka podzemna voda ili povrat vode niz padinu. Ako nema pouzdanog gravitacionog izlaza, proveri da li je potreban drugi položaj ili projektovana pumpa sa pristupom, alarmom i rešenjem za nestanak struje.
+2. Za ispust utvrdi prijemnik i uslove korišćenja sa nadležnom komunalnom ili vodnom službom. [Republička direkcija za vode, vodna akta](https://rdvode.gov.rs/poslovi/vodna-akta/)
+3. Pre zatrpavanja proveri pristup reviziji i da li po projektu voda nesmetano dolazi do ispusta. Posle prvog jakog pljuska pregledaj put od oluka i terena do ispusta, prag, spojeve, slivnik i mesto na kom se voda ispušta. Ako se pojavljuje podlivanje ili se izlaz ispira, zabeleži mesto i vrati se na proveru trase i kapaciteta. [DOE Building America, odvod oko temelja](https://basc.pnnl.gov/resource-guides/footing-drain-pipe) · [DOE Building America, gravitacioni ili pumpni ispust](https://basc.pnnl.gov/resource-guides/drain-or-sump-pump-installed-basements-or-crawlspaces)
+
 ## Krov ispod zemlje
 
 Na preseku odredi gde se pokrivač krova spaja sa okolnim terenom i koliko zemlje ima iznad različitih delova krova. Projektantu trebaju debljina i masa zasićenog pokrivača i projektna opterećenja od snega, vetra i održavanja, kao i eventualna dodatna opterećenja odozgo. Na nagibu treba rešiti eroziju i zadržavanje slojeva od klizanja. [EPA, smernice za zelene krovove](https://nepis.epa.gov/Exe/ZyPURL.cgi?Dockey=P100Y9NB.TXT)

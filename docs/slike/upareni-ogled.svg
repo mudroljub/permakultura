@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 350" role="img" aria-labelledby="title desc">
+  <title id="title">Raspored posuda u uparenom ogledu</title>
+  <desc id="desc">Dve posude u prvom paru raspoređene su redom A bez malča i B sa malčem. Drugi par sadrži iste varijante raspoređene redom B i A. Uslovi su slični unutar svakog para.</desc>
+  <rect width="640" height="350" rx="18" fill="#faf9f3"/>
+  <g font-family="system-ui, sans-serif" fill="#20382d" text-anchor="middle">
+    <text x="320" y="46" font-size="30" font-weight="700">Upareni ogled sa malčem</text>
+    <rect x="30" y="74" width="280" height="230" rx="12" fill="#f1ede2" stroke="#b3a589" stroke-width="2"/>
+    <rect x="330" y="74" width="280" height="230" rx="12" fill="#f1ede2" stroke="#b3a589" stroke-width="2"/>
+    <text x="170" y="113" font-size="24" font-weight="700">Par 1</text>
+    <text x="470" y="113" font-size="24" font-weight="700">Par 2</text>
+    <g fill="#c8a77f" stroke="#755138" stroke-width="3" stroke-linejoin="round">
+      <path d="M64 155H144L134 222H74Z"/>
+      <path d="M196 155H276L266 222H206Z"/>
+      <path d="M364 155H444L434 222H374Z"/>
+      <path d="M496 155H576L566 222H506Z"/>
+    </g>
+    <g fill="#8c6749">
+      <path d="M68 170H140L134 219H74Z"/>
+      <path d="M200 170H272L266 219H206Z"/>
+      <path d="M368 170H440L434 219H374Z"/>
+      <path d="M500 170H572L566 219H506Z"/>
+    </g>
+    <g fill="#dfbf78" stroke="#875c2c" stroke-width="1.5">
+      <path d="M200 171H272L274 160 260 163 249 158 239 162 227 159 214 163 198 160Z"/>
+      <path d="M368 171H440L442 160 428 163 417 158 407 162 395 159 382 163 366 160Z"/>
+    </g>
+    <g font-size="23" font-weight="700">
+      <text x="104" y="252">A</text><text x="236" y="252">B</text>
+      <text x="404" y="252">B</text><text x="536" y="252">A</text>
+    </g>
+    <g font-size="21">
+      <text x="104" y="281">bez malča</text><text x="236" y="281">sa malčem</text>
+      <text x="404" y="281">sa malčem</text><text x="536" y="281">bez malča</text>
+    </g>
+    <text x="320" y="332" font-size="22">Svaki par sadrži obe varijante</text>
+  </g>
+</svg>

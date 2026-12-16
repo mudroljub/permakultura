@@ -1,0 +1,20 @@
+title: Priručnik za permakulturu
+description: Primenjeni vodiči, pojmovnici i literatura o permakulturi za domaćinstva.
+lang: sr-Latn
+theme: minima
+
+markdown: kramdown
+kramdown:
+  input: GFM
+  hard_wrap: false
+
+header_pages:
+  - sadrzaj-knjige.md
+  - izvori.md
+
+defaults:
+  - scope:
+      path: ""
+      type: pages
+    values:
+      layout: default

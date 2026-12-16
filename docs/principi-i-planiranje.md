@@ -48,3 +48,5 @@ Na planu ucrtaj strelice za spoljne uticaje: sunce (leto/zima), vetar, mraz koji
 - Ostavi mesta za vetrobran, staze, cisternu i bar jedan „divlji” kutak.
 
 Za prvi obilazak ponesi skicu parcele i zabeleži datum, padavine prethodnih dana, senke, nivo izvora vode i mesta gde se zadržavaju lokve. U proleće na istoj skici upiši mrazišta i vreme cvetanja postojećih voćaka.
+
+Na skici sa severom i razmerom korisno je obeležiti postojeće zasade, prirodne pravce slivanja vode, pristup i najveće buduće senke krošnji i vetrobrana. Pri poređenju položaja proveri dužinu i visinsku razliku vodova, put preliva, širinu prolaza i izlaz za hladan vazduh. Uporedi minimalne temperature na višoj i nižoj tački tokom iste noći ako procenjuješ rizik od mraza.

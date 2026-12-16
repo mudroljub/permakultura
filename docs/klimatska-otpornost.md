@@ -1,6 +1,6 @@
 # Otpornost na klimatske promene
 
-Voćnjak posađen danas raste 30–60 godina, pa se planira za klimu kakva će biti, ne samo kakva je bila. U Srbiji i regionu se već beleži više vrelih dana i dužih letnjih suša, blaže zime, ranije cvetanje (zbog čega je kasni prolećni mraz opasniji, iako je mrazeva manje), i češće jake oluje i grad. Proveri trendove za svoj kraj u podacima RHMZ-a (vidi [izvori.md](izvori.md)).
+Voćnjak posađen danas raste 30–60 godina, pa se planira za klimu kakva će biti, ne samo kakva je bila. U Srbiji i regionu se već beleži više vrelih dana i dužih letnjih suša, blaže zime, ranije cvetanje (zbog čega je kasni prolećni mraz opasniji, iako je mrazeva manje), i češće jake oluje i grad. Proveri trendove za svoj kraj u [lokalnim izvorima podataka](izvori.md#lokalni-podaci-i-službe-u-srbiji).
 
 ## Suša i vrelina
 

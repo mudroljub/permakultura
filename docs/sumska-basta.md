@@ -58,7 +58,7 @@ Nikad ne sadi gusto „za kasnije proređivanje”: proređivanje se najčešće
           J
 ```
 
-Jabuka na sejancu ili MM111 u sredini; leska i ribizla u senci severno; sunčana južna strana za bilje i bobice; gumi kao azotofiksator na istočnoj strani.
+Skica prikazuje moguće uloge i strane sveta. Pre sadnje ucrtaj poluprečnike odraslih krošnji i staze za odabrane sorte i podloge, pa raspored prilagodi svetlu i vodi. Za lavandu ili ruzmarin prvo pronađi sunčanu, oceditu zonu koju možeš zalivati odvojeno od mlade voćke. [Usklađivanje voćaka i aromatičnog bilja](raspored-kultura.md) · [Dokazi i granice združene sadnje](nize-kulture.md#šta-je-provereno-u-združenoj-sadnji)
 
 ## Izvori
 

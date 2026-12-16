@@ -1,54 +1,115 @@
-# Izvori i dalje čitanje
+---
+title: Bibliografija
+---
 
-## Knjige
+# Izvori za primenjeni udžbenik iz permakulture
 
-- Bill Mollison: *Permaculture: A Designers' Manual* – osnovni udžbenik.
-- Toby Hemenway: *Gaia's Garden* – gilde i šumska bašta za male površine.
-- Martin Crawford: *Creating a Forest Garden* – šumska bašta u umerenoj klimi.
-- Stefan Sobkowiak: *The Permaculture Orchard* (knjiga i film) – komercijalni permakulturni voćnjak u hladnoj klimi.
-- Michael Phillips: *The Holistic Orchard* – zdravlje voćaka bez hemije.
-- Brad Lancaster: *Rainwater Harvesting for Drylands and Beyond* (vol. 1 i 2) – skupljanje vode i zemljani radovi.
-- Douglas Barnes: *The Permaculture Earthworks Handbook* – projektovanje jaraka, bara i nasipa.
-- P. A. Yeomans: *Water for Every Farm* – keyline sistem.
+Bibliografija prati [sadržaj udžbenika](README.md). Naučni pregledi i studije služe za procenu dokaza, savetodavni priručnici za tumačenje i primenu postupaka, a lokalne službe za podatke o klimi, zemljištu i važećim pravilima. Knjige su navedene uz katalog izdavača ili biblioteke. Mrežni priručnici, istraživanja i podaci imaju veze ka punom tekstu ili zvaničnoj stranici za preuzimanje.
 
-## Priprema terena i zemljište
+## Kako koristiti izvore
 
-- [Penn State Extension: Prepare fields for fruit trees](https://extension.psu.edu/start-farming-establishing-farmers-prepare-fields-for-fruit-trees)
-- [Penn State Extension: Orchard site preparation – bio-renovation](https://extension.psu.edu/orchard-site-preparation-bio-renovation)
-- [ATTRA/NCAT: Soils and Sites for Organic Orchards and Vineyards](https://www.ncat.org/publication/soils-and-sites-for-organic-orchards-and-vineyards/)
-- [Ontario: Soil management for orchards and vineyards](https://www.ontario.ca/page/soil-management-orchards-and-vineyards)
-- [University of Vermont: Non-chemical weed management in orchards (PDF)](https://www.uvm.edu/~orchard/fruit/treefruit/tf_horticulture/UVFRT005_NonChemWeedMgmt.pdf)
-- [KPU: Pasture to Production (PDF)](https://www.kpu.ca/sites/default/files/Pasture%20to%20Production%20Booklet_final.pdf)
-- [Michigan State University: Organic orchard planning (PDF)](https://www.canr.msu.edu/foodsystems/uploads/files/organic-orchard-planning.pdf)
+- Za istoriju permakulture i značenje njenih načela koristi radove osnivača i istorijske preglede. Za određenu tvrdnju o prinosu, vodi ili zaštiti biljaka traži istraživanje ili stručni vodič koji je zaista ispituje.
+- Pri prenosu rezultata navedi kulturu, klimu, zemljište, obim i uslove poređenja. Primer gilde može objasniti postupak slaganja biljaka, dok tvrdnja da određena kombinacija suzbija štetočinu traži podatke za taj par biljaka i štetočina.
+- Kod važnih tehničkih ili zdravstvenih postupaka navedi poglavlje, tabelu ili stranu izvora i raspon u kome uputstvo važi. Za propise zabeleži nadležnog izdavača, teritoriju i datum provere. Primer računa u udžbeniku treba jasno da navede ulazne vrednosti i jedinice.
 
-## Gilde i niže kulture
+## I. Osnove i istraživanja
 
-- [University of Wisconsin Driftless: Forest Garden Guilds (PDF)](https://www.driftless.wisc.edu/wp-content/uploads/sites/332/2013/08/Forest-Garden-Guilds.pdf)
-- [James Madison University: Plant Guilds](https://sites.lib.jmu.edu/foodforest/?p=91)
-- [Stark Bro's: How to Build a Fruit Tree Guild](https://starkbros.com/growing-guide/article/how-to-build-a-fruit-tree-guild)
-- [Southern Exposure: Planning a Fruit Tree Guild](https://www.southernexposure.com/blog/2018/01/planning-a-fruit-tree-guild)
+| Izvor | Vrsta i upotreba |
+|---|---|
+| [David Holmgren, Essence of Permaculture](https://permacultureprinciples.com/resources/free-downloads/) · [Suština permakulture na srpskom](https://files.permacultureprinciples.com/downloads/Essence_of_Pc_RS_LAT.pdf) | Besplatan autorski sažetak etike i dvanaest principa dizajna. |
+| [Bill Mollison, Permaculture: A Designers’ Manual](https://search.worldcat.org/title/29481293) | Kataloški zapis klasične knjige za istoriju i metode dizajna. |
+| [Ferguson i Lovell, Permaculture for agroecology (2014)](https://link.springer.com/article/10.1007/S13593-013-0181-6) | Recenzirani pregled otvorenog pristupa. Objašnjava više značenja permakulture i ograničenja tadašnje literature. |
+| [Krebs i Bach, Scientific Evidence of Principles for the Agroecological Design of Farming Systems (2018)](https://www.mdpi.com/2071-1050/10/9/3218) | Recenzirani pregled istraživanja koja se odnose na pojedinačne principe. Koristan za pronalaženje primarnih studija. |
+| [Reiff i saradnici, terensko poređenje permakulturnih zasada u srednjoj Evropi (2024)](https://www.nature.com/articles/s43247-024-01405-8) | Otvorena recenzirana opservaciona studija iz *Communications Earth & Environment*. Nalazi se tumače u granicama načina izbora i poređenja lokacija. |
+| [FAO, deset elemenata agroekologije](https://www.fao.org/agroecology/overview/fao-work-on-agroecology/the-10-elements-of-agroecology/) | Institucionalni okvir za raznovrsnost, kruženje resursa, otpornost i razmenu znanja. |
+| [SARE, osmišljavanje praktičnog ogleda](https://www.sare.org/publications/how-to-conduct-research-on-your-farm-or-ranch/How-to-Develop-an-On-Farm-Research-Project/) | Otvoren radni priručnik za izbor pitanja, merljivih ishoda i uporedivih uslova. Pogodan za prilagođavanje jednostavnim ogledima u domaćinstvu. |
 
-## Voda
+## II. Zemljište i kruženje hraniva
 
-- [Chelsea Green: How to Design Swales for Optimum Water Flow](https://www.chelseagreen.com/blog/design-swales-for-optimum-water-flow/)
-- [Ag Water Stewards: Keyline design](https://agwaterstewards.org/practices/keyline_design)
-- [Harvesting Rainwater (Lancaster): proračuni, dodatak 3 (PDF)](https://www.harvestingrainwater.com/wp-content/uploads/2006/05/Rainwater-Harvesting-For-Drylands-and-Beyond-Volume-1-Appendix-3.pdf)
-- [University of Warwick: Sizing rainwater tanks](https://warwick.ac.uk/fac/sci/eng/research/grouplist/structural/dtu/rwh/sizing)
+| Izvor | Vrsta i upotreba |
+|---|---|
+| [Magdoff i van Es, Building Soils for Better Crops, 4. izdanje](https://www.sare.org/resources/building-soils-for-better-crops/) | Otvoren stručni priručnik za fizička, hemijska i biološka svojstva tla, kompost, pokrovne useve i procenu zdravlja zemljišta. |
+| [USDA NRCS, Soil Health and Small-scale Agriculture](https://www.nrcs.usda.gov/conservation-basics/soil/soil-health/soil-health-and-small-scale-agriculture) | Primenjene smernice za pokrov tla, živi koren, raznovrsnost i smanjenje narušavanja tla na malim i urbanim površinama. |
+| [University of Minnesota Extension, kućno kompostiranje](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/composting-in-home-gardens) | Savetodavni vodič za materijale, vlagu, provetravanje i upotrebu biljnog komposta. |
+| [US EPA, kompostiranje kod kuće](https://www.epa.gov/recycle/composting-home) | Sastavljanje gomile, korekcija vlage i mirisa, sprečavanje pristupa glodara i završno sazrevanje. |
+| [ATTRA/NCAT, zemljište i položaj organskih voćnjaka i vinograda](https://www.ncat.org/publication/soils-and-sites-for-organic-orchards-and-vineyards/) | Savetodavni vodič za procenu položaja, svojstava tla i pripremu višegodišnjih zasada. |
 
-## Lokalni podaci (Srbija)
+## III. Voda, mikroklima i vremenski ekstremi
 
-- [RHMZ, klimatologija](https://www.hidmet.gov.rs/latin/meteorologija/klimatologija.php) i [meteorološki godišnjaci](https://www.hidmet.gov.rs/ciril/meteorologija/klimatologija_godisnjaci.php) – padavine i temperature po stanicama.
-- Poljoprivredne stručne službe (PSS) u okrugu – analiza zemljišta i lokalne preporuke za sorte.
-- Institut za voćarstvo Čačak – sorte i podloge za naše podneblje.
+| Izvor | Vrsta i upotreba |
+|---|---|
+| [FAO, Crop Evapotranspiration, Irrigation and Drainage Paper 56](https://www.fao.org/4/x0490E/x0490e00.htm) | Tehnički priručnik za evapotranspiraciju, potrebe useva i vodni bilans zone korena. |
+| [Oregon State University Extension, skupljanje kišnice za baštu](https://extension.oregonstate.edu/catalog/em-9101-harvesting-rainwater-use-garden) | Praktična osnova za slivnu površinu, procenu količine, komponente i održavanje. |
+| [Oregon State University Extension, kišne leje](https://extension.oregonstate.edu/catalog/em-9207-rain-gardens-low-impact-development-fact-sheet) | Izbor položaja, procena upijanja, dimenzionisanje i održavanje. |
+| [USDA NRCS, oblici vodne erozije](https://efotg.sc.egov.usda.gov/references/public/VA/ER1b_VA_Cropland_Erosion_Categories_and_Characteristics_Charts.pdf#page=2) | Terenski znaci površinskog spiranja, brazdi i erozije usled koncentrisanog oticanja. |
+| [FAO, navodnjavanje kap po kap](https://www.fao.org/4/s8684e/s8684e07.htm) | Uvod u komponente, način rada, filtriranje i ograničenja sistema. |
+| [Oregon State University Extension, praćenje vlažnosti zemljišta](https://extension.oregonstate.edu/catalog/em-9868-soil-moisture-monitoring-support-irrigation-scheduling) | Izbor položaja merenja i odluka o početku i trajanju zalivanja. |
+| [UC Agriculture and Natural Resources, terenska provera razvoda kap po kap](https://ucanr.edu/site/maintenance-microirrigation-systems/emitter-evaluations) | Postupak merenja pritiska i protoka na istim mestima i praćenje ujednačenosti. |
+| [Brad Lancaster, proračuni i materijali za skupljanje kišnice](https://www.harvestingrainwater.com/resource/rainwater-permaculture-handouts/) | Autorski radni materijali za proračune sliva i obrazložene primere sa terena. Primena zemljanih radova zavisi od toka preliva, zemljišta i lokalnih uslova. |
+| [USDA Forest Service, gustina vetrobrana](https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an36w03.pdf) | Tehnička beleška za poređenje visine, propusnosti i funkcije vetrozaštitnih pojaseva. |
+| [Evropska agencija za životnu sredinu, European Climate Risk Assessment](https://www.eea.europa.eu/en/analysis/publications/european-climate-risk-assessment) | Sinteza klimatskih rizika za regionalni kontekst. Za lokalne uslove koristi podatke stanice, reljef i merenja na licu mesta. |
+| [WMO, meteorološka merenja i zaštita temperaturnih senzora](https://www.weather.gov/media/epz/mesonet/CWOP-WMO8.pdf#page=58) | Tehnički izvor o zaštiti senzora od zračenja i provetravanju pri merenju temperature vazduha. |
+| [CDC, zdravstveni aspekti skupljanja kišnice](https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html) | Javnozdravstveni vodič za izvore zagađenja i razlikovanje namena vode. |
 
-## Napomena o pouzdanosti
+## IV. Biodiverzitet i odnosi u vrtu
 
-Mnoge preporuke o gildama potiču iz prakse i blogova, ne iz istraživanja; uloge biljaka (npr. „odbija štetočine”) su delom iskustvene. Brojke u ovim dokumentima (razmaci, količine vode) su okvirne i treba ih proveriti sa lokalnom stručnom službom i sopstvenim posmatranjem.
+| Izvor | Vrsta i upotreba |
+|---|---|
+| [USDA NRCS, agrošumarski sistemi](https://www.nrcs.usda.gov/conservation-basics/land/forests/agroforestry-systems) | Stručni pregled zaštitnih pojaseva, gajenja između redova drveća, šumskog uzgoja i drugih agrošumarskih praksi. |
+| [Tamburini i saradnici, poljoprivredna raznovrsnost i funkcije ekosistema (2020)](https://doi.org/10.1126/sciadv.aba1715) | Recenzirana sinteza meta-analiza različitih praksi. Za pojedinačnu kombinaciju kultura proveriti koji je tip raznovrsnosti obuhvaćen. |
+| [Xerces Society, staništa za oprašivače u vrtovima](https://xerces.org/pollinator-conservation/yards-and-gardens) | Stručna uputstva za hranu, gnežđenje i zaklon. Liste severnoameričkih vrsta treba zameniti lokalno odgovarajućim izborom. |
+| [University of California IPM, integrisana zaštita u vrtu](https://ipm.ucanr.edu/what-is-ipm/) · [Penn State Extension, prepoznavanje uzroka oštećenja](https://extension.psu.edu/diagnosing-a-plant-problem-101) | Okvir za prevenciju, identifikaciju, praćenje i izbor mere. |
+| [University of Minnesota Extension, združena sadnja](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens) · [Gontijo i saradnici, ogled sa cvetnim biljkama i krvavim vašima](https://www.sciencedirect.com/science/article/pii/S104996441300056X) | Specifične kulture i štetočine za koje su proveravane kombinacije. |
+| [University of Minnesota Extension, uzgoj kokošaka za jaja](https://extension.umn.edu/agriculture/animals-and-livestock/poultry/raising-chickens-for-eggs) | Praktičan izvor o smeštaju i nezi malog jata. |
+| [Toby Hemenway, Gaia’s Garden](https://www.chelseagreen.com/product/gaias-garden/) · [Martin Crawford, Creating a Forest Garden](https://www.bloomsbury.com/us/creating-a-forest-garden-9780857845535/) | Knjige za ilustracije kućnih sistema, gildi i višeslojne sadnje u umerenoj klimi. Predlozi kombinovanja biljaka mogu da posluže kao polazište za lokalnu probu. |
 
-## Projektovanje i tehničke provere
+## V. Gajenje biljaka
 
-- [PSSS, agrohemijska analiza zemljišta](https://www.psss.rs/forums/topic/agrohemijska-analiza-zemljista/) i [Penn State Extension, planiranje i sadnja voćnjaka](https://extension.psu.edu/beginning-grower-planning-and-planting-an-orchard).
-- [FAO, skupljanje kišnice sa krova](https://www.fao.org/family-farming/detail/en/c/1619225/) i [FAO, sistem kap po kap](https://www.fao.org/4/s8684e/s8684e07.htm).
-- [USDA, projektovanje gustine vetrobrana](https://www.fs.usda.gov/nac/assets/documents/agroforestrynotes/an36w03.pdf) i [RHS, kruškina rđa](https://www.rhs.org.uk/disease/pear-rust).
-- [JRC, PVGIS](https://re.jrc.ec.europa.eu/pvg_tools/en/) i [EPS, postupak za kupca-proizvođača](https://www.eps.rs/lat/snabdevanje/Stranice/kupac-proizvodjac.aspx).
-- [MGSI, energetska efikasnost zgrada](https://www.mgsi.gov.rs/cir/dokumenti/pravilnik-o-energetskoj-efikasnosti-zgrada) i [DOE, kontrola prolaska vodene pare](https://bsesc.energy.gov/energy-basics/vapor-barriers).
+| Izvor | Vrsta i upotreba |
+|---|---|
+| [University of Minnesota Extension, setva povrća](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-the-vegetable-garden) · [uzdignute leje](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/raised-bed-gardens) · [gajenje u posudama](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/fertilizing-and-watering-container-plants) | Stručni vodiči za temperature setve, izbor leje, smenu biljaka i negu supstrata na malim površinama. |
+| [NC State Extension, razmnožavanje biljaka](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation) | Poglavlje priručnika o semenu, reznicama, deljenju i kalemljenju. |
+| [Iowa State University Extension, čuvanje semena i provera klijavosti](https://yardandgarden.extension.iastate.edu/how-to/how-store-seeds-and-test-germination-rates) · [University of Minnesota Extension, proizvodnja rasada](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors) | Postupci za proveru semena, setvu, podešavanje svetla i kaljenje. |
+| [University of Maryland Extension, planiranje povrtnjaka](https://extension.umd.edu/resource/planning-vegetable-garden-0) · [povrće u posudama](https://extension.umd.edu/resource/planting-vegetables-containers) · [sukcesivna setva](https://www.extension.umd.edu/resource/vegetable-succession-and-companion-planting) | Izbor prema prostoru i svetlu, setva u više termina i planiranje smene biljnih porodica. |
+| [USDA Forest Service, rasadničke prakse za drvenaste vrste](https://fs.usda.gov/nsl/Wpsm%202008/Chapter%207.pdf) | Tehnički priručnik za materijal, klijanje i setvu, rad u rasadniku i gajenje u kontejnerima. |
+| [Forest Research, crni bor](https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/pinus-nigra/) · [obična jela](https://www.forestresearch.gov.uk/tools-and-resources/seed-storage/abies-alba/) · [USDA Forest Service, gajenje drvenastih sadnica](https://www.fs.usda.gov/rm/pubs_series/rmrs/gtr/rmrs_gtr274.pdf) | Predtretman za odabrane vrste, klijanje, nega i kaljenje. |
+| [University of Maryland Extension, voće u domaćinstvu](https://extension.umd.edu/resource/starting-home-fruit-garden) · [jabuke i kruške](https://extension.umd.edu/resource/growing-apple-and-pear-trees-home-garden) | Izbor terena, priprema zasada, podloge i oprašivanje. Prinosi, sortiment i razmaci se prilagođavaju uslovima i nameni domaćinstva. |
+| [RHS, dunja](https://www.rhs.org.uk/fruit/quince/grow-your-own) · [RHS, šljiva](https://www.rhs.org.uk/fruit/plums/grow-your-own) · [University of Minnesota Extension, koštičavo voće](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-stone-fruits-in-the-home-garden) · [University of Florida Extension, dud](https://gardeningsolutions.ifas.ufl.edu/plants/edibles/fruits/mulberry/) | Uslovi gajenja, izbor sadnice, nega i berba prema vrsti. |
+| [Cornell Cooperative Extension, osnove proizvodnje lavande](https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/e/1628/files/2017/04/Lavender-Production-Basics-in-Northeastern-New-York-2021-revised.pdf) · [Illinois Extension, ruzmarin](https://extension.illinois.edu/herbs/rosemary) | Praktični vodiči za drenažu, izbor sorti, prezimljavanje i izbor zaštićenog mesta. |
+| [RHS, lavanda](https://www.rhs.org.uk/plants/lavender/growing-guide) · [RHS, ruzmarin](https://www.rhs.org.uk/herbs/rosemary/grow-your-own) · [RHS, poluodrvenele reznice](https://www.rhs.org.uk/propagation/semi-ripe-cuttings) | Nega, izbor reznice, ožiljavanje, presađivanje i prezimljavanje. |
+| [University of Minnesota Extension, produženje sezone](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/extending-the-growing-season) | Savetodavni vodič za pokrivače, niske tunele i plastenike, sa primerima provetravanja. |
+
+## VI. Čuvanje i prerada
+
+| Izvor | Vrsta i upotreba |
+|---|---|
+| [National Center for Home Food Preservation, USDA Complete Guide to Home Canning](https://nchfp.uga.edu/resources/P20) | Tehnički izvor za proverene postupke kućnog konzervisanja. Za recept je važna celina uputstva, uključujući namirnicu, ambalažu, postupak i uslove obrade. |
+| [Colorado State University Extension, sušenje voća](https://extension.colostate.edu/resource/drying-fruits/) · [NCHFP, sušenje bilja](https://nchfp.uga.edu/how/dry/herbs-specialty-foods/herbs/) · [NCHFP, pakovanje i čuvanje](https://nchfp.uga.edu/how/dry/recipes/packaging-and-storing-dried-foods/) | Predtretmani, temperature, znaci osušenosti i kontrola kondenzacije pre skladištenja. |
+| [UC Davis, solarna sušara](https://horticulture.ucdavis.edu/sites/g/files/dgvnsk1816/files/extension_material_files/drying-fruit-vegetables-chimney-solar-dryer.pdf) | Postavljanje tacni i prolaz vazduha kroz komoru sa proizvodom. |
+| [Blumenthal i saradnici, metanol u voćnim destilatima (2021)](https://www.mdpi.com/1420-3049/26/9/2585) | Recenzirani pregled za proveru tvrdnji o nastanku metanola i kontroli procesa u poglavlju o voćnim destilatima. |
+| [Evropska komisija, smanjenje etil-karbamata u destilatima od koštičavog voća](https://eur-lex.europa.eu/eli/reco/2016/22/oj) · [OSHA, bezbednost proizvodnje pića](https://www.osha.gov/sites/default/files/enforcement/directives/den_cpl_04_00_002.pdf#page=9) | Nastanak kontaminanata i rizici radnog prostora pri fermentaciji i destilaciji. |
+| [Penn State Extension, analize vina](https://extension.psu.edu/wine-analytical-labs-how-your-winery-can-use-them) · [priprema jabukovog sirćeta](https://extension.psu.edu/making-cider-vinegar-at-home) | Praćenje sirovine i vrenja, provere pre flaširanja i upotreba domaćeg sirćeta. |
+| [NC State Extension, lavanda i eterično ulje](https://newcropsorganics.ces.ncsu.edu/herb/lavender-history-taxonomy-and-production/) | Stručni pregled gajenja, berbe i prerade. Prinos iz jednog rada ili podneblja koristiti uz podatke o sorti, biomasi i postupku. |
+| [Ontario Ministry of Agriculture, berba lavande](https://www.ontario.ca/page/growing-lavender-ontario-introduction-prospective-growers) · [ISO 3515, ulje prave lavande](https://www.iso.org/standard/36253.html) · [Pereira i saradnici, mikrobiološka stabilnost hidrolata](https://revistafitos.far.fiocruz.br/index.php/revista-fitos/article/download/1974/1822/14762) | Evidencija sirovine, identitet ulja i mikrobiološko praćenje vodenog destilata. |
+
+## VII. Energija, objekti i sanitarni sistemi
+
+| Izvor | Vrsta i upotreba |
+|---|---|
+| [Zajednički istraživački centar Evropske komisije, PVGIS](https://joint-research-centre.ec.europa.eu/photovoltaic-geographical-information-system-pvgis/general-information_en) · [PVGIS alat](https://re.jrc.ec.europa.eu/pvg_tools/en/) | Dokumentacija i alat za procenu proizvodnje fotonaponskog sistema prema lokaciji i orijentaciji. |
+| [U.S. Department of Energy, pasivna solarna kuća](https://www.energy.gov/sites/default/files/2021-08/ES-Passive%20Solar%20design_081321.pdf) · [kontrola vodene pare](https://bsesc.energy.gov/energy-basics/vapor-barriers) | Uvod u zasenu i toplotni omotač, kao i u odnos materijala i prolaza vlage. Za konkretne objekte merodavni su lokalni zahtevi i projektni podaci. |
+| [Svetska zdravstvena organizacija, smernice za sive vode i sanitarne materijale u poljoprivredi](https://www.who.int/publications/i/item/9241546859) | Stručni okvir za izvore rizika, izloženost i mere zaštite. Osnova za uređivanje poglavlja o sanitarnim sistemima. |
+| [WHO, planiranje bezbedne sanitacije](https://www.who.int/publications/i/item/9789240062887) · [paketi sanitarnih pregleda](https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/sanitation-safety/sanitation-inspection-packages) | Pregled celog puta otpadnih tokova i kontrola sistema tokom upotrebe. |
+| [Building America Solution Center, odvod oko temelja](https://basc.pnnl.gov/resource-guides/footing-drain-pipe) · [Republička direkcija za vode, vodna akta](https://rdvode.gov.rs/poslovi/vodna-akta/) | Tehnički pristup ispustu, pregledu odvoda i utvrđivanju lokalnih uslova. |
+| [HSE, rad sa poljoprivrednom mehanizacijom](https://www.hse.gov.uk/agriculture/topics/machinery/safe-use-1.htm) · [Iowa State University Extension, korišćenje i trošak mehanizacije](https://www.extension.iastate.edu/agdm/crops/pdf/a3-21.pdf) | Kontrola mašina, zaustavljanje i poređenje kupovine, najma i usluge. |
+
+## Lokalni podaci i službe u Srbiji
+
+| Izvor | Vrsta i upotreba |
+|---|---|
+| [RHMZ, meteorološki godišnjaci](https://www.hidmet.gov.rs/latin/meteorologija/klimatologija_godisnjaci.php) | Zvanični podaci o padavinama, temperaturama i drugim uslovima po stanicama. Uz podatak upisati stanicu, period i udaljenost od terena. |
+| [Poljoprivredne savetodavne i stručne službe, bilteni](https://www.psss.rs/bilteni/) · [agrohemijska analiza zemljišta](https://www.psss.rs/forums/topic/agrohemijska-analiza-zemljista/) | Lokalni savetodavni materijali o usevima, zemljištu i zaštiti. Uz preporuku zabeležiti područje i autora biltena. |
+| [SEPA, stanje zemljišta](https://sepa.gov.rs/zemljiste-2/) | Agencijski monitoring i izveštaji kao kontekst za kvalitet zemljišta, naročito kad postoji sumnja na zagađenje. |
+| [Institut za voćarstvo Čačak, katalog sorti i podloga 2024/25](https://institut-cacak.org/pdf/sadnice_2024-2025.pdf) | Primer lokalnog sortimenta, podloga i navedenih rokova zrenja. Podaci o nabavci i cenama odnose se na godinu kataloga. |
+| [Uprava za zaštitu bilja, sredstva za zaštitu bilja](https://uzb.minpolj.gov.rs/plant-protection-products/?pismo=lat) | Zvanična polazna tačka za proveru registracije i nadležnosti. Pri citiranju se upisuje naziv konkretnog registra i datum pristupa. |
+| [Ministarstvo građevinarstva, energetska efikasnost zgrada](https://www.mgsi.gov.rs/cir/dokumenti/pravilnik-o-energetskoj-efikasnosti-zgrada) | Zvanična polazna tačka za proveru propisa u poglavlju o objektima. |

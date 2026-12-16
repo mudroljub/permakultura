@@ -10,6 +10,10 @@ Da bismo pravili sisteme za navodnjavanje potrebno je upoznati standardne vrste 
 
 Kod rezervoara otvorenog prema atmosferi, pritisak vode koja miruje zavisi od visinske razlike između površine vode i mesta na kome posmatramo pritisak. Približno **svaki metar visinske razlike daje 0,1 bar**.
 
+![Presek gravitacionog sistema sa vertikalnom merom od površine vode u otvorenom rezervoaru do kapljača. Isprekidana linija u rezervoaru označava najniži radni nivo vode.](../slike/visina-vode-i-pritisak.svg)
+
+*Pri izboru kapljača proveri visinsku razliku i pri najnižem radnom nivou, kada je raspoloživ statički pritisak najmanji.*
+
 Na primer, IBC rezervoar od 1000 L sa površinom vode 1 m iznad česme daje oko **0,1 bar na česmi dok nema protoka**. Zapremina od 1000 L određuje zalihu vode, a ne pritisak; kako se rezervoar prazni i površina vode spušta, pritisak opada.
 
 Ako rezervoar podignemo 2 m, a izlaz creva ostane pri zemlji, na tom izlazu dobijamo približno 0,2 bara više raspoloživog pritiska. Pritisak na česmi samog rezervoara ostaje isti, jer se česma podiže zajedno sa njim.
@@ -86,6 +90,25 @@ Naš zeleni automatski tajmer ima ženski navoj 3/4″ na ulazu i muški navoj 3
 
 1. Zabeleži najniži radni nivo izvora vode, visinu najvišeg kapljača i dužinu najduže trase. Za gravitacioni razvod to je polazna tačka za najmanji raspoloživi pritisak.
 2. Na kraju planirane trase izmeri vreme punjenja kofe i izračunaj protok kao `litri × 3.600 / sekunde` u l/h. Merenje na otvorenom kraju daje orijentaciju. Za proveru radnog pritiska meri sa otvorenom zonom i ugrađenim filterom, tajmerom i kapljačima.
-3. Postavi posudice ispod prvog i poslednjeg kapljača i uporedi količinu za isto vreme. Ponovi pri niskom nivou vode i proveri zemlju posle zalivanja. Ako je razlika velika, proveri filter, suženja i visinske razlike. Po potrebi podeli razvod na kraće zone ili izaberi kapljače za dostupan pritisak.
+3. Na probnoj ili postojećoj zoni izmeri [radni pritisak i isporuku kapljača](#provera-pritiska-protoka-i-ujednačenosti). Koristi i najniži nivo vode pri kojem planiraš zalivanje.
+
+## Provera pritiska, protoka i ujednačenosti
+
+Pripremi manometar prikladnog opsega, spojnicu sa mernim priključkom, merne posude i štopericu. Pusti zonu sa brojem otvorenih ventila koji koristiš pri uobičajenom radu. Pregledaj curenja, previjena creva, otvorenost ventila i stanje izvora. Očisti filter i isperi linije prema uputstvu pre referentnog merenja. Pre otvaranja filtera ili rastavljanja priključaka zaustavi dovod i rastereti pritisak. [UC Agriculture and Natural Resources, provera razvoda kap po kap](https://ucanr.edu/site/maintenance-microirrigation-systems/emitter-evaluations)
+
+1. **Izvor i filter.** Dok zona radi, očitaj pritisak na dovodu i sa obe strane filtera, ako priključci to omogućavaju. Uporedi pad kroz filter sa njegovom specifikacijom ili zabeleženim padom pri čistom filteru i sličnom protoku.
+2. **Razvod.** Očitaj pritisak iza regulatora i na početku i kraju reprezentativnih redova. Obuhvati bliske, udaljene, visoke i niske tačke. Uporedi sa radnim opsegom komponenti. Kod gravitacionog dovoda ponovi probu pri najnižem radnom nivou.
+3. **Protok.** Očitaj ukupnu potrošnju zone na vodomeru tokom odmerenog vremena, ako ga imaš. Za isporuku pojedinačnih kapljača skupljaj vodu jednak broj sekundi ispod više kapljača istog modela i nazivnog protoka. Biraj mesta uz tačke gde si merio pritisak. Izračunaj protok iz zapremine u litrima pomnožene sa 3.600 i podeljene vremenom u sekundama.
+4. **Ujednačenost.** Uporedi početak i kraj linija i zabeleži najslabije kapljače. Ako imaš reprezentativan uzorak podeljiv na četiri jednaka dela, sortiraj protoke. Prosek najslabije četvrtine podeli prosekom svih i pomnoži sa 100 za procenu ujednačenosti donje četvrtine. Ponavljaj na istim mestima i pri istim uslovima kako bi pratio promene. [UC Agriculture and Natural Resources, tumačenje protoka i ujednačenosti](https://ucanr.edu/site/maintenance-microirrigation-systems/professional-evaluation)
+
+| Nalaz | Gde tražiš uzrok |
+|---|---|
+| Pritisak je nizak već na dovodu dok zona radi. | Proveri nivo vode, raspoloživi protok izvora i koliko je zona otvoreno. |
+| Iza filtera pritisak je znatno niži nego ispred njega pri istom protoku. | Uporedi pad sa dozvoljenim padom iz uputstva. Po potrebi očisti filter i ponovi merenje. |
+| Pritisak opada prema kraju linije ili je prenizak na najvišoj tački. | Proveri pad duž trase, lokalna suženja, curenja i visinu. Ispitaj da li kraće ili odvojeno napajane zone rešavaju problem. |
+| Pritisak je dobar, a pojedini kapljači daju manje vode. | Proveri da li su istog tipa kao ostali i da li su zapušeni. Isperi liniju i servisiraj prema uputstvu. |
+| Isporuka je slična, ali je tlo na nekim mestima suvo. | Proveri položaj kapljača, teksturu tla, dubinu i širinu navlažene zone. |
+
+Posle promene ponovi merenja na istim mestima. Trajanje ciklusa podesi tek kada znaš da voda u dovoljnoj meri stiže i do dela zone koji dobija najmanje. [University of Florida IFAS, provera i održavanje razvoda](https://ask.ifas.ufl.edu/publication/HS388) · [Kada i koliko zalivati](KADA_ZALIVATI.md)
 
 [FAO, elementi sistema kap po kap i filtriranje](https://www.fao.org/4/s8684e/s8684e07.htm) · [Izbor sistema](SISTEMI.md) · [Očuvanje vode](OCUVANJE_VODE.md)

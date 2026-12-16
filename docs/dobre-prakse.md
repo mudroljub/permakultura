@@ -6,31 +6,33 @@
 - **Otporne i stare sorte:** lokalne sorte (npr. jabuke budimka, kožara, petrovača; šljiva požegača) uporedi prema konkretnim bolestima, podlozi i uslovima u kojima su gajene. Kod novih sorti traži otpornost na čađavu krastavost (oznaka Vf ili „otporna na krastavost”), npr. topaz, florina, rebeka.
 - **Oprašivači:** većina jabuka, krušaka i trešanja traži drugu sortu koja cveta u isto vreme. Proveri tablicu oprašivača kod rasadnika.
 - **Mraz:** kajsija i breskva cvetaju rano; sadi ih na topliji, viši deo placa ili biraj kasnije sorte.
-- **Podloga** određuje veličinu stabla, dubinu korena i otpornost na sušu. Za permakulturni voćnjak bez navodnjavanja bolje su bujne i srednje bujne podloge (sejanac, MM106, MM111 za jabuku; džanarika ili sejanac za šljivu) nego patuljaste (M9), koje traže kolac i zalivanje ceo život.
+- **Podloga** utiče na veličinu stabla, prilagođenost zemljištu, oslonac i način nege. Traži podatke za tačnu kombinaciju sorte i podloge, uključujući osetljivost na sušu i zadržavanje vode. [University of Minnesota Extension, izbor podloge jabuke](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-apples)
 
 ## Sadnja
 
 - Sadnice kupuj od registrovanog rasadnika, zdrave, sa razvijenim korenom.
-- Sadi tokom mirovanja: jesen (novembar, bolje na lakim zemljištima) ili rano proleće (mart, bolje na teškim i vlažnim).
-- Jama šira nego dublja (oko 60–80 cm širine); koren ne savijati.
-- **Mesto kalemljenja 5–10 cm iznad zemlje**, inače se plemka ukoreni i gubi se efekat podloge.
+- Sadnicu golog korena sadi tokom mirovanja kada zemlja nije smrznuta ili prezasićena. Do sadnje čuvaj koren pokriven i vlažan.
+- Rupu iskopaj dovoljno široko da se koren raširi bez savijanja. Dubinu odredi prema korenovom vratu ili prvom glavnom korenu.
+- Mesto kalemljenja ostavi iznad zemlje u skladu sa uputstvom za vrstu i podlogu.
 - Zemlju oko korena blago učvrsti rukom i zalij pri sadnji da nalegne oko korena. Korenov vrat ostavi u ravni okolnog tla, a kalem iznad njega. [University of Minnesota Extension, sadnja jabuke](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/growing-apples)
-- Kolac sa strane odakle duva vetar, vezivanje u obliku osmice, bez žice.
+- Ako sadnica ili podloga zahteva oslonac, postavi ga tako da veza ne useca koru. Redovno pregledaj vezu i proveri da li je oslonac privremen ili trajno potreban prema podlozi.
 - Štitnik za stablo (mreža ili spirala) protiv zečeva i srna; ograda ako ima srna.
 - Malč odmah posle sadnje.
+- Tokom prijema proveravaj vlagu korenove grude i zemlje oko nje. Beleži novi porast, venuće, pomeranje sadnice i stanje zaštite. [University of Minnesota Extension, sadnja i prijem stabala](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/planting-and-transplanting-trees-and-shrubs)
+
+![Presek kalemljene voćke. Mesto kalemljenja je iznad tla, korenov vrat u nivou površine, a koren se širi ispod nje.](slike/korenov-vrat-i-kalem.svg)
 
 ## Rez
 
 - Mlade voćke se oblikuju prvih 3–4 godine (piramida ili otvorena vaza), posle se samo održavaju.
-- Zimski rez (februar–mart) podstiče rast; letnji rez (jul–avgust) ga smiruje i bolji je za koštičave vrste (manje bolesti kroz rane).
-- Koštičavo voće (trešnja, višnja, šljiva, kajsija) seći leti ili posle berbe, po suvom vremenu.
+- Termin zahvata izaberi prema vrsti, uzrastu i riziku bolesti rana. Za preporuke po vrstama pogledaj [kartice za voćke](pet-vocnih-vrsta.md).
 - Prvo se seku suve, bolesne i grane koje se ukrštaju, pa grane koje rastu ka unutra.
 - Alat čist i oštar; između bolesnih stabala dezinfikovati (alkohol).
-- Orezano granje: usitniti za malč ili složiti u gomilu za ježeve i korisne insekte.
+- Zdravo orezano granje možeš usitniti za malč. Za zaraženi materijal primeni način uklanjanja koji odgovara potvrđenom uzroku.
 
 ## Praćenje bolesti i štetočina
 
-Pregledaj pupoljke, mlade listove i plodove, zabeleži simptome i utvrdi uzrok pre tretiranja. Higijena, otporne sorte i stanište za korisne insekte smanjuju rizik od štete. [University of Minnesota Extension, upravljanje biljnim bolestima](https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden)
+Pregledaj pupoljke, mlade listove i plodove. Zabeleži šta je zahvaćeno i vrati se na ista stabla da proveriš širenje. Prati [postupak od simptoma do izbora mere](zdravlje-biljaka.md). [University of Minnesota Extension, upravljanje biljnim bolestima](https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden)
 
 - **Staništa za predatore:** živa ograda, gomile kamena i granja (ježevi, gušteri), kućice za sinice (jedna sinica nahrani mlade hiljadama gusenica), kućice za kukuvije i sove (voluharice), poletarke za ptice grabljivice (motka 2–3 m sa prečkom).
 - **Cveće ceo period sezone:** hrana za bubamare, zlatooke i osice parazitoide.

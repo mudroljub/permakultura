@@ -1,0 +1,17 @@
+---
+---
+
+@import "minima";
+
+@media screen and (max-width: 600px) {
+  .page-content table {
+    display: block;
+    max-width: 100%;
+    overflow-x: auto;
+  }
+
+  .page-content th,
+  .page-content td {
+    min-width: 7rem;
+  }
+}

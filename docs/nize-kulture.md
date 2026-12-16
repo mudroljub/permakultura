@@ -1,18 +1,17 @@
 # Niže kulture između voćaka
 
-U permakulturi voćka ne stoji sama u travi, nego u **gildi**: zajednici biljaka u kojoj svaka ima zadatak. Ispod i oko voćaka su takođe spratovi šumske bašte: visoko drveće, niže drveće, žbunje, zeljaste biljke, pokrivači tla, korenasto povrće i puzavice.
+Na skici označi koliko sunca dopire do zemlje, dokle idu krošnje odraslih stabala, kuda prolazi zalivanje i gde mora da prođe kosačica. Za malu probnu sadnju izaberi jednu ulogu, recimo cvetni resurs, pokrivanje tla ili dodatnu berbu. Zajednicu biljaka sa dodeljenim ulogama u šumskoj bašti često zovu gilda.
 
 ## Uloge u gildi
 
 | Uloga | Šta radi | Primeri za naše podneblje |
 |---|---|---|
 | Azotofiksatori | preko mikroorganizama na korenu vezuju azot iz vazduha; deo azota postaje dostupan razlaganjem biljne mase | bela i crvena detelina, grahorica, lucerka na prikladnom tlu |
-| Malčeri (seci i baci) | daju mnogo lisne mase za malč | gavez 'Bocking 14', rabarbara, artičoka, čičak |
+| Biljke za otkos | daju lisnu masu za površinski malč | gavez i druge vrste čiji se otkos i širenje mogu kontrolisati |
 | Duboko ukorenjene biljke | obezbeđuju pokrov i daju biomasu za košenje | cikorija, hajdučka trava |
-| Privlače korisne insekte | hrane oprašivače i predatore štetočina (bubamare, osolike muve, osice) | hajdučka trava, mirođija, komorač, morač, facelija, boražina, neven, kim, dragoljub |
+| Cvetni resurs | obezbeđuje polen i nektar tokom cvetanja | izaberi vrste prema [rasporedu cvetanja i poseti insekata](oprasivaci.md) |
 | Začinsko i jestivo bilje | daje dodatni prinos i cvet ako se ostavi da procveta | vlašac, mirođija, majčina dušica |
-| Potiskivači trave | gust pokrivač ili lukovice u krugu oko stabla da trava ne ulazi | narcisi i lukovi u prstenu po ivici krošnje, beli luk, gavez, jagode, zimzelen |
-| Prizemni pokrivači | čuvaju vlagu, guše korov | jagode, šumske jagode, majčina dušica, detelina, puzava nana (kontrolisati) |
+| Prizemni pokrivači | pokrivaju otvoreno tlo i zauzimaju prostor na kojem bi se razvijali korovi | jagode, šumske jagode, majčina dušica ili detelina, prema svetlu i vodi |
 
 ## Primer gilde oko jabuke
 
@@ -25,25 +24,31 @@ U permakulturi voćka ne stoji sama u travi, nego u **gildi**: zajednici biljaka
    narcis · gumi (grm) · narcis
 ```
 
-- Gavez i lukovice na **ivici krošnje** (tamo su upijajući koreni i tamo se baca malč).
+- Gavez i lukovice sa skice postavi tamo gde ima dovoljno svetla, mogu da se održavaju i ostavljaju pristup stablu.
 - Uz mlado stablo ostavi pojas bez živog pokrivača, sa malčem odmaknutim od kore i vidljivim korenovim vratom. Biljke sa skice probaj van tog pojasa. [University of Minnesota Extension, uspostavljanje mladih stabala](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/watering-newly-planted-trees-and-shrubs)
 - Posmatraj skicu kao izbor biljaka za probu. Zaštitu od voluharica, praćenje štetočina i prihranu planiraj zasebno, prema stanju voćke.
 
 ## Između redova
 
-- **Mlad voćnjak (prvih 3–5 godina)** ima mnogo slobodnog sunca. Tu idu:
-  - povrće u lehama (tikve, pasulj, krompir, kupus) – daje prinos dok voće ne rodi;
-  - bobičasto voće: ribizla, ogrozd, aronija, malina, kupina bez trnja, josta; podnose polusenku i ostaju kad krošnje porastu;
-  - zelenišno đubrivo ili cvetna livada.
-- **Zreo voćnjak:** livada od trave, detelina i cveća koja se kosi 2–4 puta godišnje, s tim da se pokosi naizmenično (svaki drugi red), da uvek ima cveća za korisne insekte. Senovito žbunje i lekovito bilje ispod krošnji.
+- U mladom voćnjaku prvo proveri koliko prostora i sunca ostaje izvan pojasa bez trave oko stabla. Privremeni usev izaberi prema vodi i dostupnosti za održavanje.
+- Kad krošnje porastu, ponovo proceni svetlost pre nego što ostaviš bobičaste kulture ili dodaš trajni pokrivač. Ako je cilj kontinuitet cvetanja u međuredu, kosi odvojene delove prema tome gde još ima cveta i gde je potreban pristup.
 
 ## Šta ne saditi uz voćke
 
 - Gustu travu do samog stabla (najjača konkurencija za azot i vodu kod mladih voćaka).
 - Kukuruz i suncokret blizu mladih sadnica (senka, voda).
-- Orah blizu jabuka, krušaka, borovnica (juglon).
 - Agresivne biljke bez kontrole: nana, obični gavez (iz semena), čičoka – šire se i teško se uklanjaju.
-- Krompir i paradajz odmah uz koštičavo voće nije zabranjeno, ali dele neke bolesti (verticilijum); drži razmak.
+- Ako je u tlu potvrđena bolest koju dele različite kulture, proveri domaćine i istoriju gajenja sa stručnom službom. Sama udaljenost susednih biljaka nije dovoljna odluka za bolesti koje opstaju u tlu. [Integrisana zaštita i dijagnostika](zdravlje-biljaka.md)
+
+## Šta je provereno u združenoj sadnji
+
+| Kombinacija i nalaz | Granica primene |
+|---|---|
+| Cvetni alisum (*Lobularia maritima*) privukao je prirodne neprijatelje i smanjio broj krvavih vaši u ogledu sa jabukama u američkoj saveznoj državi Vašington. | Posmatran je određeni usev i određena štetočina. Ako probaš cvetnu traku, beleži prisustvo korisnih insekata i broj kolonija na istim stablima. |
+| U ogledima s kupusnjačama, neke kupusnjače poput rukole i slačice privlačile su buvače kao biljke mamci. | Potrebno je pratiti i mamac i glavni usev. Pre odluke proveri postupak za identifikovanu štetočinu i plan postupanja sa napadnutim mamcem. |
+| Za tvrdnju da kadifica ili mladi luk odbijaju buvače od svih kupusnjača ima malo direktnih dokaza, a rezultati se razlikuju. | Za lokalnu probu uporedi delove leje sa i bez prateće kulture, uz iste uslove i pregled svežih oštećenja. |
+
+[Gontijo i saradnici, ogled u voćnjaku jabuke](https://www.sciencedirect.com/science/article/pii/S104996441300056X) · [University of Minnesota Extension, ogledi i granice združene sadnje](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/companion-planting-in-home-gardens)
 
 ## Kada sejati
 

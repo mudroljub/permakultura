@@ -1,56 +1,48 @@
-# Obrada i nega zemljišta
+# Pokrivanje i nega zemljišta
 
-Zemlja u voćnjaku se gradi odozgo, kao u šumi: lišće, malč i koren biljaka hrane gliste i gljive, a one prave strukturu. Oranje i prekopavanje tu strukturu ruše, a gljivične mreže (mikoriza) koje voćkama donose vodu i fosfor trgaju.
+Prođi kroz leju ili red i obeleži gde je zemlja gola, gde trava ulazi u zonu mladih sadnica i gde ostaje voda posle kiše. Za svako mesto izaberi živ pokrivač ili površinski malč. Ostavi prolaz za rad i pristup razvodu za zalivanje. Ako je rast već usporen, pregledaj koren i tlo i pogledaj [nalaz analize](analiza-zemljista.md) pre prihrane.
 
 ## Osnovna pravila
 
-1. **Zemlja nikad gola.** Uvek pod malčem, travom ili biljkama.
-2. **Bez prevrtanja.** Rastresa se vilama ili podrivačem; ne ore se i ne frezira.
-3. **Uvek živ koren u zemlji.** Višegodišnje biljke i pokrovni usevi hrane život u zemlji tokom cele godine.
-4. **Raznovrsnost biljaka.** Različiti koreni hrane različite organizme.
-5. **Organska materija ostaje na placu.** Lišće, pokošena trava, usitnjeno granje.
+| Mesto | Pokrivač i održavanje |
+|---|---|
+| Međured voćnjaka ili stalna staza | Održavaj nizak biljni pokrivač koji podnosi predviđeni saobraćaj. Kosi i proveravaj da li ulazi u red. |
+| Zona korena mlade voćke | Suzbij travu i postavi malč. Proveravaj vlažnost ispod pokrivača i stanje kore pri dnu stabla. |
+| Povrtnjak između dve kulture | Ako ima vremena za nicanje i plansko uklanjanje pre naredne setve, razmotri pokrovni usev prema sezoni. U kraćem prekidu možeš pokriti praznu zemlju suvim biljnim materijalom. |
+| Leja s direktnom setvom | Oslobodi red za setvu i nicanje. Vraćaj rastresit malč između redova kada su biljke dovoljno porasle da ih ne prekrije. |
+
+[University of Minnesota Extension, pokrivanje i zdravlje baštenskog zemljišta](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden)
 
 ## Malč
 
-| Materijal | Dobro | Pazi |
+| Materijal | Gde ga koristiti | Šta proveriti |
 |---|---|---|
-| Slama | jeftina, lagana, dobro čuva vlagu | može doneti seme; miševi |
-| Sečka od granja (posebno sveže, sitno, sa lišćem – RCW) | hrani gljive, najbliže šumskom tlu | ne mešati u zemlju, samo po površini |
-| Lišće | besplatno, pravi humus | bolje usitnjeno (manje se slepljuje) |
-| Pokošena trava | stalno dostupna | u tankim slojevima, inače truli bez vazduha |
-| Karton | guši travu | samo kao donji sloj, bez trake i sjajne boje |
+| Usitnjeno granje ili drvena sečka | Na površini oko drveća i grmlja, ili na stazama | Razgrni oko stabla. Ostavi sečku na površini tla. |
+| Slama | U povrtnjaku između useva | Proveri ima li zrna i korovskih semenki. Prati da li vetar pomera slamu na sadnice. |
+| Usitnjeno suvo lišće | U leji ili oko trajnih zasada | Razbij slepljene delove ako voda slabo prodire. |
+| Pokošena trava | U tankim slojevima između razvijenih biljaka | Preskoči otkos sa površine tretirane sredstvom koje ograničava upotrebu otkosa. Debeo vlažan sloj lako se slepi. |
 
-- Za sečku počni slojem od oko 5–8 cm. Sitnije i vlažne materijale dodaj tanje, a novi sloj tek kada se postojeći razloži ili se pojavi gola zemlja. [University of Minnesota Extension, malčiranje](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health)
-- Malč drži **10 cm od stabla**: inače kora truli, a miševi i voluharice glodaju stablo zaštićeni.
-- Sveža sečka na površini ne „krade” azot korenu; to se dešava tek ako se umeša u zemlju.
+1. Ukloni živ busen ili korove sa mesta koje pokrivaš. Proveri vlažnost zemlje i po potrebi zalij pre postavljanja.
+2. Rasporedi materijal preko zone koju štitiš. Oko stabla ostavi vidljiv korenov vrat i slobodan prsten oko kore. Za krupniju organsku sečku oko drveća i grmlja kao polazna debljina može poslužiti približno 5–8 cm. Sitni i vlažni materijali idu u tanjem sloju. [University of Minnesota Extension, izbor i postavljanje malča](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/mulching-for-soil-and-garden-health)
+3. Posle zalivanja ili kiše razgrni malo malča i proveri da li je voda stigla u zemlju. Proveri da li pokrivač dodiruje koru ili mlade stabljike. Dopunjavaj tamo gde se sloj razložio ili pomerio.
 
 ![Presek malča od sečke sa odmakom od stabla i vidljivim korenovim vratom](slike/malc-oko-stabla.svg)
 
 ## Kompost
 
-- Odnos „zelenog” (sveža trava, ostaci povrća, stajnjak) i „smeđeg” (slama, lišće, karton, sečka) otprilike 1 : 2 do 1 : 3 po zapremini.
-- Vlažno kao isceđen sunđer; prevrtanje ubrzava proces, ali nije obavezno.
-- Za voćnjak koristi zreo kompost. Kod komposta od stajnjaka u ukupnu prihranu uračunaj hraniva iz komposta, posebno fosfor.
+Od kuhinjskih biljnih ostataka, otkosa i suvog lišća napravi kompost prema [postupku za kućnu gomilu](kucno-kompostiranje.md). Za unošenje hraniva koristi zreo materijal i odredi primenu prema analizi tla. Ako fosfora već ima dovoljno, za pokrivanje površine izaberi, na primer, sečku ili slamu. Kod redovne ili veće primene proveri i sastav komposta. [University of Minnesota Extension, višak hraniva iz komposta i stajnjaka](https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure)
 
 ## Prihrana iz sopstvenih biljaka
 
-- **Gavez i kopriva:** otkos može da posluži kao površinski malč ili sastojak komposta. Sorte gaveza koje se ne šire semenom i dalje mogu da se umnože iz delova korena. Za utvrđeni nedostatak hraniva prati nalaz analize.
-- **Azotofiksatori:** detelina, lucerka, grahorica, kao i grmovi i drveće (vidi [nize-kulture.md](nize-kulture.md)). Kad se seku, deo korena odumire i pušta azot.
-- **Pepeo od drveta:** kalijum i kreč, samo na kiselom zemljištu i u maloj količini.
+Zdrav otkos bez zrelog semena možeš vratiti kao malč ili staviti u kompost. Ako gajiš detelinu, grahoricu ili druge mahunarke kao pokrov, planiraj kada ćeš ih ukloniti i proveri da li stvaraju konkurenciju za vodu glavnom usevu. Nalaz zemljišta koristi za odluku o ciljanoj prihrani, a otkos vodi u beleškama kao dodat materijal. [University of Minnesota Extension, upravljanje pokrovnim usevima](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden)
 
 ## Šta izbegavati
 
-- Freziranje ispod krošnje (seče površinsko korenje voćke).
-- Svež stajnjak u sadnoj jami i uz stablo.
-- Veštačka azotna đubriva: bujan, mek porast koji privlači vaši i bolesti, a ne hrani život u zemlji.
-- Gaženje i rad mašinama na mokroj zemlji (zbija je za godine).
-- Herbicide i bakar u velikim količinama: bakar se nagomilava u zemlji i šteti glistama.
+- Duboku obradu u zoni korena postojećeg stabla.
+- Rad i kretanje mašina po zemlji koja se pod pritiskom razmazuje i sabija.
+- Gomilu malča uz stablo i svež stajnjak u sadnoj jami.
+- Ponavljanje prihrane bez evidencije o tome šta je već uneto.
 
 ## Kako znaš da ide na bolje
 
-- Uporedi mrvičastu strukturu i prisustvo glista na istim mestima i pri sličnoj vlažnosti tla.
-- Zemlja se mrvi u grudvice, miriše na šumu.
-- Voda posle kiše brže upije, a manje stoji.
-- Humus u analizi raste (sporo: desetinke procenta godišnje). Analizu ponavljaj na 3–4 godine.
-
-Za praćenje ponavljaj uzorkovanje istih zona u isto doba godine i na istoj dubini. Beleži malčiranje, dodata hraniva, zadržavanje vode i porast mladih stabala.
+Posle kiše proveravaj ista mesta. Uporedi zadržavanje vode, stanje površinske pokorice, vlažnost ispod pokrivača i ponovni rast korova. Upisuj datum, materijal i stanje zemljišta. Ako porediš laboratorijske nalaze, uzorkuj iste zone u sličnom delu godine i na istoj dubini.

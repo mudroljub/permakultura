@@ -5,7 +5,7 @@ Za voćnjak bez mreže koji treba samo da podigne vodu, kreni od **solarne pumpe
 ## Pasivno i toplotno korišćenje
 
 - **Kućica i plastenik.** Pristup zimskom suncu i spoljna letnja zasena planiraju se zajedno. Plasteniku obezbedi provetravanje tokom toplih dana. [Toplotna zaštita kućice](kucica.md)
-- **Solarna sušara.** Tamni kolektor greje vazduh koji prolazi oko plodova. Za sušenje hrane koristi materijale prikladne za kontakt sa hranom i proverene uslove sušenja za konkretnu vrstu.
+- **Solarna sušara.** Kolektor greje vazduh koji prolazi oko plodova. Pogledaj [put vazduha kroz sušaru i proveru uslova kod tacni](susare-i-susenje.md#put-vazduha-kroz-solarnu-sušaru).
 - **Topla voda.** Termosifonski kolektor radi prirodnom cirkulacijom kada je rezervoar iznad kolektora. Pri izboru proveri zaštitu od mraza, pregrevanja i previsokog pritiska, kao i nosivost podloge.
 
 ## Procena proizvodnje

@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 435" role="img" aria-labelledby="title desc">
+  <title id="title">Merenje visine vode pri gravitacionom zalivanju</title>
+  <desc id="desc">Visinska razlika meri se uspravno od površine vode u rezervoaru do kapljača. Kako nivo vode pada, smanjuju se visinska razlika i raspoloživ statički pritisak. Dužina cevi nije prikazana kao merena visina.</desc>
+  <defs>
+    <marker id="merna-strelica" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse">
+      <path d="M0 0 10 5 0 10Z" fill="#216b94"/>
+    </marker>
+  </defs>
+  <rect width="640" height="435" rx="18" fill="#faf9f3"/>
+  <path d="M59 142H249V274H59Z" fill="#c8e6ee"/>
+  <path d="M59 111V274H249V111" fill="none" stroke="#465d52" stroke-width="4" stroke-linejoin="round"/>
+  <path d="M59 142H249" stroke="#216b94" stroke-width="4"/>
+  <path d="M59 209H249" stroke="#216b94" stroke-width="3" stroke-dasharray="8 6"/>
+  <path d="M56 275H252M78 276V397M230 276V397" fill="none" stroke="#92734d" stroke-width="7"/>
+  <path d="M249 249H283V346Q283 354 292 354H425" fill="none" stroke="#465d52" stroke-width="7" stroke-linejoin="round"/>
+  <circle cx="425" cy="354" r="7" fill="#20382d"/>
+  <path d="M425 365Q416 377 425 381Q434 377 425 365Z" fill="#216b94"/>
+  <path d="M32 399H608" stroke="#92734d" stroke-width="3"/>
+  <g fill="none" stroke="#216b94" stroke-width="2">
+    <path d="M251 142H486M436 354H486" stroke-dasharray="5 5"/>
+    <path d="M486 144V352" stroke-width="3" marker-start="url(#merna-strelica)" marker-end="url(#merna-strelica)"/>
+    <path d="M152 111V136M251 209 278 188H347"/>
+  </g>
+  <g fill="#20382d" font-family="system-ui, sans-serif">
+    <text x="320" y="49" text-anchor="middle" font-size="28" font-weight="700">Visina vode i pritisak</text>
+    <text x="152" y="98" text-anchor="middle" font-size="22" font-weight="700">Površina vode</text>
+    <text x="278" y="175" font-size="20">Najniži radni nivo</text>
+    <text x="501" y="243" font-size="22" font-weight="700">Visinska</text>
+    <text x="501" y="271" font-size="22" font-weight="700">razlika</text>
+    <text x="425" y="332" text-anchor="middle" font-size="22" font-weight="700">Kapljač</text>
+  </g>
+</svg>

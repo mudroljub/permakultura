@@ -1,12 +1,12 @@
 # Oprašivači i korisni insekti
 
-Većinu voća oprašuju insekti. Medonosna pčela nije jedina, a po hladnom i vetrovitom prolećnom vremenu nije ni najbolja: **bumbari i divlje pčele samice** (npr. zidarke, Osmia) lete i na 8–10 °C, kad pčele još sede u košnici. Isti cvetni i gnezdeći prostor hrani i predatore štetočina: bubamare, zlatooke, osolike muve, osice parazitoide i trčuljke.
+Na skici označi gde već ima cveta, gde je golo ocedito tlo i gde ostaju stabljike ili lišće. Izaberi jednu cvetnu traku ili grupu biljaka tako da dopuniš period bez cvetanja. Zabeleži datume cvetanja i koja mesta oprašivači posećuju. Rano aktivne divlje pčele, bumbari i medonosne pčele mogu posećivati različite cvetove i leteti pri različitim uslovima. [Xerces Society, staništa i mesta za gnežđenje](https://www.xerces.org/pollinator-conservation/nesting-resources)
 
 ## Tri potrebe: hrana, gnezdo, bez otrova
 
 ### 1. Hrana od marta do oktobra
 
-Voće cveta 2–3 nedelje. Oprašivači moraju preživeti ostatak godine, pa cveće treba da postoji **bez praznine** kroz celu sezonu.
+Cilj je da se cvetanje više grupa preklapa tokom sezone. Tabelu koristi kao orijentaciju za umerenu klimu, a stvarne termine potvrdi obilaskom ili lokalnim podacima.
 
 | Period | Biljke |
 |---|---|
@@ -17,16 +17,15 @@ Voće cveta 2–3 nedelje. Oprašivači moraju preživeti ostatak godine, pa cve
 | jul–avgust | origano, majčina dušica, hajdučka trava, ehinacea, mirođija, komorač, suncokret, heljda, korijander |
 | septembar–oktobar | bršljan, jesenji asteri, ruj, neven, kasna facelija |
 
-- Sadi u većim grupama (bar 1 m² iste vrste): insekti se lakše hrane kad ne moraju da lete od cveta do cveta.
-- Domaće divlje vrste hrane više vrsta insekata od ukrasnih punih cvetova (pune ruže, karanfili, kadifice punih cvetova nemaju polena).
-- **Cvetna traka** između redova: smeša facelije, heljde, deteline, korijandera i mirođije (ili domaća livadska smeša). Kosi naizmenično, da uvek jedna polovina cveta.
+- Sadi u grupama koje možeš održavati i pregledati. Biraj domaće vrste koje odgovaraju staništu i cvetove sa pristupačnim nektarom i polenom.
+- **Cvetna traka između redova.** Proveri svetlo, vlagu i slobodan prolaz. Kosi naizmenično prema stvarnom cvetanju. Pri svakom obilasku zabeleži gde još postoji cvet. [Xerces Society, mesta za gnežđenje i prezimljavanje](https://www.xerces.org/publications/fact-sheets/nesting-overwintering-habitat)
 
 ![Naizmenična košnja dve trake: jedna ostaje u cvetu dok se druga oporavlja](slike/cvetne-trake-kosenje.svg)
 
 ### 2. Mesto za gnežđenje
 
-- **Oko 70 % vrsta divljih pčela gnezdi se u zemlji.** Ostavi nekoliko sunčanih mesta gole ili retko obrasle, ocedite zemlje, posebno na južnoj ivici, i nemoj ih malčirati ni gaziti.
-- **Hotel za insekte** za pčele zidarke: snopovi trske ili bambusa (rupe 6–10 mm, duboke 10–15 cm, zatvorene na jednom kraju) ili blokovi tvrdog drveta sa izbušenim rupama (bušiti u bočnu stranu, ne u čelo, i glatko). Postaviti na 1–1,5 m visine, okrenut ka jugoistoku, zaštićen od kiše. Trsku menjati na 2–3 godine, da se ne nakupe paraziti.
+- Za pčele koje kopaju gnezda ostavi male delove gole ili retko obrasle ocedite zemlje, pa ih zaštiti od gaženja i prekrivanja.
+- Za vrste koje gnezde u šupljinama prvo sačuvaj deo suvih stabljika, mrtvog drveta i prirodnog zaklona. Ako dodaješ veštačko gnezdo, izaberi tip prema lokalnim vrstama i način održavanja koji sprečava nagomilavanje parazita. [Xerces Society, prirodna i veštačka gnezda](https://www.xerces.org/publications/fact-sheets/nesting-overwintering-habitat)
 - Bumbari: stara mišja gnezda, gusta trava ispod žive ograde, gomile granja.
 - Suve stabljike (žalfija, malina, kupina) ostavi preko zime: u njima prezimljavaju pčele i bubamare.
 - Gomila kamena, mrtvo drvo, živa ograda: zaklon za trčuljke, bubamare, pauke.
@@ -38,7 +37,7 @@ Voće cveta 2–3 nedelje. Oprašivači moraju preživeti ostatak godine, pa cve
 
 ## Medonosne pčele
 
-- Za voćnjak je okvirno dovoljno **2–3 košnice po hektaru** u vreme cvetanja; u malom voćnjaku dovoljne su pčele iz okoline i divlje pčele.
+- U cvetanju beleži posete i uporedi zametanje plodova na istim stablima. Ako je slabo, proveri preklapanje cvetanja kompatibilnih sorti, mraz i posetu insekata. Ako treba dovesti košnice, dogovori broj sa lokalnim pčelarom prema kulturi, površini i stanju postojećih oprašivača.
 - Ako držiš pčele: kurs pčelarstva, registracija pčelinjaka i dogovor sa susednim pčelarima. Košnice dalje od staza, sa izletom ka jugoistoku i vodom u blizini (plitka posuda sa kamenčićima).
 - Moguća je i saradnja: pčelar donese košnice na proleće, voćnjak dobije oprašivanje, pčelar med.
 
@@ -53,7 +52,7 @@ Voće cveta 2–3 nedelje. Oprašivači moraju preživeti ostatak godine, pa cve
 | Trčuljci | puževi, larve u zemlji | malč, kamen, gomile granja |
 | Uholaže | vaši, jaja smotavca | saksija sa slamom okrenuta naopako na grani |
 
-Nekoliko vaši u proleće nije problem: one hrane prvu generaciju predatora. Prskanje „čim se pojave” ostavlja voćnjak bez predatora za kasnije napade.
+Kad vidiš vaši, zabeleži broj aktivnih kolonija, oštećenja i prisustvo predatora. Ponovi pregled pre odluke o meri. [Integrisana zaštita](zdravlje-biljaka.md#praćenje-izbor-mere-i-kontrola-ishoda)
 
 ## Izvori
 

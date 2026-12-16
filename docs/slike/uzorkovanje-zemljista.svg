@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" role="img" aria-labelledby="title desc">
+  <title id="title">Uzorkovanje zemljišta po zonama i dubinama</title>
+  <desc id="desc">Cik-cak put povezuje tačke uzorkovanja unutar svake od dve ujednačene zone. Iz svake zone izlaze dva odvojena zbirna uzorka, jedan sa dubine od 0 do 30 centimetara i drugi od 30 do 60 centimetara.</desc>
+  <defs>
+    <marker id="strelica" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto">
+      <path d="M0 0 10 5 0 10Z" fill="#465d52"/>
+    </marker>
+  </defs>
+  <rect width="640" height="410" rx="18" fill="#faf9f3"/>
+  <g font-family="system-ui, sans-serif" fill="#20382d" text-anchor="middle">
+    <text x="320" y="44" font-size="29" font-weight="700">Uzorkovanje zemljišta</text>
+    <path d="M32 74H297L308 227H32Z" fill="#e5edda" stroke="#64784b" stroke-width="2"/>
+    <path d="M327 74H608V227H338Z" fill="#f3e4cd" stroke="#92734d" stroke-width="2"/>
+    <text x="165" y="109" font-size="25" font-weight="700">Zona A</text>
+    <text x="467" y="109" font-size="25" font-weight="700">Zona B</text>
+    <g fill="none" stroke="#465d52" stroke-width="3" stroke-linejoin="round" stroke-dasharray="7 6">
+      <path d="M66 183 105 140 151 192 200 141 256 185"/>
+      <path d="M359 182 403 141 456 191 507 143 572 186"/>
+    </g>
+    <g fill="#fff" stroke="#20382d" stroke-width="3">
+      <circle cx="66" cy="183" r="5"/><circle cx="105" cy="140" r="5"/><circle cx="151" cy="192" r="5"/><circle cx="200" cy="141" r="5"/><circle cx="256" cy="185" r="5"/>
+      <circle cx="359" cy="182" r="5"/><circle cx="403" cy="141" r="5"/><circle cx="456" cy="191" r="5"/><circle cx="507" cy="143" r="5"/><circle cx="572" cy="186" r="5"/>
+    </g>
+    <g fill="none" stroke="#465d52" stroke-width="2.5" marker-end="url(#strelica)">
+      <path d="M165 227V253H94V275"/><path d="M165 227V253H237V275"/>
+      <path d="M467 227V253H396V275"/><path d="M467 227V253H539V275"/>
+    </g>
+    <g stroke-width="2">
+      <rect x="32" y="283" width="124" height="68" rx="8" fill="#e5edda" stroke="#64784b"/>
+      <rect x="175" y="283" width="124" height="68" rx="8" fill="#e5edda" stroke="#64784b"/>
+      <rect x="334" y="283" width="124" height="68" rx="8" fill="#f3e4cd" stroke="#92734d"/>
+      <rect x="477" y="283" width="124" height="68" rx="8" fill="#f3e4cd" stroke="#92734d"/>
+    </g>
+    <g font-size="21" font-weight="600">
+      <text x="94" y="310">A</text><text x="94" y="336">0–30 cm</text>
+      <text x="237" y="310">A</text><text x="237" y="336">30–60 cm</text>
+      <text x="396" y="310">B</text><text x="396" y="336">0–30 cm</text>
+      <text x="539" y="310">B</text><text x="539" y="336">30–60 cm</text>
+    </g>
+    <text x="320" y="387" font-size="21">Četiri odvojena zbirna uzorka</text>
+  </g>
+</svg>

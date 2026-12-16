@@ -4,17 +4,21 @@ Za voćnjak i rasadnik najjednostavniji tok je povrat biljnih ostataka kroz [mal
 
 ## 1. Kompostni (suvi) toalet
 
-Bez vode i kanalizacije, bez mirisa ako se pravilno vodi. Za kućicu na imanju bez priključka je često i najjeftinije rešenje.
+Pre izbora suvog toaleta utvrdi ko preuzima sadržaj i gde se tretira i zbrinjava. Na skici obeleži put od toaleta do mesta preuzimanja, izvor vode za pranje ruku, teren koji može da plavi i položaj bunara.
 
 ### Kako radi
 
-- Posuda (kanta od 20–30 l ili komora ispod sedišta). **Posle svake upotrebe pospe se šaka piljevine**, sečke ili usitnjene slame: pokriva, upija vlagu i daje ugljenik za kompostiranje. Bez dovoljno posipa toalet smrdi.
-- **Odvajanje urina** (separator u sedištu) uveliko smanjuje miris i zapreminu: suvi deo sporo truli bez amonijaka.
-- Posuda, ventilacija i preuzimanje sadržaja planiraju se zajedno prema izabranom sanitarnom rešenju. Sadržaj držati odvojeno od biljnog komposta.
+| Vrsta sistema | Šta proveriti |
+|---|---|
+| Suvi toalet sa zatvorenom zamenljivom posudom | Da li postoje odgovarajući poklopac, siguran pristup za zamenu i ugovoreno preuzimanje i tretman sadržaja. |
+| Suvi toalet sa odvojenim urinom | Kuda ide svaka frakcija, kako se proverava punjenje i ko preuzima tečnost i čvrsti sadržaj. |
+| Komora sa tretmanom na licu mesta | Da li je tretman dokumentovan, ko vodi kontrolu i gde sme da završi materijal. |
+
+Posudu ili komoru, ventilaciju, zaštitu od insekata i servisni pristup odredi prema izabranom sanitarnom sistemu. Ako sistem koristi posip, prati uputstvo za materijal i način dodavanja. [WHO, sanitarni sistemi i obrasci pregleda](https://www.who.int/teams/environment-climate-change-and-health/water-sanitation-and-health/sanitation-safety/sanitation-inspection-packages)
 
 ### Kompostiranje i upotreba
 
-- Postupanje sa sadržajem toaleta dogovori sa nadležnom službom kao deo sanitarnog plana. Doba odležavanja i izgled sadržaja sami po sebi ne potvrđuju higijensku bezbednost. Za poljoprivrednu upotrebu potreban je sistem sa utvrđenim tretmanom, kontrolom izloženosti i uslovima primene. [WHO, bezbedna upotreba izlučevina i sivih voda](https://www.who.int/publications-detail-redirect/9241546859)
+Drži sadržaj toaleta odvojeno od [biljnog komposta](kucno-kompostiranje.md). Doba odležavanja, miris i izgled sami po sebi ne potvrđuju higijensku bezbednost. Ako postoji mogućnost upotrebe posle tretmana, nadležna služba i projektant utvrđuju tretman, kontrolu izloženosti i dozvoljenu namenu. [WHO, bezbedna upotreba izlučevina i sivih voda](https://www.who.int/publications/i/item/9241546859)
 
 ### Urin
 
@@ -22,40 +26,41 @@ Odvajanje urina je moguć deo sanitarnog sistema. Tretman i konačno zbrinjavanj
 
 ### Pre gradnje
 
-Proveri lokalne uslove za objekat bez priključka i zaštitu bunara i podzemnih voda. Nadležnoj službi pokaži položaj izvora vode i odabrano rešenje za skladištenje i zbrinjavanje sadržaja.
+U opštini i kod nadležnog komunalnog preduzeća proveri uslove za objekat, mogućnost ili obavezu priključenja i prihvatljiv način zbrinjavanja. Pokaži kote, položaj bunara, granice i mesto servisiranja. Za procenu zdravstvenih uslova pitaj nadležni zavod za javno zdravlje ili sanitarnu službu. Ako postoji ispust ili uticaj na vode, utvrdi ko izdaje potrebna vodna akta. [Republička direkcija za vode, vodna akta](https://rdvode.gov.rs/poslovi/vodna-akta/)
+
+Pri redovnom obilasku proveri poklopac, zaptivanje, ventilaciju, tragove curenja, punjenje i dostupnost sapuna i vode. Zabeleži kada je posuda preuzeta i kome je predata. Pri curenju, prelivanju ili poplavi onemogući upotrebu zahvaćenog dela i pozovi službu koja održava sistem. [WHO, pregled suvog toaleta i preuzimanje sadržaja](https://www.who.int/docs/default-source/wash-documents/sanitation/management-advice-sheets/mas-06---urine-diverting-dry-toilet.pdf)
 
 ## 2. Sive vode
 
-Siva voda je voda iz lavaboa, tuša i veš mašine (ne iz WC-a; voda iz sudopere je masnija i problematičnija). Za eventualnu ponovnu upotrebu potrebni su procena izvora, kontrola izloženosti i odgovarajući tretman prema nameni. [WHO, bezbedna upotreba sivih voda](https://www.who.int/publications-detail-redirect/9241546859)
+Prvo na skici označi vodu iz tuša, kupatilskog lavaboa i pranja veša kao odvojene moguće tokove. Vodu iz WC-a vodi kroz odobren sanitarni sistem. Kuhinjski odvodi, pranje pelena i voda sa uljem, rastvaračima ili drugim zagađenjem traže posebno rešavanje i izostavljaju se iz jednostavne ponovne upotrebe. [Washington State Department of Health, različiti izvori sivih voda](https://doh.wa.gov/community-and-environment/wastewater-management/greywater-reuse)
 
 ### Pravila
 
-- Samo **biorazgradivi sapuni i deterdženti bez bora, hlora i fosfata**, sa malo soli (praškasti deterdženti često sadrže mnogo natrijuma koji vremenom šteti zemlji).
-- Odvoji sistem od kišnice i pijaće vode. Projektom utvrdi kvalitet ulazne vode, potreban tretman, gde ide višak i kako se štite korisnici i jestivi delovi biljaka.
+- Proveri količinu i sastav vode i sredstva koja odlaze u odvod. Oznaka „biorazgradivo” sama ne potvrđuje mikrobiološku bezbednost vode ni pogodnost za tlo.
+- Planiraj fizičko odvajanje od pijaće vode i sakupljene kišnice. Za ponovnu upotrebu projektom odredi tretman i način koji sprečava kontakt ljudi i životinja, raspršivanje, površinske lokve i izlaganje jestivih delova biljaka. Pre provere uslova i tretmana zadrži postojeći odobreni put otpadne vode.
+- Ako sistem ima mogućnost preusmerenja pri kvaru ili servisiranju, taj tok mora voditi u dozvoljeni prijemnik. Označi komande i mesto pregleda. [WHO, planiranje bezbedne sanitacije](https://www.who.int/publications/i/item/9789240062887)
 
 ### Rešenja
 
-Podpovršinska distribucija i biljni prečistač su varijante za stručnu procenu. Kod biljnog prečistača prihvatljivost izlazne vode određuje njena provera i namena, uz održavanje sistema.
+Priključenje na javni sistem, lokalni tretman i odvođenje, te ponovna upotreba prečišćene vode imaju različite zahteve. Ako projektant predloži podzemnu distribuciju ili biljni prečistač, traži uslove za protok, nivo podzemne vode, zaštitu bunara, servis i provere kvaliteta prema nameni. Posle jače kiše i redovno prema planu rada pregledaj lokve, curenje, miris, stanje ispusta i zapise o servisiranju. Pojavu otpadne vode na površini ili povratni tok prijavi komunalnoj ili servisnoj službi. [WHO, rizici i provere pri upotrebi sivih voda](https://www.who.int/publications/i/item/9241546859) · [EPA, znaci kvara sistema otpadnih voda](https://www.epa.gov/septic/resolving-septic-system-malfunctions)
 
-Izvor praktičnih rešenja: Art Ludwig, *Create an Oasis with Greywater* ([oasisdesign.net](https://oasisdesign.net/greywater/)).
+| Tok i izvor | Prijemnik i odobrenje | Tretman i šta se meri | Datum i stanje pri pregledu | Odgovorna služba i mera |
+|---|---|---|---|---|
+| | | | | |
 
 ## 3. Biougalj
 
-Biougalj je drveni ugalj napravljen od biomase (orezanog granja) sa malo vazduha i usitnjen za zemlju. Ima ogromnu unutrašnju površinu: zadržava vodu i hranljive materije i daje stanište mikroorganizmima, a u zemlji traje stotinama godina.
+Biougalj nastaje termičkom obradom biomase uz ograničen pristup kiseonika. Efekat u zemljištu zavisi od sirovine, obrade, pH i drugih osobina proizvoda, zemljišta i količine. [Penn State Extension, svojstva i ograničenja biouglja](https://extension.psu.edu/biochar-opportunities-and-limitations-for-soil-health-and-water-quality)
 
-### Pravljenje od orezanog granja
+### Izbor biouglja
 
-- **Kon-tiki** (konusna jama ili limeni konus): granje se pali odozgo i dodaje se u tankim slojevima; plamen na vrhu troši gasove, pa dimi malo. Kad se napuni, ugalj se **ugasi vodom** (ne ostavljati da izgori u pepeo).
-- Za malu probu u zemljištu koristi gotov biougalj sa poznatim poreklom i deklaracijom.
-- Granje suvo, debljine do 5 cm.
-- **Proveri propise o paljenju na otvorenom** (zabrana spaljivanja biljnih ostataka, period opasnosti od požara) i pali po mirnom vremenu, uz vodu pri ruci.
+Za probu izaberi proizvod namenjen unošenju u zemljište, poznate sirovine i deklarisanih osobina. Proveri pH, udeo pepela, moguće kontaminante i preporuku za doziranje. Orezano granje možeš i usitniti za površinski malč. [Penn State Extension, poreklo i sastav biouglja](https://extension.psu.edu/biochar-properties-and-potential) · [Pokrivanje tla sečkom](zemljiste.md#malč)
 
 ### Upotreba
 
-- **Obavezno „napuniti” pre unošenja:** svež biougalj upija azot i vodu iz zemlje. Za probu ga pomešaj sa zrelim biljnim kompostom.
-- Okvirno do 5–10 % zapremine sadne jame ili 1–2 kg po m² rasutog po površini pod malč; ne više.
-- Najviše pomaže na **peskovitom, kiselom i siromašnom zemljištu**. Na plodnom, neutralnom do alkalnom zemljištu efekat je mali; biougalj podiže pH, pa ga na krečnom zemljištu ne koristi mnogo.
-- Može se dodavati i u kompost i u posip kompostnog toaleta (manje mirisa).
+1. Pregledaj [nalaz zemljišta](analiza-zemljista.md), naročito pH i cilj primene. Odredi količinu prema deklaraciji, kulturi i zemljištu. Kod čestog unošenja proveri uticaj i na druga hraniva.
+2. Uporedi dva slična dela leje. Odmeri dodatak za jedan deo, zabeleži proizvod i količinu po površini, a oba dela održavaj na isti način.
+3. Na istim mestima prati nicanje, porast, vlagu ili parametar zbog kojeg probaš dodatak. Po potrebi ponovi analizu tla istom metodom. Zaključak izvuci posle poređenja sa delom bez dodatka. [Penn State Extension, zavisnost ishoda od zemljišta i količine](https://extension.psu.edu/biochar-opportunities-and-limitations-for-soil-health-and-water-quality)
 
 ## Izvori
 

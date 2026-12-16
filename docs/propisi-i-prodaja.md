@@ -52,5 +52,5 @@ Propisi i iznosi podsticaja se menjaju svake godine. Ovaj dokument daje mapu: **
 
 - Ministarstvo poljoprivrede, šumarstva i vodoprivrede – [minpolj.gov.rs](https://www.minpolj.gov.rs/)
 - Uprava za agrarna plaćanja – [uap.gov.rs](https://uap.gov.rs/)
-- Portal za upis i obnovu poljoprivrednog gazdinstva – [eAgrar](https://erpg.eagrar.gov.rs/)
+- Upis i obnova registracije poljoprivrednog gazdinstva [eAgrar, uputstvo i pristup registru](https://eagrar.gov.rs/vest/sr/81/krece-prijavljivanje-u-elektronski-registar-poljoprivrednih-gazdinstava-.php)
 - Poljoprivredna savetodavna i stručna služba Srbije – [psss.rs](https://www.psss.rs/)
