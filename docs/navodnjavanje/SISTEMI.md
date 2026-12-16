@@ -2,6 +2,10 @@
 
 Osmisliti različite automatizovane sisteme za navodnjavanje, koji najbolje pristaju različitim uslovima. 
 
+## Gotov komplet i ručno sastavljen gravitacioni razvod
+
+Za jednu leju izaberi komplet kap po kap deklarisan za mali pritisak ili sastavi isti sklop od čiste posude sa poklopcem, priključka sa zaptivkom, ručnog ventila, filtera i kratkog voda sa kapaljkama predviđenim za gravitaciju. Posudu postavi na stabilan oslonac odgovarajuće nosivosti, a na kraju voda ostavi ispust za ispiranje. Za prvu probu otvori ventil ručno. Pri punoj i skoro praznoj posudi sakupi vodu iz prve i poslednje kapaljke tokom istog vremena. Ako je razlika velika, skrati vod, podeli ga na zone ili izaberi kapaljke za niži radni pritisak. [USDA NRCS, gravitacioni komplet iz posude](https://directives.nrcs.usda.gov/sites/default/files2/1723052016/Subpart%20T%20-%20Urban%20Agriculture.pdf#page=79) · [Provera pritiska, protoka i ujednačenosti](navodnjavanje.md#provera-pritiska-protoka-i-ujednačenosti)
+
 ## Scenario 1: bez struje, rezervoar za kišnicu
 
 Voćnjak bez struje i gradske vode, ima rezervoar za kišnicu od 1000L. rezervoar nije na visini i nema previše jak pritiska. voda normalno teče iz česme. na česmu se može prikačiti crevo.

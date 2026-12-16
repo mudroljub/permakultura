@@ -1,4 +1,6 @@
-# Od prvog simptoma do izbora mere
+# Prepoznavanje bolesti, štetočina i drugih oštećenja
+
+<span id="od-prvog-simptoma-do-izbora-mere"></span>
 
 Kad primetiš promenu, označi biljku i pripremi lupu, telefon i beležnicu. Pre tretiranja pregledaj i zdravu biljku iste vrste i sorte u sličnim uslovima. Beleži šta vidiš i gde se promena javlja. Tako možeš proveriti da li se šteta širi i da li je mera delovala.
 

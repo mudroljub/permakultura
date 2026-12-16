@@ -14,6 +14,8 @@ U [PVGIS-u Evropske komisije](https://re.jrc.ec.europa.eu/pvg_tools/en/) unesi l
 
 ## Dnevne varijante bez baterije
 
+Za dnevno zalivanje uporedi gotov komplet sa panelom i pumpom i sklop iz pojedinačnih međusobno kompatibilnih komponenti. U drugoj varijanti sam možeš izvesti razvod vode, odabrati položaj panela i izmeriti protok i visinu dobave. Panel, pumpu, kontroler i zaštitu upari prema električnim specifikacijama. Za priključak na mrežu planiraj opremu i izvođenje prema uslovima distributera. Za potpuno pasivnu namenu pogledaj [samogradnu solarnu sušaru](susare-i-susenje.md#put-vazduha-kroz-solarnu-sušaru).
+
 | Potreba | Najjednostavniji sklop za poređenje | Šta proveriti pre kupovine |
 |---|---|---|
 | Podizanje vode | PV paneli → regulator solarne pumpe → pumpa | krivu pumpe, ulazni napon regulatora, zaštitu od rada na suvo i zaustavljanje pri punom rezervoaru |

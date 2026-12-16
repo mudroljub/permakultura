@@ -14,7 +14,15 @@ Voćnjak posađen danas raste 30–60 godina, pa se planira za klimu kakva će b
 - **Kaolinska glina** (fini beli prah, dozvoljena u organskoj proizvodnji) prskana po krošnji leti smanjuje oprlotine na plodovima i stres od vreline; ostavlja beli trag, pere se.
 - Gušća krošnja na jugozapadnoj strani (manje letnjeg reza na toj strani) zasenjuje plodove i grane.
 - Mreže za zasenu ili protivgradne mreže smanjuju zračenje za nekoliko stepeni.
-- Vetrobran smanjuje isušivanje: vidi [ograde-i-vetrobrani.md](ograde-i-vetrobrani.md).
+- Vetrobran smanjuje isušivanje: vidi [Vetrobrani](vetrobrani.md).
+
+### Zasene
+
+- **Krečenje stabala** (kreč sa malo gline) krajem jeseni: štiti koru od zimskih pukotina, kada sunce danju zagreje južnu stranu stabla, a noću se smrzne. Najjeftinija i najvažnija zaštita mladih voćaka.
+- **Mreža za zasenu 30–50 %** za rasad, bobičasto voće i povrće u julu–avgustu, i za tek posađene sadnice na vrućim, južnim padinama prvo leto.
+- **Protivgradna mreža** (crna ili bela) kod vrednih zasada daje i blagu zasenu; skupa je, isplati se samo za gusti zasad.
+- **Živa zasena:** suncokret, kukuruz, topinambur ili grmovi gumi i pasji trn na jugozapadnoj strani mladih sadnica prvih godina; seku se kad voćka ojača.
+- Ne zasenjuj voćke trajno: za cvet i slatke plodove traže punu svetlost.
 
 ## Kasni mraz
 

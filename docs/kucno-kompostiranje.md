@@ -2,6 +2,10 @@
 
 Za prvu gomilu pripremi komposter sa otvorima za vazduh, malu kofu za odmeravanje, suvo lišće, biljne ostatke i vile za mešanje. Odredi mesto koje ne plavi, gde imaš pristup vodi i gde možeš prići vilama. Od početka odvoji prostor za gomilu koja sazreva i za novi materijal.
 
+## Gotov komposter i komposter od mreže
+
+Gotov komposter sa poklopcem i pristupnim vratancima je praktičan za kuhinjske biljne ostatke. Proveri ventilaciju, otvaranje i zaštitu od glodara. Za suvo lišće, otkos i druge baštenske ostatke napravi cilindar od čvrste mreže. Uzdužne ivice spoji kopčama koje možeš otvoriti i cilindar učvrsti uz podlogu. Kad okrećeš kompost, otvori spoj, premesti cilindar uz gomilu i prebaci materijal u njega. Za kuhinjske ostatke koristi zatvoren komposter sa osiguranim otvorima i dnom. [University of Minnesota Extension, gotove i samogradne posude](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/composting-in-home-gardens) · [US EPA, izbor kućnog kompostera](https://www.epa.gov/recycle/composting-home)
+
 ## Izbor materijala
 
 | Grupa | Stavi u gomilu |

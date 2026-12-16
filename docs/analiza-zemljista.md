@@ -1,4 +1,4 @@
-# 5. Uzorkovanje i analiza zemljišta
+# Uzorkovanje i analiza zemljišta
 
 Pripremi čistu lopatu ili sondu, kantu, kese i etikete. Pre uzorkovanja reci laboratoriji šta gajiš ili nameravaš da sadiš. Dogovori dubinu, broj poduzoraka, potrebnu količinu, pakovanje i koje analize ulaze u nalaz. Traži teksturu ako želiš da saznaš udeo peska, praha i gline. [PSSS, agrohemijska analiza zemljišta](https://www.psss.rs/forums/topic/agrohemijska-analiza-zemljista/)
 

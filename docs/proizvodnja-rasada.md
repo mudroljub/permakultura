@@ -16,6 +16,8 @@ Za vrste sa mirovanjem semena prvo proveri zahteve konkretne vrste. [Seme drvena
 
 ## Setva i nicanje
 
+**Gotovo rešenje** je setvena tacna sa ćelijama, podmetačem i providnim poklopcem. **Uradi sam** varijanta su oprane i očišćene posude od hrane sa rupama na dnu, sakupljene na podmetaču. Providnu kesu ili poklopac odmakni od površine i redovno provetravaj. Pre setve probnim zalivanjem proveri oticanje iz svake posude. Za etikete iseci trake od čiste, čvrste ambalaže i piši markerom koji podnosi vlagu. [Iowa State University Extension, setvene posude i ponovna upotreba ambalaže](https://yardandgarden.extension.iastate.edu/how-to/containers-starting-seeds)
+
 1. Navlaži supstrat, napuni posude i poravnaj površinu. Svaku sortu obeleži datumom i nazivom. Posej na dubinu sa pakovanja. Vrste kojima je potrebno svetlo za klijanje ostavi na površini prema uputstvu.
 2. Lagano zalij da se seme ne pomeri. Ako koristiš providni poklopac da zadrži vlagu, redovno pregledaj setvu i poklopac ukloni po nicanju. Temperaturu meri blizu supstrata i uskladi je sa vrstom.
 3. Posle nicanja obezbedi dovoljno svetla. Pri veštačkom osvetljenju prati uputstvo za položaj lampe i podiži je kako biljke rastu. Proveri vlagu svakodnevno. Zalij dok je supstrat još blago vlažan ili počinje da se suši, pa prosipaj vodu koja ostane u podmetaču. [University of Minnesota Extension, svetlost, zalivanje i nicanje](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors)
@@ -28,9 +30,15 @@ Za vrste sa mirovanjem semena prvo proveri zahteve konkretne vrste. [Seme drvena
 
 ## Kaljenje i presađivanje
 
-1. Počni približno jednu do dve nedelje pre sadnje, u skladu sa vrstom i vremenom. Prvih dana ostavi biljke kratko napolju u zaklonu i blagoj senci. Postepeno produžavaj boravak i izlaži ih suncu i vetru. Unesi ih ako se očekuju mraz ili hladnoća koju ta vrsta ne podnosi.
-2. Pre sadnje navlaži grudu. Pripremi rupu u koju staje cela gruda. Većinu vrsta posadi na dubini na kojoj su rasle u posudi, osim kad vodič za konkretnu vrstu preporučuje drugačije. Lagano pritisni zemlju i zalij da se tlo slegne uz koren.
-3. Prvih dana proveravaj vlagu u grudi i neposredno oko nje. Ako biljka vene u toplom delu dana, pregledaj vlagu i proveri vraća li se čvrstina listova kada zahladi. Za prijem prati početak novog porasta i stanje biljke na sledećim obilascima. [University of Minnesota Extension, kaljenje i presađivanje](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors)
+Počni približno jednu do dve nedelje pre sadnje, u skladu sa vrstom i vremenom. Prvih dana ostavi biljke kratko napolju u zaklonu i blagoj senci. Postepeno produžavaj boravak i izlaži ih suncu i vetru. Unesi ih ako se očekuju mraz ili hladnoća koju ta vrsta ne podnosi.
+
+### Rasađivanje u leju ili posudu
+
+Rasađivanje je sadnja pripremljenog rasada na mesto gde će nastaviti da raste. Pre sadnje navlaži grudu. Pripremi rupu u koju staje cela gruda. Većinu vrsta posadi na dubini na kojoj su rasle u posudi, osim kad vodič za konkretnu vrstu preporučuje drugačije. Lagano pritisni zemlju i zalij da se tlo slegne uz koren.
+
+### Provera prijema
+
+Prvih dana proveravaj vlagu u grudi i neposredno oko nje. Ako biljka vene u toplom delu dana, pregledaj vlagu i proveri vraća li se čvrstina listova kada zahladi. Za prijem prati početak novog porasta i stanje biljke na sledećim obilascima. [University of Minnesota Extension, kaljenje i presađivanje](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/starting-seeds-indoors)
 
 | Vrsta, sorta i serija | Provera klijavosti | Datum setve | Datum nicanja | Početak kaljenja | Datum sadnje i provera prijema |
 |---|---|---|---|---|---|

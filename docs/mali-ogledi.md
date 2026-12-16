@@ -1,4 +1,4 @@
-# 3. Proveri kako malč utiče na isušivanje
+# Proveri kako malč utiče na isušivanje
 
 Pripremi četiri iste posude sa odvodom, isti supstrat za sve posude, suv malč, vodu, vagu i oznake. Izaberi dva mesta gde možeš ostaviti po par posuda tokom istog dana bez kiše i zalivanja.
 

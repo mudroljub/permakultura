@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 316" width="560" height="316" role="img" aria-labelledby="title desc">
+  <title id="title">Tri postupka za mešane rakije</title>
+  <desc id="desc">U prvom postupku spaja se voće pre zajedničkog vrenja i destilacije. U drugom se spajaju dva odvojeno prevrela kljuka pre zajedničke destilacije. U trećem se posle odvojenog vrenja i destilacije spajaju gotovi destilati.</desc>
+  <rect x="1" y="1" width="558" height="314" rx="12" fill="#fbfaf5" stroke="#c6c1ad"/>
+  <g font-family="system-ui, sans-serif" fill="#1f2b24">
+    <g font-size="20" font-weight="700">
+      <text x="22" y="34">Zajedničko vrenje</text>
+      <text x="22" y="137">Zajednička destilacija</text>
+      <text x="22" y="240">Kupaž</text>
+    </g>
+    <g fill="#e0ebdb" stroke="#8aa484">
+      <rect x="22" y="49" width="138" height="44" rx="6"/>
+      <rect x="187" y="152" width="159" height="44" rx="6"/>
+      <rect x="376" y="255" width="161" height="44" rx="6"/>
+    </g>
+    <g font-size="15" text-anchor="middle" dominant-baseline="middle">
+      <text x="91" y="71">Spojeno voće</text>
+      <text x="266" y="71">Jedno vrenje</text>
+      <text x="456" y="71">Jedna destilacija</text>
+      <text x="91" y="174">Odvojeno vrenje</text>
+      <text x="266" y="174">Spojeni kljukovi</text>
+      <text x="456" y="174">Jedna destilacija</text>
+      <text x="91" y="277">Odvojeno vrenje</text>
+      <text x="266" y="277">Odvojeno pečenje</text>
+      <text x="456" y="277">Spojeni destilati</text>
+    </g>
+  </g>
+  <g stroke="#61755e" stroke-width="2" fill="none" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M166 71h14m-5-4 5 4-5 4 M354 71h14m-5-4 5 4-5 4"/>
+    <path d="M166 174h14m-5-4 5 4-5 4 M354 174h14m-5-4 5 4-5 4"/>
+    <path d="M166 277h14m-5-4 5 4-5 4 M354 277h14m-5-4 5 4-5 4"/>
+  </g>
+  <path d="M22 109H537 M22 212H537" fill="none" stroke="#ded9c8"/>
+</svg>

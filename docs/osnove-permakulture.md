@@ -1,4 +1,4 @@
-# 1. Prvi obilazak i prvi posao
+# Prvi obilazak i prvi posao
 
 Uzmi papir i olovku ili otvori beleške na telefonu. Izaberi jedan prostor koji već koristiš i jedan posao koji se ponavlja, poput zalivanja, odlaganja lišća ili donošenja alata. Obavi posao kao i obično. Zapiši gde zastaješ, zaobilaziš prepreku ili ponovo odlaziš do vode.
 

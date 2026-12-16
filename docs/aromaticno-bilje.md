@@ -1,4 +1,6 @@
-# Gajenje i prerada aromatičnog bilja
+# Gajenje aromatičnog bilja
+
+<span id="gajenje-i-prerada-aromatičnog-bilja"></span>
 
 Pripremi etikete za sorte, ocedito mesto na suncu i posude sa otvorima ako tlo dugo ostaje mokro ili biljke treba skloniti od zimskog mraza. Pre sadnje proveri vlažnost tla i planiraj kako ćeš zalivati bez natapanja odraslih biljaka.
 
@@ -31,7 +33,7 @@ Lavandu i lavandin biraj prema nameni, dostupnim sortama i lokalnom iskustvu. Ru
 
 [RHS, otpornost i prezimljavanje lavande](https://www.rhs.org.uk/plants/lavender/growing-guide) · [Illinois Extension, prezimljavanje ruzmarina](https://extension.illinois.edu/herbs/rosemary)
 
-[Reznice lavande i ruzmarina od matične biljke do prijema](reznice-aromaticnog-bilja.md)
+[Razmnožavanje lavande i ruzmarina iz semena, reznicama i položenicama](reznice-aromaticnog-bilja.md)
 
 ## Postavljanje i praćenje probe
 
@@ -39,16 +41,7 @@ Lavandu i lavandin biraj prema nameni, dostupnim sortama i lokalnom iskustvu. Ru
 2. Obeleži svaku sortu i ponovi je u više blokova, kako položaj ne bi bio jedina razlika. Radu sličnih kultura ostavi isti tretman gde je cilj poređenje. Upiši datum sadnje, razmak, broj sadnica i izvor. Za probu u zemlji i posudama vodi evidenciju odvojeno.
 3. Održavaj red prohodnim i beleži sate uklanjanja korova ako porediš metode. Tokom prijema kontroliši vlažnost oko korena. Kasnije ritam zalivanja prilagodi stanju zemljišta. Voda utrošena po bloku i broj živih biljaka posle leta i zime pomažu pri poređenju sorti i položaja. [Podela zalivanja na zone](navodnjavanje/DIMENZIONISANJE.md#podela-na-zone)
 
-## Berba, destilacija i plasman
+## Dalje čitanje
 
-Za evidenciju od berbe do prijema proizvoda koristi [postupak za eterična ulja i hidrolate](ulja-i-hidrolati.md).
-
-Dogovori sa prerađivačem najraniji i najkasniji termin, količinu po turi, način pakovanja i kriterijume prijema. Zabeleži deo biljke, fazu cvetanja, stanje sirovine i vreme od berbe do prerade. Ako porediš faze berbe, koristi istu sortu i uporediv postupak, a ture obeleži zasebno. Za planiranje opreme prvo uporedi cenu i dostupnost uslužne destilacije sa očekivanim brojem tura. [NC State Extension, berba i kvalitet ulja](https://newcropsorganics.ces.ncsu.edu/herb/lavender-history-taxonomy-and-production/)
-
-| Serija | Sorta i datum berbe | Biljni deo i faza | Sveža ili suva masa (kg) | Ulje (ml ili g) | Trajanje berbe i prerade (h) | Namena i rezultat provere kvaliteta |
-|---|---|---|---|---|---|---|
-| — | — | — | — | — | — | — |
-
-Računaj prinos kao količinu ulja podeljenu masom sirovine. Za procenat po masi meri ulje i sirovinu istom masenom jedinicom. Poredi ture na istoj osnovi, sa zabeleženom svežom ili suvom masom.
-
-Biomasa, sušeni proizvod, ulje i hidrolat imaju različite načine čuvanja i prerade. Pri prodaji proveri kriterijume prijema, klasifikaciju proizvoda, deklarisanje i potrebne analize prema nameni. Prezimljavanje, uporediva berba i utrošak vode, rada i energije korisni su za procenu da li je kultura pogodna za veći obim. [Pojmovnik berbe i prerade](pojmovi/berba-i-prerada.md#aromatično-bilje-i-ulja)
+- <span id="berba-destilacija-i-plasman"></span>[Eterična ulja i hidrolati](ulja-i-hidrolati.md)
+- [Sušare i tehnike sušenja voća i bilja](susare-i-susenje.md)

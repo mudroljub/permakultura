@@ -1,6 +1,10 @@
-# Skupljanje i zadržavanje vode
+# Skupljanje i čuvanje kišnice
+
+<span id="skupljanje-i-zadržavanje-vode"></span>
 
 Prvo pogledaj gde se voda upija, gde stoji i kuda otiče posle jake kiše. Pokrov tla i organski malč pomažu da deo vode ostane dostupan korenu. Rezervoar pokriva period kada kiša izostane, a preliv vodi višak do mesta koje može da ga primi.
+
+Za veću zalihu pogledaj [dovod, zaptivanje i preliv iskopanog bazena od 5 do 10 m³](iskopani-bazen-za-kisnicu.md).
 
 ## Voda sa krova
 
@@ -17,6 +21,8 @@ Jedan milimetar kiše na kvadratnom metru daje jedan litar pre gubitaka. Za rač
 ### Postavljanje i održavanje
 
 ![Put kišnice od oluka preko odvajača prve kiše u rezervoar, sa posebnim prelivom i odvodom ka navodnjavanju](slike/tok-kisnice.svg)
+
+**Gotovo rešenje** je zatvoreno bure ili cisterna sa priključcima, mrežicom i prikladnim odvojnikom. **Uradi sam** možeš preurediti čisto bure poznatog porekla koje je držalo prehrambeni sadržaj. Ugradi slavinu sa prirubnicom iznad dna, odvojeni preliv pri vrhu i poklopac sa mrežicom na otvorima. Za odvajač prve vode postavi T-spoj sa vertikalnom komorom koja se prazni i čisti sa dna. Najpre pusti vodu kroz sklop i proveri da li se komora puni pre ulaska vode u bure, a zatim napuni bure do preliva i pregledaj spojeve i ispust. [Oregon State University Extension, izvedba odvajača prve kiše](https://extension.oregonstate.edu/catalog/em-9101-harvesting-rainwater-use-garden) · [University of Minnesota Extension, postavljanje bureta](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/rain-barrels)
 
 - Mrežica na oluku zadržava lišće. Odvajač prve kiše skreće početni, zaprljani deo oticanja. Rezervoar zatvori, zaštiti od svetla i stavi mrežicu protiv komaraca na otvore. Drži instalaciju odvojenu od pijaće vode. Krovsku kišnicu iz običnog rezervoara koristi za ukrasne biljke. Za povrće i druge jestive biljke prednost daj vodi poznatog kvaliteta, naročito kada zalivanje kvasi deo koji se jede. [CDC, skupljanje kišnice](https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html) · [University of Minnesota Extension, upotreba vode iz bureta](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/rain-barrels)
 - Izaberi rezervoar poznatog porekla i sadržaja. Pun rezervoar od 1.000 l nosi oko tonu vode, uz sopstvenu masu. Postavi ga na ravnu, nosivu osnovu. Za podignut rezervoar proveri nosivost i stabilnost postolja.

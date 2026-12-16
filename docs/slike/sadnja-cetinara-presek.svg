@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 290" width="600" height="290" role="img" aria-labelledby="title desc">
+  <title id="title">Presek pravilno postavljene sadnice sa grudom</title>
+  <desc id="desc">Proširenje stabla pri prvim glavnim korenovima je u ravni okolnog tla. Malč leži na površini sa obe strane i ostavlja prazan prsten oko stabla. Sadna rupa šira je od grude, koja leži na čvrstom dnu.</desc>
+  <defs>
+    <pattern id="zemlja" width="13" height="13" patternUnits="userSpaceOnUse">
+      <rect width="13" height="13" fill="#eadbc4"/>
+      <circle cx="4" cy="8" r="1.1" fill="#bca485"/>
+    </pattern>
+  </defs>
+  <rect width="600" height="290" rx="12" fill="#faf7ef"/>
+  <path d="M0 133h600v108H0z" fill="url(#zemlja)"/>
+  <path d="M120 133q43 68 87 89h186q44-21 87-89" fill="#dcbe98" stroke="#9c774f" stroke-width="2" stroke-dasharray="5 4"/>
+  <path d="M227 134q-1 49 23 88h100q24-39 23-88z" fill="#bd9368" stroke="#7e5e42" stroke-width="2"/>
+  <path d="M0 133h600" stroke="#654a32" stroke-width="2"/>
+  <path d="M289 26h23v74q0 24 26 35l-15 11-24-11-23 11-12-10q25-12 25-36z" fill="#73513a"/>
+  <path d="M266 141q-9 17-25 25m82-25q11 17 28 24m-51-29q-9 33-5 53m11-48q16 26 10 55" fill="none" stroke="#73513a" stroke-width="3" stroke-linecap="round"/>
+  <path d="M109 132q35-17 148-7l2 7zm233 0 2-7q95-11 149 7z" fill="#626849"/>
+  <g fill="none" stroke="#334639" stroke-width="1.5">
+    <path d="M228 66h22v59 M376 93h-25l-32 38 M475 134l-20 28h-50 M178 220h47 M126 256v-10h348v10"/>
+  </g>
+  <g fill="#26362b" font-family="system-ui, sans-serif" font-size="16">
+    <text x="225" y="62" text-anchor="end">Malč odmaknut od stabla</text>
+    <text x="380" y="98">Korenov vrat</text>
+    <text x="405" y="184">Nivo okolnog tla</text>
+    <text x="173" y="217" text-anchor="end">Čvrsto dno</text>
+    <text x="300" y="194" text-anchor="middle" fill="#23170d">Gruda</text>
+    <text x="300" y="276" text-anchor="middle">Rupa šira od grude</text>
+  </g>
+</svg>

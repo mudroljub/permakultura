@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 255" role="img" aria-labelledby="title desc">
+  <title id="title">Tri oblika osnove reznice tuje</title>
+  <desc id="desc">Zeleni izdanci imaju ravno odsečenu osnovu, mali jezičak starijeg drveta ili poprečni komad starije grane. Starije drvo je prikazano braon bojom.</desc>
+  <rect width="600" height="255" rx="12" fill="#fffcf4"/>
+  <path d="M200 29v158m200-158v158" fill="none" stroke="#ded8c9" stroke-width="2"/>
+  <defs>
+    <g id="izdanak" fill="none" stroke="#337254" stroke-linecap="round" stroke-linejoin="round">
+      <path d="M0 0 C-2-30 -5-79 1-136" stroke-width="5"/>
+      <path d="M-2-34-40-61m37 10 37-22m-38 6-29-30m28 13 28-23m-27 8-16-21m16 7 16-13" stroke-width="4"/>
+      <path d="m-24-49-4-17m-6 9-13-5m70-3 4-14m-15 8 16-2m-53-15-3-13m-9 5-10-2m42 4 10-18m-4 8 13-4m-46 1-3-9" stroke-width="2.7"/>
+    </g>
+  </defs>
+  <use href="#izdanak" transform="translate(100 175)"/>
+  <use href="#izdanak" transform="translate(300 175)"/>
+  <use href="#izdanak" transform="translate(500 175)"/>
+  <path d="M94 176h12" stroke="#337254" stroke-width="4" stroke-linecap="round"/>
+  <path d="M304 172c-3 7-10 13-18 18l4-16c4 0 7-2 10-4z" fill="#a06336"/>
+  <path d="M477 173h46v8h-46z" fill="#a06336"/>
+  <g fill="#283b32" font-family="system-ui, sans-serif" font-size="22" text-anchor="middle">
+    <text x="100" y="227">Jednostavna</text>
+    <text x="300" y="227">Sa petom</text>
+    <text x="500" y="219">Sa poprečnim<tspan x="500" dy="25">komadom</tspan></text>
+  </g>
+</svg>

@@ -13,6 +13,16 @@ Izaberi koji usev i koju fazu želiš da zaštitiš. Pripremi metar, dva termome
 
 [University of Minnesota Extension, pokrivači i tuneli](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/extending-the-growing-season) · [Utah State University Extension, hladne leje i provetravanje](https://extension.usu.edu/yardandgarden/research/extending-the-garden-season)
 
+### Gotovi kompleti i samogradnja
+
+| Posao | Gotovo rešenje | Uradi sam i provera |
+|---|---|---|
+| Zaštita jedne leje | Komplet lukova, kopči i deklarisanog pokrivača. | Postavi lukove od savitljive cevi na uparena sidra uz leju. Poveži ih uz vrh uzdužnom vezom, navuci odgovarajući pokrivač i učvrsti rubove. Jednu stranu ostavi pristupačnom za otvaranje. Pre sadnje proveri sidra, mesta gde pokrivač dodiruje oštre ivice i temperaturu pod pokrivačem. |
+| Hladna leja | Kutija sa providnim poklopcem i držačem za otvaranje. | Sastavi drveni ram na oceditoj podlozi. Na šarke pričvrsti providnu ploču namenjenu spoljnoj upotrebi. Poklopac osiguraj u otvorenom i zatvorenom položaju. Proveri da voda otiče mimo leje i da otvor omogućava provetravanje. |
+| Više leja pod plastenikom | Komplet konstrukcije sa specifikacijom sidrenja, vetra i snega. | Kod izvedbe po projektu možeš sam pripremiti leje, razvod vode i postaviti pokrivač prema detaljima proizvođača. Nosivost rama i sidrenje proveri prema projektu za mesto gradnje. |
+
+[Utah State University Extension, izrada niskog tunela](https://extension.usu.edu/planthealth/research/row-covers) · [Utah State University Extension, konstrukcija hladnih leja](https://extension.usu.edu/yardandgarden/research/extending-the-garden-season)
+
 ## Mesto i orijentacija
 
 1. Uporedi bar dva mesta prema suncu, vetru, dostupnosti vode i tome gde se sliva voda sa pokrivača. Ostavi pristup za kolica, održavanje i otvaranje pokrivača. Na mestu izloženom vetru proveri stabilnost sidrenja i koji položaj dopušta proizvođač.

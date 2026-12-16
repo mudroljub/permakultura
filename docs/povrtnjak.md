@@ -17,8 +17,12 @@ Tokom vedrog dana zapiši kada direktno sunce pada na planiranu leju ili posudu.
 
 1. **Leja.** Obeleži širinu prema dosegu ruke sa staze. Pre sadnje pogledaj kako se voda povlači posle kiše i proveri [zemljište](priprema-livade.md) ako se zadržava. Razmak odredi prema odrasloj biljci i ostavi pristup za zalivanje i berbu.
 2. **Posuda.** Izaberi posudu poznatog porekla sa otvorima na dnu i odgovarajućom dubinom. Krupne vrste i penjačice traže veću zapreminu i stabilan oslonac. Koristi rastresit supstrat za posude. Ako posude stoje na terasi ili balkonu, proveri dozvoljeno opterećenje za napunjene i zalivene posude.
-3. **Setva i sadnja.** Dubinu setve i razmak uskladi sa pakovanjem semena ili vodičem za sortu. [Rasad](proizvodnja-rasada.md) posadi posle kaljenja. Zalij pri sadnji i proveri da li je u posudi višak vode istekao kroz otvore.
+3. **Setva i sadnja.** Dubinu setve i razmak uskladi sa pakovanjem semena ili vodičem za sortu. [Rasad posadi posle kaljenja](proizvodnja-rasada.md#rasađivanje-u-leju-ili-posudu). Zalij pri sadnji i proveri da li je u posudi višak vode istekao kroz otvore.
 4. **Nega.** Posude proveravaj češće tokom vrućine i vetra. Pri zalivanju nakvasi korenovu zonu i pusti višak da istekne. Prihranu vodi prema upotrebljenom supstratu, kulturi i uputstvu za đubrivo. U zemlji prati [vlagu u zoni korena](navodnjavanje/KADA_ZALIVATI.md) i održavaj prolaz i pokrivač tla. [University of Maryland Extension, sadnja i nega povrća u posudama](https://extension.umd.edu/resource/planting-vegetables-containers)
+
+### Gotovi i samogradni oslonci
+
+Za grašak, penjački pasulj ili sitnoplodni krastavac uporedi gotovu rešetku i samogradni oslonac. Učvrsti čvrste kolce na krajevima reda, poveži ih gore i dole i između razapni kanap ili mrežu prema načinu na koji biljka raste. Za paradajz koristi čvrst kolac i meku vezu sa prostorom da stablo deblja ili gotov kavez. Pre sadnje proveri otpor konstrukcije na bočno pomeranje. Posle kiše i porasta biljaka proveri da li se kolci naginju i da li veze usecaju stabla. [University of Minnesota Extension, gotovi i samogradni oslonci za povrće](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/trellises-and-cages)
 
 ## Smena useva i sukcesivna setva
 

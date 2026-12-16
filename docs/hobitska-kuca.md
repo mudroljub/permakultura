@@ -1,4 +1,4 @@
-# Hobitska kuća u voćnjaku
+# Hobitska kuća u prirodi
 
 Hobitska kuća je ovde **ostava ukopana u padinu**, sa zemljanim pokrivačem preko krova i ulazom na otvorenoj fasadi nizbrdo. U njoj mogu stati alat, gajbice, oprema rasadnika i mali radni sto. Mesto se bira prema preseku terena i mogućnosti da se voda odvede dalje od ulaza i ukopanih zidova.
 

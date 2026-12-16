@@ -1,19 +1,26 @@
-# Poljoprivredni alati i mehanizacija
+---
+redirect_from:
+  - /alati-i-mehanizacija.html
+---
 
-Pre kupovine ili iznajmljivanja popiši poslove koje stvarno radiš. Izmeri najuži prolaz i prostor za okretanje, površinu ili dužinu reda, nagib i mesta gde zemlja ostaje mokra. Probaj postojeći alat na malom delu i upiši koliko vremena treba za pripremu, rad i čišćenje.
+# Mehanizacija
+
+Pre kupovine ili iznajmljivanja popiši poslove koje stvarno radiš. Izmeri najuži prolaz i prostor za okretanje, površinu ili dužinu reda, nagib i mesta gde zemlja ostaje mokra. Probaj odgovarajuću mašinu na malom delu i uporedi vreme za pripremu, rad i čišćenje. Za poslove bez pogona pogledaj [Ručni alati](rucni-alati.md).
 
 ## Izbor prema poslu
 
 | Posao | Oprema za poređenje | Šta proveravaš |
 |---|---|---|
-| Sadnja, vađenje busena i plitko okopavanje | Lopata, ašov, vile, motika, grabulje | Pristup korenu, dubina i vlažnost tla, dužina drške i siguran hvat. |
-| Rasadnik i rezidba | Sadiljka, kalemarski nož, makaze, makaze sa dugim ručkama i voćarska testera | Prečnik grane prema deklaraciji alata, oštro sečivo i siguran oslonac. Za visoke i teške grane proceni pristup obučenog izvođača. |
-| Redovno košenje niske trave | Ručna, električna ili motorna kosilica sa hodanjem iza nje, ili samohodna kosačica sa sedištem za odgovarajući teren | Radni zahvat, širina prolaza, visina trave i buduća putanja pokošene mase. |
+| Redovno košenje niske trave | Električna ili motorna kosilica sa hodanjem iza nje, ili samohodna kosačica sa sedištem za odgovarajući teren | Radni zahvat, širina prolaza, visina trave i buduća putanja pokošene mase. |
 | Visoka trava, gusta vegetacija ili rad uz ivice | Motorna kosa sa odgovarajućom glavom i štitnikom, strižna kosilica ili malčer | Prečnik i vrsta vegetacije koju model sme obrađivati, kamenje, mogućnost izbacivanja predmeta i zaštita stabala. |
 | Priprema većeg broja leja | Motokultivator sa frezom ili drugi plitki priključak ako je obrada opravdana | Širina, dubina i kontrola pri okretanju. Potvrdi uzrok zbijenosti pre duboke obrade. |
 | Duži redovi, transport i veći zahvat | Traktor sa odgovarajućom kosilicom, prikolicom, kultivatorom ili drugim priključkom | Usaglašenost priključka, nosivost, vučna tačka, potreban prostor i stabilnost sa podignutim i spuštenim teretom. |
 
-[University of Minnesota Extension, izbor kosilice i uslovi rada](https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/mowers-and-mowing-safety) · [Provera zbijenosti tla](priprema-livade.md#2-zbijenost) · [Alat u rasadniku](rasadnik.md#7-alat-i-materijal)
+[University of Minnesota Extension, izbor kosilice i uslovi rada](https://extension.umn.edu/garden-and-home/yard-and-garden/lawns-and-landscapes-in-minnesota/mowers-and-mowing-safety) · [Provera zbijenosti tla](priprema-livade.md#2-zbijenost)
+
+<span id="ručne-i-samogradne-alternative"></span>
+
+Za pripremu jedne leje uporedi malu mašinu i plitko ručno rahljenje vilama kada stanje zemljišta to dopušta. Za veći zahvat uporedi najam, uslugu i gotov priključak. Priključak sa pogonom biraj prema nosivosti, kačenju i štitnicima koje zahtevaju mašina i priključak. [Priprema i provera tla](priprema-livade.md) · [HSE, upotreba i zaštita na poljoprivrednim mašinama](https://www.hse.gov.uk/agriculture/topics/machinery/safe-use-1.htm)
 
 ## Terenska proba i provera pre rada
 
@@ -26,7 +33,7 @@ Pre kupovine ili iznajmljivanja popiši poslove koje stvarno radiš. Izmeri naju
 
 Pre čišćenja, otpušavanja, podešavanja ili silaska sa mašine zaustavi se na stabilnoj podlozi, aktiviraj parkirnu kočnicu, isključi pogon, spusti radne delove i ugasi motor. Izvadi ključ ili odvoji izvor napajanja prema uputstvu. Sačekaj da se delovi zaustave i rastereti zaostalu energiju na način koji navodi proizvođač. Za rad na podignutom sklopu koristi propisane mehaničke oslonce. Proveru, popravku ili odčepljivanje započni tek kad je kretanje sprečeno. [HSE, bezbedno zaustavljanje](https://www.hse.gov.uk/pubns/indg241.pdf)
 
-Posle rada očisti alat i osuši ga. Pregledaj da li je nešto labavo, istrošeno ili napuklo. Podmazuj i menjaj ulje, filtere, noževe i remenje po uputstvu i stanju opreme. Upisuj sate rada, pregled, nalaz i rok narednog servisa. Ako nedostaje štitnik ili se kočnica, upravljanje ili zaustavljanje ne mogu proveriti, izdvoji mašinu iz upotrebe do popravke. [University of Florida Extension, nega kosilice](https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/lawn-mower-care-and-safety/)
+Posle rada očisti i osuši opremu. Pregledaj da li je nešto labavo, istrošeno ili napuklo. Podmazuj i menjaj ulje, filtere, noževe i remenje po uputstvu i stanju opreme. Upisuj sate rada, pregled, nalaz i rok narednog servisa. Ako nedostaje štitnik ili se kočnica, upravljanje ili zaustavljanje ne mogu proveriti, izdvoji mašinu iz upotrebe do popravke. [University of Florida Extension, nega kosilice](https://gardeningsolutions.ifas.ufl.edu/care/tools-and-equipment/lawn-mower-care-and-safety/)
 
 ## Kupovina, iznajmljivanje ili usluga
 

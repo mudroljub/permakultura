@@ -1,4 +1,4 @@
-# 2. Posmatraj sunce, vodu i vetar
+# Posmatraj sunce, vodu i vetar
 
 Uzmi papir, olovku, sat i kompas ili telefon sa kompasom. Izaberi dva mesta koja razmatraš za leju, saksije ili mladu voćku. Ako proveravaš mraz, pripremi dva termometra koji beleže najnižu temperaturu.
 

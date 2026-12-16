@@ -1,0 +1,41 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 410" width="640" height="410" role="img" aria-labelledby="title desc">
+  <title id="title">Presek iskopanog bazena za kišnicu</title>
+  <desc id="desc">Sa leve strane zaštićen dovod. U sredini sloj vode između redovnog preliva i najnižeg nivoa zahvatanja. Na desnoj strani je cev preliva. Isprekidana linija iznad površine označava najviši nivo pri projektnom dotoku. Slobodna visina meri se od te linije do ruba.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto"><path d="M0 0 10 5 0 10Z" fill="#186582"/></marker>
+    <pattern id="sediment" width="8" height="8" patternUnits="userSpaceOnUse">
+      <rect width="8" height="8" fill="#d0b997"/>
+      <path d="M0 8 8 0" stroke="#96734f" stroke-width="1.2"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="638" height="408" rx="15" fill="#fcfaf5" stroke="#d7cdbd" stroke-width="2"/>
+  <g font-family="system-ui, sans-serif" font-size="18" fill="#23382e">
+    <path d="M16 125H96L221 319H412L537 125H624V344H16Z" fill="#e9ddc8"/>
+    <path d="M147 204H486L412 319H221Z" fill="#cbebf5"/>
+    <path d="M207 297H426L412 319H221Z" fill="url(#sediment)"/>
+    <path d="M16 125H96L221 319H412L537 125H624" fill="none" stroke="#79664b" stroke-width="2"/>
+    <path d="M83 125H96L221 319H412L537 125H550" fill="none" stroke="#394d45" stroke-width="4" stroke-linejoin="round"/>
+    <path d="M126 172H507" stroke="#59695d" stroke-dasharray="7 5" stroke-width="2"/>
+    <path d="M147 204H486" stroke="#186582" stroke-width="3"/>
+    <path d="M207 297H426" stroke="#186582" stroke-width="1.6" stroke-dasharray="4 4"/>
+    <path d="M483 125H513 M483 172H507 M492 125V172 M488 130l4-5 4 5 M488 167l4 5 4-5 M492 125V80H459" fill="none" stroke="#59695d" stroke-width="1.5"/>
+    <path d="M29 77H98l42 65" fill="none" stroke="#186582" stroke-width="5" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M145 154l18 28" fill="none" stroke="#186582" stroke-width="2" marker-end="url(#arrow)"/>
+    <path d="M135 188l13 19" fill="none" stroke="#79664b" stroke-width="8" stroke-linecap="round"/>
+    <path d="M486 204l75 5 41 30" fill="none" stroke="#f8f5ec" stroke-width="10"/>
+    <path d="M486 204l75 5 41 30" fill="none" stroke="#186582" stroke-width="5" stroke-linecap="round" marker-end="url(#arrow)"/>
+    <path d="M317 237v-9q0-16 13-22" fill="none" stroke="#394d45" stroke-width="2"/>
+    <ellipse cx="333" cy="204" rx="11" ry="5" fill="#f8f5ec" stroke="#186582" stroke-width="2"/>
+    <rect x="310" y="233" width="14" height="8" rx="3" fill="#394d45"/>
+    <path d="M112 357h54l43-53 M532 261v-42 M383 149v23 M74 111v14" fill="none" stroke="#59695d" stroke-width="1.5"/>
+    <text x="27" y="52" font-weight="700">Zaštićen dovod</text>
+    <text x="25" y="105">Rub bazena</text>
+    <text x="451" y="65" text-anchor="end" font-weight="700">Slobodna visina</text>
+    <text x="378" y="142" text-anchor="middle">Najviši projektni nivo</text>
+    <text x="317" y="270" text-anchor="middle" font-weight="700">Voda dostupna za zalivanje</text>
+    <text x="317" y="314" text-anchor="middle" font-size="14" font-weight="700">Prostor ispod zahvata</text>
+    <text x="22" y="385">Obloga i geotekstil</text>
+    <text x="539" y="285" text-anchor="middle" font-weight="700">Redovni</text>
+    <text x="539" y="306" text-anchor="middle" font-weight="700">preliv</text>
+  </g>
+</svg>

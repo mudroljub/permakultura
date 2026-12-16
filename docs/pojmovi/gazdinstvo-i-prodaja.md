@@ -23,4 +23,4 @@ Pojmovi iz evidencije, konkursa i prodaje proizvoda. Za primenu i aktuelne uslov
 - **Deklaracija proizvoda** (product label, labelling) — podaci koji se navode uz proizvod, zavisno od vrste i namene proizvoda.
 - **Akciza** (excise duty) — posebna vrsta poreza na određene proizvode, uključujući pojedine kategorije alkoholnih pića.
 
-Dalje čitanje: [Propisi, podsticaji i prodaja](../propisi-i-prodaja.md) · [Rasadnik](../rasadnik.md#9-propisi) · [Berba i prerada](../berba-i-prerada.md)
+Dalje čitanje: [Propisi, podsticaji i prodaja](../propisi-i-prodaja.md) · [Rasadnik](../rasadnik.md#9-propisi) · [Od berbe do skladišta](../berba-i-prerada.md) · [Prerada voća](../prerada-voca.md)

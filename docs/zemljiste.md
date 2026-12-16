@@ -32,6 +32,8 @@ Prođi kroz leju ili red i obeleži gde je zemlja gola, gde trava ulazi u zonu m
 
 Od kuhinjskih biljnih ostataka, otkosa i suvog lišća napravi kompost prema [postupku za kućnu gomilu](kucno-kompostiranje.md). Za unošenje hraniva koristi zreo materijal i odredi primenu prema analizi tla. Ako fosfora već ima dovoljno, za pokrivanje površine izaberi, na primer, sečku ili slamu. Kod redovne ili veće primene proveri i sastav komposta. [University of Minnesota Extension, višak hraniva iz komposta i stajnjaka](https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure)
 
+Za poređenje pokrivača u sopstvenim uslovima koristi [ogled sa malčem](mali-ogledi.md). Za probu dodatka zemljištu pogledaj [primenu biouglja](biougalj.md).
+
 ## Prihrana iz sopstvenih biljaka
 
 Zdrav otkos bez zrelog semena možeš vratiti kao malč ili staviti u kompost. Ako gajiš detelinu, grahoricu ili druge mahunarke kao pokrov, planiraj kada ćeš ih ukloniti i proveri da li stvaraju konkurenciju za vodu glavnom usevu. Nalaz zemljišta koristi za odluku o ciljanoj prihrani, a otkos vodi u beleškama kao dodat materijal. [University of Minnesota Extension, upravljanje pokrovnim usevima](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/living-soil-healthy-garden)

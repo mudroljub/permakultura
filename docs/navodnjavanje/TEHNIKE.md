@@ -1,6 +1,6 @@
-# Tehnike navodnjavanja
+# Sifonsko pretakanje
 
-## Sifonsko pretakanje (pretakanje crevom preko ivice bazena)
+<span id="tehnike-navodnjavanja"></span><span id="sifonsko-pretakanje-pretakanje-crevom-preko-ivice-bazena"></span>
 
 Ako je površina vode u bazenu viša od mesta zalivanja, voda može da teče preko ivice kroz napunjeno crevo, bez pumpe.
 
@@ -13,7 +13,7 @@ Tok traje dok je izlaz niži od površine vode i dok vazduh ne uđe u crevo. Don
 
 Za prekid zatvori ventil na izlazu ili izvadi potopljeni kraj iz vode. Ako zatvoriš ventil i crevo ostane puno vode, sledeći put tok kreće njegovim otvaranjem; ako uđe vazduh, crevo treba ponovo napuniti.
 
-### Automatsko otvaranje i zatvaranje
+## Automatsko otvaranje i zatvaranje
 
 Ventil postaviti nizbrdo, **ispod najnižeg očekivanog nivoa vode u bazenu i pre grananja ka voćkama**. Zatvoren ventil zadržava vodu u sifonskom vodu, pa pri sledećem otvaranju tok može ponovo da krene bez ručnog punjenja.
 

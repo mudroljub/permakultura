@@ -20,6 +20,8 @@ Na jednu tacnu rasporedi pripremljen proizvod bez preklapanja i izmeri koliko st
 
 *Raspored je shematski. Strelice pokazuju put vazduha, a termometar je postavljen uz proizvod.*
 
+**Gotovo rešenje** je sušara sa perivim tacnama i mogućnošću provere temperature kod namirnice. Za **samogradnju** koristi [nacrt solarne sušare sa dimnjakom UC Davis](https://horticulture.ucdavis.edu/information/how-build-chimney-solar-dryer). Taj nacrt koristi sto za tacne pod providnim pokrivačem, tamni sloj ispod tacni i dimnjak na izlazu vazduha. Sastavi ram i dimnjak prema nacrtu, ostavi slobodan ulaz i izlaz i koristi mrežu namenjenu dodiru sa hranom na tacnama. Proveri stabilnost sklopa i prohodnost između tacni. Počni jednom malom turom voća i izmeri temperaturu na ulaznoj i izlaznoj strani pre povećanja kapaciteta.
+
 Pre prve ture proveri da li vazduh prolazi oko svih tacni i izmeri temperaturu na najtoplijoj i najhladnijoj tacni. Ponovi sa punom sušarom, jer proizvod menja otpor i vlažnost u komori. Koristi površine koje se mogu prati i materijale pogodne za dodir sa hranom. NCHFP za sušenje voća napolju preporučuje tople, suve i vetrovite dane, približno od 29 °C spoljne temperature i uz relativnu vlažnost ispod 60%. Zatvorena solarna sušara menja temperaturu, pa meri i uslove oko proizvoda. Ako se uslovi pogoršaju dok je proizvod još vlažan, nastavi provereni postupak u električnoj sušari. [NCHFP, uslovi sušenja voća napolju](https://nchfp.uga.edu/how/dry/drying-general/sun-drying/) · [UC Davis, protok i zaštita proizvoda u solarnoj sušari](https://horticulture.ucdavis.edu/sites/g/files/dgvnsk1816/files/extension_material_files/drying-fruit-vegetables-chimney-solar-dryer.pdf)
 
 ## Priprema proizvoda i temperatura

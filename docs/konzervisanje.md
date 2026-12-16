@@ -14,6 +14,8 @@ Kiselost određuje koja se metoda koristi. Vodeno kupatilo primeni prema ispitan
 
 ## Od recepta do zatvorene tegle
 
+Za **vodeno kupatilo** uporedi gotovu posudu za konzervisanje i dubok kućni lonac sa stabilnom rešetkom na dnu i poklopcem koji dobro naleže. Pre punjenja proveri da iznad vrhova tegli staje sloj vode koji zahteva recept, uz slobodan prostor do ivice za snažno vrenje. Tegle postavi na rešetku da voda kruži oko njih. Za recepte koji zahtevaju obradu pod pritiskom koristi uređaj predviđen za takvo konzervisanje. Ako nemaš taj uređaj, za tu namirnicu izaberi proveren postupak zamrzavanja. [University of Minnesota Extension, odgovarajuća kućna posuda za vodeno kupatilo](https://extension.umn.edu/food/preparing/cooking-at-home/food-preservation/canning)
+
 1. Upiši izvor, tačan proizvod i verziju postupka. Proveri nadmorsku visinu mesta obrade i pronađi odgovarajuće vreme ili pritisak. Koristi zapreminu, tip i način zatvaranja ambalaže za koje je postupak namenjen.
 2. Pregledaj da staklo i rub nemaju pukotine ili okrnjenja. Operi pribor i ambalažu, pripremi poklopce i predgrej ili steriliši prazne tegle prema receptu. Operi zdrave plodove pod tekućom vodom i pripremi ih kako je propisano.
 3. Odmeri sastojke i prati propisani način punjenja. Ostavi propisani prostor do poklopca, očisti rub i zatvori prema uputstvu za ambalažu. Sprovedi obradu prema tačnom redosledu iz recepta. Kod vodenog kupatila vreme počinje kad voda ponovo snažno provri. Ako vrenje prestane tokom obrade, dovedi vodu do vrenja i ponovo odbroj celo propisano vreme. [NCHFP, upotreba opreme za termičku obradu](https://nchfp.uga.edu/how/can/general-information/recommended-canners/)

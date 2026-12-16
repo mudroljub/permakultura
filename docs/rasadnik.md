@@ -2,6 +2,8 @@
 
 Za povrće pogledaj [proizvodnju rasada od semena do presađivanja](proizvodnja-rasada.md).
 
+Postupci po vrstama su u vodičima za [voćke](razmnozavanje-vocaka.md), [lavandu i ruzmarin](reznice-aromaticnog-bilja.md) i [četinare](rasadnik-cetinara.md).
+
 Izaberi jednu vrstu i način razmnožavanja. Pripremi zdrave matične biljke ili seme, čist alat, etikete i označenu leju ili posude. Veličinu rasadnika odredi prema broju istovremeno zauzetih mesta i ishodu probne ture. [NC State Extension, izbor načina razmnožavanja](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation)
 
 ## 1. Šta rasadnik proizvodi
@@ -11,7 +13,7 @@ Izaberi jednu vrstu i način razmnožavanja. Pripremi zdrave matične biljke ili
 | Podloge iz semena | jabuka (sejanac), divlja kruška, džanarika, divlja trešnja, rašeljka (magriva), breskva | seme sa stratifikacijom | 1 godina do kalemljenja |
 | Klonske podloge | MM106, MM111 (jabuka), dunja MA (kruška) | nagrtanje matičnjaka | 1 godina po ožiljenici |
 | Kalemljene voćke | jabuka, kruška, šljiva, trešnja, višnja, kajsija | okulacija ili kalemljenje na podlogu | 1–2 godine posle kalemljenja |
-| Voće sa sopstvenim korenom | dunja, smokva, dud, leska, šljive požegača i bistrica (ako su na svom korenu) | reznice, izdanci, položenice | 1–2 godine |
+| Voće sa sopstvenim korenom | dunja, smokva, dud, leska i šljiva ako je na svom korenu | reznice, izdanci ili položenice, prema vrsti | prema razvoju korena |
 | Bobičasto voće | ribizla, ogrozd, josta, aronija, malina, kupina | odrvenjene reznice, izdanci, polegnuti vrhovi | 1 godina |
 | Žive ograde i azotofiksatori | glog, trnjina, šipak, dren, zova, leska, gumi, pasji trn, gledičija | seme, reznice, izdanci iz korena | 1–2 godine |
 | Gilde | gavez, rabarbara, vlašac, hajdučka trava, majčina dušica | deljenje busena, seme | jedna sezona |
@@ -21,7 +23,7 @@ Izaberi jednu vrstu i način razmnožavanja. Pripremi zdrave matične biljke ili
 - **Zona 1:** blizu kuće i vode, jer mlade biljke traže svakodnevni pogled i zalivanje leti.
 - Sunčano, ali zaštićeno od jakog vetra; ne u mrazištu.
 - Rastresita, ocedita zemlja bez višegodišnjih korova (pirevina i palamida u rasadniku su najveća muka). Pripremi je kao u [priprema-livade.md](priprema-livade.md), godinu dana ranije.
-- **Ograda protiv zečeva i srna je obavezna**: jedna noć zečeva uništi celu godinu okulanata. Vidi [ograde-i-vetrobrani.md](ograde-i-vetrobrani.md).
+- **Ograda protiv zečeva i srna je obavezna**: jedna noć zečeva uništi celu godinu okulanata. Vidi [Ograde](ograde-i-vetrobrani.md).
 - Kap po kap iz rezervoara ([kisnica.md](kisnica.md)) i malč između redova.
 
 ![Raspored rasadnika sa matičnim biljkama na severu, školicom u sredini i lejama uz radnu zonu](slike/rasadnik-raspored.svg)
@@ -49,20 +51,9 @@ Orijentacione mere po zonama za oko 150 m²:
 
 ### Seme i stratifikacija
 
-Seme većine voćaka i grmova ne klija dok ne prođe zimu. Stratifikacija veštački „odglumi” zimu: seme se pomeša sa vlažnim peskom ili tresetom (vlažnim kao isceđen sunđer), stavi u kesu ili sanduk zaštićen od miševa i drži na **1–5 °C** (frižider, podrum ili zakopan sanduk sa mrežom).
+Predtretman biraš prema vrsti i partiji. Vlažna stratifikacija podrazumeva držanje semena u vlažnom supstratu na određenoj temperaturi. Neke vrste traže samo hladnu fazu, a druge i toplu. Gledičija ima tvrd omotač, pa se koristi postupak omekšavanja omotača prema vodiču za vrstu. Za lesku, orah, kesten, glog, šipak, dren, trnjinu i druge drvenaste vrste prvo proveri tačan naziv i režim iz stručnog vodiča. Jesenju setvu zaštiti mrežom od ptica i glodara. [Forest Research, tabela predtretmana i tehnike](https://cdn.forestresearch.gov.uk/2007/08/fcpg018.pdf#page=28) · [Oklahoma State University, seme voćaka i orašastih vrsta](https://extension.okstate.edu/fact-sheets/propagation-of-fruit-and-nuts-by-seed)
 
-| Vrsta | Postupak | Napomena |
-|---|---|---|
-| Jabuka, kruška | 60–90 dana hladno | seme iz kasnih, zdravih plodova; sejanci su bujni i duboko ukorenjeni |
-| Džanarika, šljiva, trešnja, višnja, rašeljka | 2–4 nedelje toplo, pa 90–150 dana hladno; ili jesenja setva napolje | koštica se ne sme osušiti |
-| Kajsija, breskva | 90–120 dana hladno | jesenja setva napolje radi najbolje |
-| Orah, leska, kesten | 90–120 dana hladno ili jesenja setva | zaštita od miševa i veverica (mreža) |
-| Glog, šipak, dren, trnjina | toplo pa hladno; često klija tek drugog proleća | najlakše: posej u jesen u leju i čekaj dve godine |
-| Gledičija | potopiti u vrelu vodu i ostaviti 24 h | tvrda ljuska |
-
-- Setva u proleće kad seme počne da klija, u redove na 15–20 cm, na dubinu 2–3 puta veličine semena.
-- Leju pokriti mrežom od ptica i miševa.
-- Jesenja setva napolje je jednostavnija (priroda stratifikuje), ali je veći gubitak od glodara.
+[Koraci setve, stratifikacije i poređenje voćnih vrsta](razmnozavanje-vocaka.md#iz-semena-i-koštica)
 
 ### Odrvenjene reznice (zimske)
 
@@ -71,7 +62,7 @@ Najlakši način za bobičasto voće i deo grmova.
 - Kada: od opadanja lišća do kraja februara.
 - Uzmi zdrav jednogodišnji prut debljine olovke, iseci na 20–25 cm; donji rez odmah ispod pupoljka, gornji koso iznad pupoljka.
 - Pobodi u leju tako da napolju ostanu 1–2 pupoljka, na 10–15 cm u redu; utabaj zemlju, malčiraj.
-- Lako se ožiljavaju: ribizla, ogrozd, josta, zova, vrba, smokva, dud, dunja, vinova loza, sorte šljive na svom korenu, klonske podloge MM106 i dunja MA (slabije).
+- Ovaj postupak koristi se kod ribizle, ogrozda, smokve i pojedinih drugih voćaka. Kod podloga proveri način razmnožavanja za konkretan klon. [RHS, biljne vrste pogodne za odrvenele reznice](https://www.rhs.org.uk/propagation/hardwood-cuttings) · [Odrvenele reznice dunje i belog duda](razmnozavanje-vocaka.md#odrvenele-reznice-dunje-i-belog-duda)
 
 ### Zelene i poluodrvenjene reznice (letnje)
 
@@ -79,9 +70,9 @@ Odaberi zdrav ovogodišnji izdanak u stadijumu prikladnom za vrstu. Bazu priprem
 
 ### Izdanci, položenice i deljenje
 
-- **Izdanci iz korena:** malina, kupina, pasji trn, šljive na svom korenu, leska. Iskopaju se sa delom korena u jesen.
-- **Polegnuti vrh:** kupina; vrh izdanka zakopan u avgustu do jeseni ima koren.
-- **Položenice:** leska, dren, smokva; niska grana se zaseče odozdo, zakopa i pričvrsti; odvaja se posle godinu dana.
+- **Izdanci iz korena** kod maline, pasjeg trna, leske i šljive na svom korenu mogu se odvojiti kad imaju razvijen koren. Na kalemljenim biljkama korenski izdanci pripadaju podlozi.
+- **Polegnuti vrh** kupine pričvrsti u vlažnu zemlju i odvoji nakon što razvije koren.
+- **Položenicu** napravi savijanjem niske grane. Pričvrsti deo grane u zemlji, ostavi vrh iznad tla i odvoji je tek po razvoju korena. [NC State Extension, položenice i izdanci](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation)
 - **Deljenje:** gavez, rabarbara, vlašac, hajdučka trava; u rano proleće ili jesen.
 
 ### Nagrtanje (matičnjak klonskih podloga)
@@ -115,7 +106,7 @@ Postupak T-okulacije:
 
 Pravila koja odlučuju o uspehu: oštar nož, čiste ruke, kambijum podloge i plemke se moraju poklopiti bar sa jedne strane, spoj čvrsto vezan i zaštićen od isušivanja (voskom za kalemljenje), traka se olabavi kad spoj nabrekne.
 
-**Srodnost podloge i plemke:** jabuka na jabuku; kruška na krušku ili dunju (neke sorte kruške traže posrednika na dunji); šljiva na džanariku ili šljivu; kajsija na džanariku ili kajsiju; breskva na breskvu ili džanariku; trešnja i višnja na divlju trešnju ili rašeljku.
+Za svaku sortu proveri potvrđenu podlogu, naročito kada podloga i plemka pripadaju različitim vrstama. Deo sorti kruške traži međukalem na dunji. Izbor podloge za šljivu, breskvu, kajsiju, trešnju i višnju takođe zavisi od konkretne kombinacije i uslova sadnje. [UC ANR, tabela kompatibilnosti i izuzeci](https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf#page=29) · [Kalemljenje i okulacija voćaka, korak po korak](razmnozavanje-vocaka.md#kalemljenje-i-okulacija)
 
 ## 4. Školica (gajenje do sadnice)
 
@@ -161,7 +152,9 @@ Od godine 2 nadalje ciklus se ponavlja, pa rasadnik svake jeseni daje novu turu 
 
 U probnoj seriji podeli broj upotrebljivih sadnica brojem započetih. Kada imaš udeo veći od nule, podeli potreban broj sadnica tim udelom i zaokruži naviše radi procene koliko biljaka treba da započneš. Procenu ponovi ako menjaš sortu, metod ili uslove uzgoja. Za živu ogradu izmeri dužinu svakog planiranog reda i količinu računaj prema odabranom razmaku.
 
-## 7. Alat i materijal
+<span id="7-alat-i-materijal"></span>
+
+## Alat i materijal
 
 - nož za kalemljenje i okulaciju (oštar, jednostrani), kalemarske makaze, testerica
 - traka za kalemljenje (elastična, PVC ili parafilm), vosak ili pasta za kalemljenje

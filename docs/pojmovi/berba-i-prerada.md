@@ -18,8 +18,11 @@ Pojmovi za čuvanje plodova, proizvodnju rakije i vina i planiranje prerade arom
 - **Klobuk** (fermentation cap) — sloj pokožice i drugih čvrstih delova koji se tokom vrenja podigne na površinu.
 - **Pretakanje, skidanje sa taloga** (racking) — prebacivanje tečnosti u drugi sud uz ostavljanje taloga u prvom.
 - **Destilacija, pečenje rakije** (distillation) — razdvajanje isparljivih sastojaka isparavanjem i kondenzovanjem. **Prepek** (redistillation, second distillation) je ponovna destilacija prve rakije.
+- **Meka rakija** (low wines) — u postupku dvostruke destilacije, destilat iz prvog pečenja koji ide na prepek.
 - **Prvenac, srce i patoka** (heads, hearts, tails) — nazivi za uzastopne delove destilata. Označavaju redosled i sastav frakcija u toku destilacije.
 - **Alkoholometar** (alcoholmeter, spirit hydrometer) — instrument za procenu zapreminskog udela alkohola u mešavini alkohola i vode na osnovu gustine. Jačina pića se iskazuje kao **% vol.** (alcohol by volume, ABV).
+- **Litar čistog alkohola** (litre of pure alcohol) — obračunska jedinica. Pet litara destilata od 60% vol. sadrži tri litra čistog alkohola.
+- **Kupaž** (blend) — u poglavlju o mešanim rakijama, mešavina odvojeno proizvedenih destilata u zabeleženim razmerama.
 - **Džibra** (stillage, spent wash) — ostatak sirovine i tečnosti u kazanu posle destilacije.
 
 ## Aromatično bilje i ulja
@@ -31,4 +34,4 @@ Pojmovi za čuvanje plodova, proizvodnju rakije i vina i planiranje prerade arom
 - **Uljani macerat** (infused oil, oil macerate) — biljno ulje u kome je odstajao biljni materijal kako bi deo njegovih sastojaka prešao u ulje.
 - **Prinos ulja** (essential oil yield) — količina dobijenog ulja u odnosu na masu sirovine. Za poređenje rezultata zabeleži jedinicu i da li je sirovina merena sveža ili suva.
 
-Dalje čitanje: [Berba, čuvanje i prerada](../berba-i-prerada.md) · [Rakija i vino](../rakija-i-vino.md) · [Gajenje i prerada aromatičnog bilja](../aromaticno-bilje.md)
+Dalje čitanje: [Od berbe do skladišta](../berba-i-prerada.md) · [Prerada voća](../prerada-voca.md) · [Vino](../vino.md) · [Rakija](../rakija.md) · [Mešane rakije](../mesane-rakije.md) · [Gajenje aromatičnog bilja](../aromaticno-bilje.md)

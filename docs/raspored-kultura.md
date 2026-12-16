@@ -1,4 +1,4 @@
-# 4. Raspored kultura i radnih prostora
+# Raspored kultura i radnih prostora
 
 Pripremi skicu terena, metar, kanap ili kočiće i opremu koja će prolaziti kroz zasad. Za svaku voćku pribavi podatke o sorti, podlozi i planiranom uzgojnom obliku. Na osnovu njih proceni širinu odrasle krošnje. [University of Maryland Extension, izbor mesta i veličina voćaka](https://extension.umd.edu/resource/starting-home-fruit-garden)
 

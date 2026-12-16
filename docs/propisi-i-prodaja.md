@@ -44,7 +44,7 @@ Propisi i iznosi podsticaja se menjaju svake godine. Ovaj dokument daje mapu: **
 - **Gradnja na poljoprivrednom zemljištu:** dozvoljene su samo određene vrste objekata (pomoćni objekti za poljoprivredu, pod uslovima prostornog plana). Pre gradnje kućice proveri informaciju o lokaciji u opštini; vidi [kucica.md](kucica.md).
 - **Bunari i bare:** za bunare i akumulacije postoje vodna akta (vodni uslovi, saglasnost) u zavisnosti od veličine i namene; pitaj u opštini ili JVP Srbijavode / Vode Vojvodine.
 - **Solarni paneli na mreži:** status kupca-proizvođača i saglasnost distribucije; vidi [solarna-energija.md](solarna-energija.md).
-- **Paljenje biljnih ostataka:** postoje zabrane i periodi opasnosti od požara; vidi [kruzenje-materije.md](kruzenje-materije.md).
+- **Paljenje biljnih ostataka:** proveri važeće zabrane i uslove kod lokalne nadležne službe pre bilo kakvog paljenja na otvorenom. Za upotrebu već pripremljenog proizvoda vidi [biougalj u zemljištu](biougalj.md).
 - **Životinje:** registracija gazdinstva kod veterinarske službe i obeležavanje grla; vidi [zivotinje.md](zivotinje.md).
 - **Prečica:** većinu ovih pitanja može da odgovori lokalna PSS ili savetodavac iz Instituta za primenu nauke u poljoprivredi (IPN), koji koordinira savetodavnu službu.
 

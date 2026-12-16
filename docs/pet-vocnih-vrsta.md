@@ -2,6 +2,8 @@
 
 Pre kupovine sadnice zapiši najslabije mesto planiranog položaja. Proveri da li je to mraz u cvetanju, voda koja dugo stoji, slab dotok vode leti, manjak sunca ili prostor za odraslu krošnju. U rasadniku pitaj za vrstu, sortu, podlogu, zrelost ploda za tvoju namenu i oprašivanje. Unesi odgovore u karticu i uporedi ih sa [uslovima terena](posmatranje-mikroklime.md) i [nalazom zemljišta](analiza-zemljista.md).
 
+Za sopstvenu proizvodnju sadnica pogledaj [izbor postupka razmnožavanja za svaku vrstu](razmnozavanje-vocaka.md#izbor-postupka-po-vrstama).
+
 ## Dunja
 
 - **Izbor mesta i sadnice.** Traži sunčano, zaklonjeno mesto, sa dovoljno vlage u zemlji i oticanjem viška vode. Proveri koja je sorta i kako se oprašuje. Pitaj savetodavnu službu o bakterioznoj plamenjači u okolini.
@@ -36,4 +38,4 @@ Pre kupovine sadnice zapiši najslabije mesto planiranog položaja. Proveri da l
 |---|---|---|---|---|---|
 | | | | | | |
 
-[Sadnja i nega](dobre-prakse.md#sadnja) · [Procena stabala za obnovu](obnova-vocnjaka.md#procena-postojećih-stabala) · [Berba i čuvanje plodova](berba-i-prerada.md)
+[Sadnja i nega](dobre-prakse.md#sadnja) · [Procena stabala za obnovu](obnova-vocnjaka.md#procena-postojećih-stabala) · [Od berbe do skladišta](berba-i-prerada.md)

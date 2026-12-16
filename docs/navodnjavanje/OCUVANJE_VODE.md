@@ -1,4 +1,6 @@
-# TEHNIKE OČUVANJA VODE
+# Očuvanje vode u zemljištu
+
+<span id="tehnike-očuvanja-vode"></span>
 
 1. Slama (malč). 
 - Sloj slame, sečke, kore ili pokošene trave smanjuje isparavanje, potiskuje korov, hladi tlo. Ne nabijati uz stablo, jer vlaga uz koru podstiče trulež i privlači glodare.

@@ -28,4 +28,4 @@ Očekivani rod može se proceniti množenjem broja rodnih stabala sa rodom po st
 
 ## Kapacitet berbe i prerade
 
-Na probnoj turi izmeri koliko litara pripremljene mase daje kilogram voća i koliko sud ostaje zauzet. Najveća zbirna zapremina tura koje se vremenski preklapaju određuje koliko slobodne radne zapremine treba. Za uslužnu preradu potvrdi količinu koju prerađivač prima, termin i trošak pre širenja zasada. Prinos gotovog proizvoda upoređuj među turama pri istoj alkoholnoj jačini. [Berba i prerada](berba-i-prerada.md) · [Rakija i vino](rakija-i-vino.md)
+Na probnoj turi izmeri koliko litara pripremljene mase daje kilogram voća i koliko sud ostaje zauzet. Najveća zbirna zapremina tura koje se vremenski preklapaju određuje koliko slobodne radne zapremine treba. Za uslužnu preradu potvrdi količinu koju prerađivač prima, termin i trošak pre širenja zasada. Prinos gotovog proizvoda upoređuj među turama pri istoj alkoholnoj jačini. [Prerada voća](prerada-voca.md) · [Vino](vino.md) · [Rakija](rakija.md)

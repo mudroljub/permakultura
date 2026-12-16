@@ -2,7 +2,11 @@
 
 Posle jače kiše obiđi teren sa skicom, metrom i telefonom za fotografije. Upiši gde voda ulazi, gde teče po površini, gde nosi zemlju, gde stoji i gde napušta posmatranu površinu. Tragove pregledaj kada možeš bezbedno prići.
 
+Kad deo površinskog oticanja skupljaš za zalivanje, pogledaj [bočni zahvat, obilazni tok i taložnik](iskopani-bazen-za-kisnicu.md#bočni-zahvat-na-padini-i-taložnik).
+
 ## Prati vodu od izvora do izlaza
+
+Za upoređivanje visina koristi **laserski nivelir** ili napravi **crevnu vagu** od providnog creva i dve obeležene letve. Napuni crevo vodom bez mehurića, ostavi oba kraja otvorena i drži letve uspravno. Kada su stope letvi na istom mestu, očitavanja na jednakim skalama treba da se poklope. Zatim ih postavi na dve tačke, sačekaj da se voda smiri i očitaj razliku visina. Time možeš obeležiti tačke iste kote ili proveriti pad kratkog dovoda. [FAO, jednostavni instrumenti za nivelaciju](https://www.fao.org/4/U3160E/u3160e0a.htm)
 
 1. Na skici obeleži okapnice, ispuste iz oluka, prilaze, leje, padine i udubljenja. Strelicama poveži mesto dotoka, putanju i izlaz.
 2. Razlikuj široku mokru površinu sa tankim nanosom zemlje od toka koji useca brazde. Snimi gde se brazda prvi put pojavljuje i gde se zemlja taloži. [USDA NRCS, razlikovanje oblika vodne erozije](https://efotg.sc.egov.usda.gov/references/public/VA/ER1b_VA_Cropland_Erosion_Categories_and_Characteristics_Charts.pdf#page=2)

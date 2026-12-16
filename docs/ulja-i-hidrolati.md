@@ -1,6 +1,6 @@
 # Eterična ulja i hidrolati
 
-Pre berbe ugovori termin, minimalnu količinu i uslove prijema sa prerađivačem. Pripremi čist pribor za berbu, ambalažu za biljnu masu, vagu i oznake serije. Dogovori da li preuzimaš eterično ulje, hidrolat ili oba proizvoda i kako će se proveriti njihova namena i kvalitet.
+Pre berbe dogovori sa prerađivačem najraniji i najkasniji termin, najmanju i najveću količinu po turi, način pakovanja i kriterijume prijema. Za planiranje opreme uporedi cenu i dostupnost uslužne destilacije sa očekivanim brojem tura. Pripremi čist pribor za berbu, ambalažu za biljnu masu, vagu i oznake serije. Dogovori da li preuzimaš eterično ulje, hidrolat ili oba proizvoda i kako će se proveriti njihova namena i kvalitet.
 
 ## Berba i predaja
 
@@ -19,8 +19,14 @@ Pri destilaciji para nosi isparljiva jedinjenja. Posle kondenzacije prerađivač
 
 [ISO 3515, specifikacija ulja prave lavande](https://www.iso.org/standard/36253.html) · [Turek i Stintzing, uticaj uslova skladištenja na ulja](https://www.sciencedirect.com/science/article/abs/pii/S0963996912000130) · [Pereira i saradnici, mikrobiološka stabilnost hidrolata](https://revistafitos.far.fiocruz.br/index.php/revista-fitos/article/download/1974/1822/14762)
 
-Za prinos u g/kg podeli masu ulja u gramima masom primljene biomase u kilogramima. Za prinos u ml/kg koristi zapreminu ulja i navedi jedinicu. Poredi samo rezultate sa istom osnovom biomase, svežom ili suvom, i zabeleženim načinom prerade. Hidrolat vodi posebno.
+## Evidencija serije
 
-| Oznaka serije | Vrsta, sorta i biljni deo | Faza i datum berbe | Masa i stanje pri predaji | Datum prerade i oznaka prerađivača | Količina ulja i hidrolata | Uzorak, rezultat analize i uslovi čuvanja |
+Za prinos u g/kg podeli masu ulja u gramima masom primljene biomase u kilogramima. Za prinos u ml/kg koristi zapreminu ulja i navedi jedinicu. Poredi samo rezultate sa istom osnovom biomase, svežom ili suvom, i zabeleženim načinom prerade. Za procenat po masi meri ulje i sirovinu u istoj jedinici mase. Hidrolat vodi posebno.
+
+| Oznaka serije | Vrsta, sorta i biljni deo | Faza i datum berbe | Masa i stanje pri predaji | Datum, trajanje i oznaka prerade | Količina ulja i hidrolata | Namena, uzorak, analiza i uslovi čuvanja |
 |---|---|---|---|---|---|---|
 | | | | | | | |
+
+## Plasman
+
+Biomasa, sušeni proizvod, ulje i hidrolat imaju različite načine čuvanja i prerade. Pri prodaji proveri kriterijume prijema, klasifikaciju proizvoda, deklarisanje i potrebne analize prema nameni. Za poređenje većih tura upiši trajanje berbe i prerade, utrošak vode, rada i energije i uporedivu masu sirovine. Poveži nalaz sa podacima o prezimljavanju i probnom zasadu. [Pojmovnik berbe i prerade](pojmovi/berba-i-prerada.md#aromatično-bilje-i-ulja) · [Postavljanje i praćenje probe](aromaticno-bilje.md#postavljanje-i-praćenje-probe)

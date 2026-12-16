@@ -8,6 +8,8 @@ Za stalno ili često grejanu kućicu prvo nacrtaj kompaktan, izolovan i zaptiven
 - Za prozore uporedi **Uw celog prozora** i **g-vrednost stakla** (udeo Sunčeve energije koji prolazi). Uračunaj veličinu prozora, orijentaciju i montažu uz kontinuitet izolacije i zaptivanja. [DOE, osobine prozora](https://www.energy.gov/cmei/femp/purchasing-energy-efficient-residential-windows-doors-and-skylights)
 - Toplotna masa unutar izolacije ublažava dnevne oscilacije. Leti joj koristi noćno provetravanje kada je napolju hladnije. Pri povremenim zimskim dolascima masivna kućica sporije dostiže željenu temperaturu.
 
+Za probu spoljne zasene uporedi gotovu pomičnu roletnu ili tendu i odvojivi ram sa zasenskom mrežom koji možeš učvrstiti i skinuti sa bezbednog mesta. Prvo proveri koliko ram zasenjuje staklo u satima pregrevanja. Za stalnu zasenu proveri položaj zimi, opterećenje od vetra i način pričvršćivanja za konstrukciju. [Zasene u zasadu](klimatska-otpornost.md#zasene)
+
 ## Poređenje materijala i tehnika
 
 | Sklop | Gde ga vredi razmotriti | Šta proveriti u ponudi |

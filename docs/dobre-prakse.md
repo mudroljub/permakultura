@@ -34,17 +34,17 @@
 
 Pregledaj pupoljke, mlade listove i plodove. Zabeleži šta je zahvaćeno i vrati se na ista stabla da proveriš širenje. Prati [postupak od simptoma do izbora mere](zdravlje-biljaka.md). [University of Minnesota Extension, upravljanje biljnim bolestima](https://extension.umn.edu/garden-and-home/yard-and-garden/yard-and-garden-problems/managing-plant-diseases-in-the-home-garden)
 
-- **Staništa za predatore:** živa ograda, gomile kamena i granja (ježevi, gušteri), kućice za sinice (jedna sinica nahrani mlade hiljadama gusenica), kućice za kukuvije i sove (voluharice), poletarke za ptice grabljivice (motka 2–3 m sa prečkom).
+- **Staništa za korisne životinje.** Sačuvaj deo živice i drugog zaklona, pa prati prisustvo [korisnih insekata i ptica](oprasivaci.md#ptice-i-druge-divlje-životinje).
 - **Cveće ceo period sezone:** hrana za bubamare, zlatooke i osice parazitoide.
-- **Kokoške ili patke** u voćnjaku posle berbe: jedu otpalo voće sa larvama i puževe.
+- **Kokoške ili patke** u voćnjaku uvodi u [nadzirani pregon](zivotinje.md#izbor-i-proba-pregona) uz zaštitu mladih biljaka i odvajanje od zone berbe.
 - **Higijena:** skupljati otpale i trule plodove (jabukin smotavac, monilija), seći granje sa rak-ranama, uklanjati mumificirane plodove zimi.
 - **Lovni pojasevi** od kartona na stablu (jul) za larve smotavca; lepljivi pojasevi protiv mrava koji „čuvaju” vaši.
 - Ako je potreban preparat, proveri sa lokalnom stručnom službom šta je registrovano za tu kulturu i utvrđeni problem. Prati sa etikete termin primene, dozu, karencu i ograničenja radi zaštite oprašivača.
-- **Voluharice:** najveća opasnost za mlade sadnice. Korpa od žičane mreže oko korena pri sadnji, kompaktna zemlja oko stabla, prirodni neprijatelji (lisice, sove, mačke).
+- **Voluharice.** Pregledaj pokrivač tla i korenov vrat mladih voćaka. Ako ima tragova glodanja, primeni [zaštitu prema mestu oštećenja](zastita-od-divljih-zivotinja.md#štitnici-i-ograde).
 
 ## Vetrobran i živa ograda
 
-Vidi [ograde-i-vetrobrani.md](ograde-i-vetrobrani.md).
+Vidi [Vetrobrani](vetrobrani.md).
 
 ## Godišnji kalendar (okvirno)
 
