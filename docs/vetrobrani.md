@@ -37,6 +37,7 @@ Mešati **više vrsta**: duže cvetanje i plodonošenje, više ptica, manje bole
 - Dvostruki red „na cik-cak”, 30–50 cm između biljaka u redu, 30–40 cm između redova.
 - Sadnice mlade, bez grude (1–2 godine), u jesen; jeftine su i brzo se prime.
 - Pojas pod malčem ili folijom prve 2–3 godine, da ga trava ne uguši; zalivanje u suši prve godine.
+- Za sadnju kroz foliju ili agrotekstil najpre pokosi i poravnaj pojas, pa traku položi i ivice ukopaj ili pričvrsti klinovima. Na mestu svake sadnice zaseci krst, posadi kroz otvor i preklopi krajeve oko stabla, bez stezanja. Posle kiše proveri da voda prolazi do korena: kod nepropusne folije ostavi pojas uz stablo otkriven ili ga zalivaj kroz otvor.
 - Prve zime skratiti sadnice na trećinu, da se razgranaju od zemlje.
 
 ### Održavanje

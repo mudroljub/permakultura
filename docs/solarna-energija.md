@@ -31,6 +31,20 @@ Za prebacivanje **600 l dnevno** u rezervoar, ako pumpa u praksi radi četiri sa
 
 Standardni mrežni invertor se isključuje kad mreža nestane. I mali sistem sa mikroinvertorom planiraj prema postupku EDS-a za dato merno mesto. Pre kupovine traži od izvođača da potvrdi prihvatljiv način priključenja i opremu. U računici odvoj direktno potrošene kilovat-sate od viška predatog mreži i proveri stavke koje ostaju na računu.
 
+## Mali sistem sa akumulatorom za punjače
+
+Kada uređaje punjiš uveče ili kada su na objektu bez mreže, potreban je sklop **panel → solarni regulator punjenja → akumulator → potrošači**. Regulator štiti akumulator od prepunjavanja, a na izlazu za potrošače i od dubokog pražnjenja.
+
+1. **Potrošnja.** Za svaki punjač zapiši snagu u vatima i koliko sati dnevno radi. Zbir daje dnevne vatčasove (Wh). Za punjače alata i telefona pročitaj snagu na adapteru, ne na bateriji uređaja.
+2. **Akumulator.** Kapacitet u Wh dobijaš kao napon × Ah. Uzmi akumulator koji pokriva dnevnu potrošnju i dane bez sunca, uz dozvoljenu dubinu pražnjenja iz tehničkog lista. Olovni akumulator obično koristi manji deo nominalnog kapaciteta od litijum-gvožđe-fosfatnog.
+3. **Regulator.** Regulator mora podržati napon i hemiju akumulatora. Proveri da najveći napon praznog hoda panela, i na hladnoći, ostaje ispod ulaznog maksimuma regulatora, a da struja punjenja ostaje ispod njegove nazivne struje, sa rezervom za dodatni panel. MPPT regulator bolje koristi panel višeg napona, a PWM je prihvatljiv za mali sklop sa panelom za 12 V.
+4. **Potrošači.** Uređaje za 12 V priključi na izlaz regulatora ili preko osigurača na akumulator. Za punjače od 230 V dodaj invertor odgovarajuće snage, uz isključivanje pri niskom naponu akumulatora.
+5. **Povezivanje.** Redosled priključenja akumulatora i panela uzmi iz uputstva regulatora. Na plus provodnik uz akumulator postavi osigurač, a presek kablova odredi prema struji i dužini.
+
+Akumulator drži na suvom, provetrenom mestu, zaštićen od mraza i vrućine. Litijumske akumulatore ne puni ispod temperature koju dozvoljava proizvođač. Za stalnu instalaciju na objektu proveri izvođenje sa električarem.
+
+Izvor: [Morningstar, izbor veličine solarnog regulatora](https://www.morningstarcorp.com/what-size-solar-charge-controller-do-you-need)
+
 ## Kako uporediti ponude
 
 - Poredi cenu **celog ugrađenog sistema**: potrošač, paneli, regulator ili invertor, konstrukcija, kablovi, zaštita, eventualni rezervoar i montaža. Za pumpu uporedi litre po danu na stvarnoj visini dizanja. Za objekat uporedi koliko kWh godišnje trošiš dok ih paneli proizvode.

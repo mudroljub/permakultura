@@ -34,6 +34,18 @@ Jedan milimetar kiše na kvadratnom metru daje jedan litar pre gubitaka. Za rač
 2. Odredi stabilno prijemno mesto dalje od objekata, prolaza i susednog zemljišta. Proveri i kuda voda ide iz tog mesta kada se zemlja zasiti.
 3. Propuštanjem vode kroz kaptažu ili odvojnik pri punom rezervoaru proveri put preliva. Sa bezbednog mesta nakon prvog jačeg pljuska pogledaj spojeve, temelj, izlaz i tlo nizvodno. Podlivanje i brazde traže korekciju trase, izlaza ili kapaciteta.
 
+## Slivna površina od cerade ili folije
+
+Kad u blizini nema dovoljno krova, slivnu površinu možeš napraviti od cerade, deblje folije ili gumene membrane. WEDC navodi plastične folije među uobičajenim podlogama za skupljanje vode sa tla, a Tearfund opisuje laku foliju vezanu za kolje i upozorava da je vetar nosi kad nije dobro učvršćena.
+
+1. Izaberi mesto sa blagim nagibom ka bazenu ili buretu, van prolaza i dalje od drveća koje baca lišće. Ukloni kamenje, korenje i oštre predmete, a po potrebi stavi geotekstil ispod folije.
+2. Izmeri tlocrt površine. Priliv računaj kao kod [vode sa krova](#voda-sa-krova), a koeficijent proveri merenjem posle prvih kiša.
+3. Podigni ivice nasipom zemlje, oblicama ili daskama, tako da voda ostaje na foliji i teče ka jednom izlazu. Taj izlaz uvedi u žleb, cev ili [zaštićen ulaz bazena](iskopani-bazen-za-kisnicu.md).
+4. Foliju opterećuj crepom, kamenom ili vrećama peska po ivicama i u polju, a ivice ukopaj gde možeš. Teret ne sme da probije foliju i ne sme da stoji na putu vode ka izlazu.
+5. Posle jakog vetra i kiše proveri da li je folija podignuta, da li se voda zadržava u udubljenjima i da li teče mimo izlaza. Folija na suncu stari: izaberi UV-stabilisan materijal i zakrpi pukotine pre nego što se prošire.
+
+Voda sa folije na tlu nosi zemlju i lišće. Pusti je kroz taložnik pre bazena i koristi je za zalivanje, ne za piće.
+
 ## Voda u zemlji
 
 Kad se voda sliva po površini ili se zadržava u zemlji, kreni od [pregleda oticanja i erozije](oticanje-i-erozija.md). Tamo su koraci za razlikovanje ravnomernog spiranja od koncentrisanog toka, izbor pokrivača ili upijajuće leje i provera mesta za višak vode.

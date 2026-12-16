@@ -135,7 +135,8 @@ redirect_from:
 
 - [Solarna energija](solarna-energija.md)
 - [Kućica sa dobrom toplotnom zaštitom za zimu i leto](kucica.md)
-- [Hobitska kuća u prirodi](hobitska-kuca.md)
+- [Hobitska kuća](hobitska-kuca.md)
+- [Kontejner kao pomoćni objekat](kontejner.md)
 
 ### Sanitacija
 
