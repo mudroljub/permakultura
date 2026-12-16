@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 540 504" role="img" aria-labelledby="title desc">
+  <title id="title">Kako dopuniti osnovnu skicu</title>
+  <desc id="desc">Na prvoj skici ucrtani su krov, ulaz, staza i drveće. Na drugoj su istim mestima dodati pravci vetra, tok vode i očekivana senka odraslih krošnji.</desc>
+  <rect width="540" height="504" rx="16" fill="#f7f4e9"/>
+  <defs>
+    <marker id="wind" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#45566e"/></marker>
+    <marker id="water" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#2f7181"/></marker>
+    <g id="base">
+      <rect x="27" y="65" width="486" height="160" rx="10" fill="#ece4d1"/>
+      <path d="M29 193H130Q156 193 163 174L192 97" fill="none" stroke="#af947a" stroke-width="12" stroke-linecap="round"/>
+      <rect x="69" y="89" width="68" height="65" rx="6" fill="#8b6d55"/>
+      <path d="M77 120H129" stroke="#f6eddf" stroke-width="2"/>
+      <circle cx="329" cy="118" r="20" fill="#65865d"/>
+      <circle cx="385" cy="129" r="20" fill="#65865d"/>
+      <circle cx="441" cy="142" r="20" fill="#65865d"/>
+    </g>
+  </defs>
+  <use xlink:href="#base"/>
+  <use xlink:href="#base" transform="translate(0 245)"/>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="27" y="37" font-size="24" font-weight="700">Šta već postoji</text>
+    <text x="77" y="138" font-size="18" fill="#fffaf0">Krov</text>
+    <text x="38" y="218" font-size="18">Ulaz</text>
+    <text x="184" y="176" font-size="19">Staza</text>
+    <text x="338" y="186" font-size="19">Stabla</text>
+    <path d="M475 118V81M466 91L475 81 484 91" fill="none" stroke="#45566e" stroke-width="3" stroke-linecap="round"/>
+    <text x="493" y="99" font-size="17">S</text>
+    <path d="M27 247H513" stroke="#d3d8cc" stroke-width="2"/>
+    <text x="27" y="283" font-size="24" font-weight="700">Šta utiče na raspored</text>
+    <ellipse cx="375" cy="347" rx="124" ry="31" fill="#5a6481" fill-opacity=".18" stroke="#626d85" stroke-width="2" stroke-dasharray="6 5"/>
+    <path d="M46 399L67 421M143 329L168 352M183 316L207 340" fill="none" stroke="#45566e" stroke-width="3" stroke-linecap="round" marker-end="url(#wind)"/>
+    <path d="M249 388Q280 405 305 430M355 416Q397 424 439 454" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" marker-end="url(#water)"/>
+    <text x="58" y="459" font-size="18">Jak vetar</text>
+    <text x="268" y="452" font-size="18" fill="#245a68">Tok vode</text>
+    <text x="284" y="402" font-size="18">Buduća senka</text>
+    <path d="M356 388L355 374" stroke="#45566e" stroke-width="2"/>
+    <text x="270" y="489" text-anchor="middle" font-size="18">Označi gde tek treba da izmeriš uslove.</text>
+  </g>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 310" role="img" aria-labelledby="title desc">
+  <title id="title">Plitke i dublje zone u jezercu</title>
+  <desc id="desc">Blaga obala vodi do plitke police za biljke, a zatim do dublje otvorene vode.</desc>
+  <rect width="540" height="310" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#40594d"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#337180"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="25" y="35" font-size="23" font-weight="700">Obala jezerca kao stanište</text>
+    <path d="M32 148H91L158 200H224L270 251H394L429 187H464L493 148H514V282H32Z" fill="#e9cfaa"/>
+    <path d="M112 165H481L464 187H429L394 251H270L224 200H158Z" fill="#afd3d5"/>
+    <path d="M32 148H91L158 200H224L270 251H394L429 187H464L493 148H514" fill="none" stroke="#a37857" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M112 165H481" fill="none" stroke="#668f97" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M173 201v-23m0 10l-9-7m9 3l10-9" fill="none" stroke="#568451" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="165" cy="182" rx="5" ry="3" fill="#568451"/>
+    <ellipse cx="182" cy="177" rx="6" ry="3" fill="#568451"/>
+    <path d="M190 201v-23m0 10l-9-7m9 3l10-9" fill="none" stroke="#568451" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="182" cy="182" rx="5" ry="3" fill="#568451"/>
+    <ellipse cx="199" cy="177" rx="6" ry="3" fill="#568451"/>
+    <path d="M448 188v-23m0 10l-9-7m9 3l10-9" fill="none" stroke="#568451" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="440" cy="169" rx="5" ry="3" fill="#568451"/>
+    <ellipse cx="457" cy="164" rx="6" ry="3" fill="#568451"/>
+    <text x="26" y="103" font-size="19" >Blag izlaz</text>
+    <path d="M75 111L117 163" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="208" y="110" font-size="19" text-anchor="middle">Plitka polica</text>
+    <path d="M213 117L221 190" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="317" y="110" font-size="19" >Otvorena voda</text>
+    <path d="M375 120L368 157" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="333" y="233" font-size="19" text-anchor="middle">Dublji deo</text>
+  </g>
+</svg>

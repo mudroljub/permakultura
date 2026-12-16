@@ -13,16 +13,19 @@ redirect_from:
 
 ### Posmatranje terena
 
+- [Kako povezati delove domaćinstva](principi-i-planiranje.md)
+- [Uređenje domaćinstva kroz više sezona](primeri-uredjenja-domacinstva.md)
 - [Prvi obilazak i prvi posao](osnove-permakulture.md)
 - [Posmatraj sunce, vodu i vetar](posmatranje-mikroklime.md)
 - [Raspored kultura i radnih prostora](raspored-kultura.md)
-- [Osnovna načela i analiza placa](principi-i-planiranje.md)
+- [Uređenje padina](uredjenje-padina.md)
 
 ### Zemlja
 
 - [Uzorkovanje i analiza zemljišta](analiza-zemljista.md)
 - [Priprema zemljišta za sadnju](priprema-livade.md)
 - [Pokrivanje i nega zemljišta](zemljiste.md)
+- [Pokrovni usevi i zelenišno đubrivo](pokrovni-usevi.md)
 - [Proveri kako malč utiče na isušivanje](mali-ogledi.md)
 - [Kućno kompostiranje biljnih ostataka](kucno-kompostiranje.md)
 - [Biougalj u zemljištu](biougalj.md)
@@ -32,6 +35,7 @@ redirect_from:
 - [Upijanje vode i zaštita tla od erozije](oticanje-i-erozija.md)
 - [Skupljanje i čuvanje kišnice](kisnica.md)
 - [Iskopani bazen za kišnicu](iskopani-bazen-za-kisnicu.md)
+- [Vrtno jezerce kao stanište](vrtno-jezerce.md)
 - [Uvod u navodnjavanje](navodnjavanje/navodnjavanje.md)
 - [Kada i koliko zalivati](navodnjavanje/KADA_ZALIVATI.md)
 - [Dimenzionisanje navodnjavanja i bilans vode](navodnjavanje/DIMENZIONISANJE.md)
@@ -44,11 +48,13 @@ redirect_from:
 - [Otpornost na klimatske promene](klimatska-otpornost.md)
 - [Ograde](ograde-i-vetrobrani.md)
 - [Vetrobrani](vetrobrani.md)
+- [Voćne žive ograde](vocne-zive-ograde.md)
 - [Prepoznavanje bolesti, štetočina i drugih oštećenja](zdravlje-biljaka.md)
 
 ### Rasadnik
 
 - [Seme i proizvodnja rasada](proizvodnja-rasada.md)
+- [Sopstveno seme povrća](sopstveno-seme-povrca.md)
 - [Sopstveni rasadnik](rasadnik.md)
 - [Razmnožavanje voćaka](razmnozavanje-vocaka.md)
 - [Razmnožavanje lavande i ruzmarina](reznice-aromaticnog-bilja.md)
@@ -60,13 +66,23 @@ redirect_from:
 - [Ostale dobre prakse](dobre-prakse.md)
 - [Obnova i sadnja voćnjaka](obnova-vocnjaka.md)
 - [Dunja, šljiva, jabuka, kajsija i dud](pet-vocnih-vrsta.md)
+- [Rezidba voćaka](rezidba-vocaka.md)
 - [Šumska bašta](sumska-basta.md)
 - [Niže kulture između voćaka](nize-kulture.md)
 
 ### Povrtnjak
 
 - [Povrtnjak u leji i posudi](povrtnjak.md)
+- [Višegodišnje povrće](visegodisnje-povrce.md)
+- [Združeno gajenje kultura](zdruzeno-gajenje.md)
 - [Produženje sezone gajenja](plastenik.md)
+- [Plastenici](tunelski-plastenici.md)
+- [Poluukopani staklenici](poluukopani-staklenici.md)
+
+### Vinograd
+
+- [Gajenje vinove loze](vinograd.md)
+- [Rezidba vinove loze](rezidba-vinove-loze.md)
 
 ### Četinari
 
@@ -75,6 +91,11 @@ redirect_from:
 - [Priprema i sadnja četinara](sadnja-cetinara.md)
 - [Nega četinara](nega-cetinara.md)
 - [Problemi četinara](problemi-cetinara.md)
+
+### Šumarak
+
+- [Nega malog šumarka](nega-malog-sumarka.md)
+- [Gajenje jestivih gljiva](gajenje-jestivih-gljiva.md)
 
 ### Aromatično bilje
 
@@ -100,6 +121,7 @@ redirect_from:
 - [Vino](vino.md)
 - [Rakija](rakija.md)
 - [Rakija po voćnim vrstama](rakija-po-vocnim-vrstama.md)
+- [Lozovača](lozovaca.md)
 - [Mešane rakije](mesane-rakije.md)
 
 ### Alati i mehanizacija

@@ -94,12 +94,12 @@ Naš zeleni automatski tajmer ima ženski navoj 3/4″ na ulazu i muški navoj 3
 
 ## Provera pritiska, protoka i ujednačenosti
 
-Pripremi manometar prikladnog opsega, spojnicu sa mernim priključkom, merne posude i štopericu. Pusti zonu sa brojem otvorenih ventila koji koristiš pri uobičajenom radu. Pregledaj curenja, previjena creva, otvorenost ventila i stanje izvora. Očisti filter i isperi linije prema uputstvu pre referentnog merenja. Pre otvaranja filtera ili rastavljanja priključaka zaustavi dovod i rastereti pritisak. [UC Agriculture and Natural Resources, provera razvoda kap po kap](https://ucanr.edu/site/maintenance-microirrigation-systems/emitter-evaluations)
+Pripremi manometar prikladnog opsega, spojnicu sa mernim priključkom, merne posude i štopericu. Pusti zonu sa brojem otvorenih ventila koji koristiš pri uobičajenom radu. Pregledaj curenja, previjena creva, otvorenost ventila i stanje izvora. Očisti filter i isperi linije prema uputstvu pre referentnog merenja. Pre otvaranja filtera ili rastavljanja priključaka zaustavi dovod i rastereti pritisak.
 
 1. **Izvor i filter.** Dok zona radi, očitaj pritisak na dovodu i sa obe strane filtera, ako priključci to omogućavaju. Uporedi pad kroz filter sa njegovom specifikacijom ili zabeleženim padom pri čistom filteru i sličnom protoku.
 2. **Razvod.** Očitaj pritisak iza regulatora i na početku i kraju reprezentativnih redova. Obuhvati bliske, udaljene, visoke i niske tačke. Uporedi sa radnim opsegom komponenti. Kod gravitacionog dovoda ponovi probu pri najnižem radnom nivou.
 3. **Protok.** Očitaj ukupnu potrošnju zone na vodomeru tokom odmerenog vremena, ako ga imaš. Za isporuku pojedinačnih kapljača skupljaj vodu jednak broj sekundi ispod više kapljača istog modela i nazivnog protoka. Biraj mesta uz tačke gde si merio pritisak. Izračunaj protok iz zapremine u litrima pomnožene sa 3.600 i podeljene vremenom u sekundama.
-4. **Ujednačenost.** Uporedi početak i kraj linija i zabeleži najslabije kapljače. Ako imaš reprezentativan uzorak podeljiv na četiri jednaka dela, sortiraj protoke. Prosek najslabije četvrtine podeli prosekom svih i pomnoži sa 100 za procenu ujednačenosti donje četvrtine. Ponavljaj na istim mestima i pri istim uslovima kako bi pratio promene. [UC Agriculture and Natural Resources, tumačenje protoka i ujednačenosti](https://ucanr.edu/site/maintenance-microirrigation-systems/professional-evaluation)
+4. **Ujednačenost.** Uporedi početak i kraj linija i zabeleži najslabije kapljače. Ako imaš reprezentativan uzorak podeljiv na četiri jednaka dela, sortiraj protoke. Prosek najslabije četvrtine podeli prosekom svih i pomnoži sa 100 za procenu ujednačenosti donje četvrtine. Ponavljaj na istim mestima i pri istim uslovima kako bi pratio promene.
 
 | Nalaz | Gde tražiš uzrok |
 |---|---|
@@ -109,6 +109,4 @@ Pripremi manometar prikladnog opsega, spojnicu sa mernim priključkom, merne pos
 | Pritisak je dobar, a pojedini kapljači daju manje vode. | Proveri da li su istog tipa kao ostali i da li su zapušeni. Isperi liniju i servisiraj prema uputstvu. |
 | Isporuka je slična, ali je tlo na nekim mestima suvo. | Proveri položaj kapljača, teksturu tla, dubinu i širinu navlažene zone. |
 
-Posle promene ponovi merenja na istim mestima. Trajanje ciklusa podesi tek kada znaš da voda u dovoljnoj meri stiže i do dela zone koji dobija najmanje. [University of Florida IFAS, provera i održavanje razvoda](https://ask.ifas.ufl.edu/publication/HS388) · [Kada i koliko zalivati](KADA_ZALIVATI.md)
-
-[FAO, elementi sistema kap po kap i filtriranje](https://www.fao.org/4/s8684e/s8684e07.htm) · [Izbor sistema](SISTEMI.md) · [Očuvanje vode](OCUVANJE_VODE.md)
+Posle promene ponovi merenja na istim mestima. Trajanje ciklusa podesi tek kada znaš da voda u dovoljnoj meri stiže i do dela zone koji dobija najmanje. · [Kada i koliko zalivati](KADA_ZALIVATI.md)

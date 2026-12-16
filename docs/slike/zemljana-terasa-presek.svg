@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 331" role="img" aria-labelledby="title desc">
+  <title id="title">Usek i nasip zemljane terase</title>
+  <desc id="desc">Isprekidani prvobitni nagib prolazi kroz poprečni presek terase. Iznad radne površine na uzbrdnoj strani je usek, a ispod radne površine na nizbrdnoj strani je nasip.</desc>
+  <rect width="540" height="331" rx="16" fill="#f7f4e9"/>
+  <defs>
+    <marker id="leader" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#3f5549"/></marker>
+    <marker id="water" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#2f7181"/></marker>
+  </defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="36" font-size="24" font-weight="700">Zemljana terasa u preseku</text>
+    <path d="M51 122L115 146Q134 159 151 181H373L445 270L493 288V303H51Z" fill="#eedcc0"/>
+    <path d="M115 146L208 181H151Q134 159 115 146Z" fill="#c88466"/>
+    <path d="M208 181H373L445 270Z" fill="#caab6d"/>
+    <path d="M51 122L115 146Q134 159 151 181H373L445 270L493 288" fill="none" stroke="#80533a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M373 181L445 270" fill="none" stroke="#598052" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M115 146L445 270" fill="none" stroke="#53665b" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+    <text x="157" y="87" font-size="21">Radna površina</text>
+    <path d="M224 97L230 172" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <text x="34" y="183" font-size="20">Usek</text>
+    <path d="M86 177L146 165" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <text x="368" y="108" font-size="19">Zatravljeno</text>
+    <text x="385" y="131" font-size="19">čelo</text>
+    <path d="M409 138L395 207" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <text x="220" y="242" font-size="20">Nasip</text>
+    <path d="M270 235L286 194" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <path d="M53 275H94" fill="none" stroke="#53665b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="7 6"/>
+    <text x="105" y="282" font-size="19">Prvobitni nagib</text>
+  </g>
+</svg>

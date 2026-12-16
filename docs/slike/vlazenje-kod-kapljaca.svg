@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 344" role="img" aria-labelledby="title desc">
+  <title id="title">Provera dubine vlaženja</title>
+  <desc id="desc">U preseku tla vlaga se širi pod kapljačem. Tačke provere su pliće i dublje unutar zone korena i bočno zbog širine vlaženja.</desc>
+  <rect width="540" height="344" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#3f5549"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="37" font-size="24" font-weight="700">Dokle je stigla voda</text>
+    <path d="M37 133H503V298H37Z" fill="#e4c49d"/><path d="M179 133Q145 160 155 199Q171 259 252 278Q329 248 348 194Q356 155 327 133Z" fill="#b0ccc4"/>
+    <path d="M37 133H503" fill="none" stroke="#80533a" stroke-width="3" stroke-linecap="round" />
+    <path d="M110 107H299" fill="none" stroke="#455956" stroke-width="7" stroke-linecap="round" />
+    <rect x="236" y="102" width="23" height="15" rx="8" fill="#455956" stroke="none" stroke-width="2"/>
+    <path d="M247 114Q234 131 247 131Q260 131 247 114Z" fill="#39899a"/>
+    <path d="M357 132V86M357 106L377 90M357 112L341 96" fill="none" stroke="#578054" stroke-width="5" stroke-linecap="round" />
+    <path d="M357 134Q347 160 318 196M352 145Q371 167 386 199M333 176Q323 214 306 234" fill="none" stroke="#80533a" stroke-width="3" stroke-linecap="round" />
+    <circle cx="221" cy="171" r="6" fill="#384b43"/>
+    <circle cx="221" cy="232" r="6" fill="#384b43"/>
+    <circle cx="381" cy="218" r="6" fill="#384b43"/>
+    <path d="M91 171H210" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <path d="M91 232H210" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <text x="42" y="161" font-size="19" >Pliće</text>
+    <text x="42" y="222" font-size="19" >Dublje</text>
+    <path d="M448 218H393" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <text x="407" y="207" font-size="19" >Bočno</text>
+    <text x="70" y="91" font-size="19" >Kapljač</text>
+    <path d="M155 87L228 104" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <text x="268" y="324" font-size="18" text-anchor="middle">Oblik i dubina zavise od tla i trajanja zalivanja.</text>
+  </g>
+</svg>

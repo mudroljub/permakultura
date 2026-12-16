@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 314" role="img" aria-labelledby="title desc">
+  <title id="title">Špalir za uspravno vođenje loze</title>
+  <desc id="desc">Krajnji stubovi imaju ankere. Rodna žica ide između stubova, a gornje žice nose mlade lastare.</desc>
+  <rect width="540" height="314" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#3f5549"/></marker></defs>
+  <g fill="none" stroke-linecap="round">
+    <path d="M34 242H506" stroke="#80533a" stroke-width="4"/>
+    <path d="M109 82V247M265 106V247M430 82V247" stroke="#80533a" stroke-width="9"/>
+    <path d="M108 104L53 241M429 104L486 241" stroke="#647972" stroke-width="3"/>
+    <path d="M48 243L68 267M491 242L470 267" stroke="#80533a" stroke-width="5"/>
+    <path d="M109 122H430M109 151H430" stroke="#829086" stroke-width="2"/>
+    <path d="M109 189H430" stroke="#4b686a" stroke-width="4"/>
+    <path d="M197 240V200Q199 190 212 189H244M349 240V200Q351 190 364 189H396" stroke="#80533a" stroke-width="5"/>
+    <path d="M210 187Q211 153 204 126M229 188Q224 159 238 130M362 187Q361 150 369 127M385 188Q382 154 399 133" stroke="#407146" stroke-width="4"/>
+    <path d="M212 149L223 139M233 152L222 145M365 150L354 139M391 152L401 145" stroke="#407146" stroke-width="4"/>
+    <path d="M345 86L340 118M397 266L412 193M136 280L62 254" stroke="#3f5549" stroke-width="2.5" marker-end="url(#a)"/>
+  </g>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="36" font-size="24" font-weight="700">Špalir za uspravno vođenje</text>
+    <text x="303" y="77" font-size="19">Žice za lastare</text>
+    <text x="350" y="287" font-size="19">Rodna žica</text>
+    <text x="145" y="286" font-size="19">Anker krajnjeg stuba</text>
+  </g>
+</svg>

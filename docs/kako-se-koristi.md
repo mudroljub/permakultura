@@ -2,6 +2,8 @@
 
 Priručnik je namenjen ljudima koji žele da krenu od konkretnog posla oko doma. Ista mera može imati različit ishod na drugom zemljištu, položaju ili u drugoj sezoni. Zato uz korake stoji i provera koju možeš da uradiš na terenu.
 
+Ako raspoređuješ više delova domaćinstva, počni od poglavlja [Kako povezati delove domaćinstva](principi-i-planiranje.md). Na istoj skici poveži zasade, vodu, zaklon i redovne prolaze. Uporedi rasporede i prenesi jedan kratak probni deo na teren. Iz skice zatim pređi na poglavlja koja opisuju posao koji je na redu.
+
 ## Počni od posla
 
 1. U [sadržaju knjige](README.md) nađi ono što treba da uradiš. Ako tek upoznaješ teren, počni od [prvog obilaska](osnove-permakulture.md). Ako imaš problem na biljci, kreni od [pregleda simptoma](zdravlje-biljaka.md).

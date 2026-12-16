@@ -23,5 +23,3 @@ Pojmovi za čitanje skice i ponuda za izolaciju, zaštitu od vode i uređenje po
 - **Kapilarni prekid** (capillary break) — sloj koji prekida kretanje vode naviše ili kroz spoj pod dejstvom kapilarnosti.
 - **Zasićena masa krovnog pokrivača** (saturated weight) — masa zemljanih ili vegetacijskih slojeva krova kada sadrže maksimalnu količinu vode koju mogu da zadrže. Podatak ulazi u proračun opterećenja.
 - **Prodor kroz omotač** (envelope penetration) — mesto na kome cev, kabl ili drugi element prolazi kroz zid, pod ili krov.
-
-Dalje čitanje: [Kućica sa toplotnom zaštitom](../kucica.md) · [Ukopana ostava u padini](../hobitska-kuca.md)

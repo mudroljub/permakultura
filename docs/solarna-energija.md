@@ -10,7 +10,7 @@ Za voćnjak bez mreže koji treba samo da podigne vodu, kreni od **solarne pumpe
 
 ## Procena proizvodnje
 
-U [PVGIS-u Evropske komisije](https://re.jrc.ec.europa.eu/pvg_tools/en/) unesi lokaciju, orijentaciju, nagib i snagu panela pa pogledaj **mesečnu** proizvodnju. Za navodnjavanje je bitan protok pumpe tokom sušnog perioda. Za električne potrošače proveri i kada rade tokom dana. Sati sa senkom od okolnog drveća i objekata i startni zahtevi motora utiču na ostvarivu proizvodnju i rad.
+U PVGIS-u Evropske komisije unesi lokaciju, orijentaciju, nagib i snagu panela pa pogledaj **mesečnu** proizvodnju. Za navodnjavanje je bitan protok pumpe tokom sušnog perioda. Za električne potrošače proveri i kada rade tokom dana. Sati sa senkom od okolnog drveća i objekata i startni zahtevi motora utiču na ostvarivu proizvodnju i rad.
 
 ## Dnevne varijante bez baterije
 
@@ -25,11 +25,11 @@ Za dnevno zalivanje uporedi gotov komplet sa panelom i pumpom i sklop iz pojedin
 
 ### Primer za pumpu
 
-Za prebacivanje **600 l dnevno** u rezervoar, ako pumpa u praksi radi četiri sata, prosečan potreban protok je **150 l/h**. Ako je visinska razlika 8 m između najnižeg radnog nivoa izvora i uliva u rezervoar, na tih 8 m dodaj gubitke u crevu, filteru i spojevima. Traži krivu i podatke o dnevnoj isporuci vode pri takvoj visini i očekivanom suncu. Maksimalni protok i maksimalna visina na etiketi opisuju različite radne tačke. [FAO, solarno navodnjavanje sa rezervoarom](https://www.fao.org/americas/news/news-detail/antiguan-farmers-trained/en) · [Izbor sistema za navodnjavanje](navodnjavanje/SISTEMI.md)
+Za prebacivanje **600 l dnevno** u rezervoar, ako pumpa u praksi radi četiri sata, prosečan potreban protok je **150 l/h**. Ako je visinska razlika 8 m između najnižeg radnog nivoa izvora i uliva u rezervoar, na tih 8 m dodaj gubitke u crevu, filteru i spojevima. Traži krivu i podatke o dnevnoj isporuci vode pri takvoj visini i očekivanom suncu. Maksimalni protok i maksimalna visina na etiketi opisuju različite radne tačke. · [Izbor sistema za navodnjavanje](navodnjavanje/SISTEMI.md)
 
 ### Kada postoji mreža
 
-Standardni mrežni invertor se isključuje kad mreža nestane. I mali sistem sa mikroinvertorom planiraj prema postupku EDS-a za dato merno mesto. Pre kupovine traži od izvođača da potvrdi prihvatljiv način priključenja i opremu. U računici odvoj direktno potrošene kilovat-sate od viška predatog mreži i proveri stavke koje ostaju na računu. [Elektrodistribucija Srbije, postupak za domaćinstva](https://www.elektrodistribucija.rs/usluge/postupak-prikljucenja-na-dsee/postupak-sticanja-statusa-kupca-proizvodjaca/domacinstva_sa_direktnim_merenjem) · [EPS, obračun za domaćinstva](https://www.eps.rs/lat/Stranice/Kupci-Proizvodjaci/domacinstva-gs/pitanja-kp_LAT.aspx)
+Standardni mrežni invertor se isključuje kad mreža nestane. I mali sistem sa mikroinvertorom planiraj prema postupku EDS-a za dato merno mesto. Pre kupovine traži od izvođača da potvrdi prihvatljiv način priključenja i opremu. U računici odvoj direktno potrošene kilovat-sate od viška predatog mreži i proveri stavke koje ostaju na računu.
 
 ## Kako uporediti ponude
 

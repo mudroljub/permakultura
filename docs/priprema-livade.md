@@ -24,15 +24,24 @@ Prema [postupku za uzorkovanje i čitanje nalaza](analiza-zemljista.md) odvoji d
 ## 2. Zbijenost
 
 1. Izvadi grudvu ašovom na mestu gde slabije napreduju biljke ili duže stoji voda. Ponovi na uporedivom mestu bez tih znakova, pri sličnoj vlažnosti.
-2. Pregledaj presek. Zabeleži dubinu na kojoj lopata nailazi na otpor, da li je sloj pločast i da li se koren na toj dubini povija u stranu. Tvrdoća suve zemlje sama po sebi nije dokaz zbijenosti. [USDA NRCS, procena tla na terenu](https://www.nrcs.usda.gov/state-offices/illinois/soil-tech-note-2a-soil-assessment)
-3. Odredi odakle je došlo opterećenje. Preusmeri točkove i gaženje na stalne staze i sačekaj da se mokra zemlja prosuši pre rada. Ako se tvrdi sloj ponavlja u pojasu buduće sadnje i ograničava koren, pre izbora mašine utvrdi njegovu dubinu i da li ga je moguće razlomiti. Duboki zahvat planiraj uz proveru instalacija, korenja i uslova za rad. [USDA NRCS, zbijeni sloj zemljišta](https://www.nrcs.usda.gov/state-offices/illinois/soil-tech-note-16a-compacted-zone-in-soil)
+2. Pregledaj presek. Zabeleži dubinu na kojoj lopata nailazi na otpor, da li je sloj pločast i da li se koren na toj dubini povija u stranu. Tvrdoća suve zemlje sama po sebi nije dokaz zbijenosti.
+3. Odredi odakle je došlo opterećenje. Preusmeri točkove i gaženje na stalne staze i sačekaj da se mokra zemlja prosuši pre rada. Ako se tvrdi sloj ponavlja u pojasu buduće sadnje i ograničava koren, pre izbora mašine utvrdi njegovu dubinu i da li ga je moguće razlomiti. Duboki zahvat planiraj uz proveru instalacija, korenja i uslova za rad.
 4. Posle zahvata ponovo otvori presek. Proveri da li je utvrđeni sloj razlomljen. Posle kiše proveri da li se voda i dalje zadržava. Ako ostaje, pregledaj [odakle dolazi višak vode](kisnica.md) i proceni prikladnost mesta za kulturu.
 
 ## 3. Uklanjanje busena u pojasu sadnje
 
 - **Pojedinačne sadnice.** Obeleži krug oko mesta sadnje. Odseci i podigni busen ručnim alatom, pa izvadi podzemne izdanke koji su ostali u pojasu. Posle sadnje zaštiti površinu [malčem](zemljiste.md#malč).
-- **Duži red na livadi.** Obeleži pojas koji možeš održavati i zadrži travu u međuredu radi pokrivanja tla i prolaza. Obiđi ivice reda i ukloni izdanke trave dok se ponovo ukorenjuju u pojasu. [Penn State Extension, priprema voćnjaka i održavanje pokrivača](https://extension.psu.edu/beginning-grower-planning-and-planting-an-orchard)
+- **Duži red na livadi.** Obeleži pojas koji možeš održavati i zadrži travu u međuredu radi pokrivanja tla i prolaza. Obiđi ivice reda i ukloni izdanke trave dok se ponovo ukorenjuju u pojasu.
 - **Zemlja koja je već obrađivana.** Planiraj [živi pokrivač](zemljiste.md#osnovna-pravila) između redova. Pojas u kojem će se primiti koren sadnice drži pod kontrolom zbog konkurencije za vodu.
+
+### Prelaz sa travnjaka na leju slojevitim malčiranjem
+
+1. Obeleži mali deo travnjaka i pokosi ga nisko. Pre pokrivanja izvadi koliko možeš rizoma pirevine i korenova poponca ili drugih upornih korova. Sačuvaj poseban prolaz za rad i proveri da li se voda zadržava.
+2. Prekrij busen običnim, nelakiranim kartonom bez trake, nalepnica i spajalica. Preklopi ivice i navlaži karton da legne. Iskoristi tanku, neprekinutu barijeru. Ako je krupan karton teško nakvasiti ili voda redovno sklizne preko njega, probaj tanji pokrov ili ukloni busen ručno na probnom delu.
+3. Odozgo nanesi rastresit pokrov od usitnjenog lišća ili slame da karton ostane na mestu. Ako praviš leju sa slojevima za razlaganje, dodaj zdrave biljne ostatke i suv materijal prema postupku za [kućno kompostiranje](kucno-kompostiranje.md). Sačekaj da se slojevi razlože i provere vlage pre sadnje. Za leju koju treba odmah koristiti odvoji pripremljen pojas sa zemljom za setvu.
+4. Posle kiše podigni rub na jednom mestu. Proveri da li je tlo ispod barijere vlažno, gde niče trava ili probijaju rizomi. Zakrpi prazninu i ukloni izdanak sa korenom gde možeš. Ako se voda zadržava, karton dugo odvaja zemljište od vode ili se oseća trulež, razgrni deo pokrova i proveri drenažu i debljinu slojeva.
+
+![Presek leje na travnjaku. Preklopljen karton leži preko pokošenog busena, pokriven rastresitim malčem, uz kontrolu vlage i korova kod spoja.](slike/slojevito-malciranje.svg)
 
 ## 4. Popravka zemlje pre sadnje
 
@@ -43,7 +52,7 @@ Prema [postupku za uzorkovanje i čitanje nalaza](analiza-zemljista.md) odvoji d
 | Fosfora ima dovoljno ili je višak | Za pokrivanje tla izaberi biljni malč, a potrebu za kompostom ponovo proveri zbog dodatnog unosa fosfora. |
 | Voda se zadržava u zoni korena | Utvrdi odakle pristiže i da li stagnira zbog zbijenosti, položaja ili izraženo slabe propusnosti. Odloži sadnju osetljive kulture dok ne izabereš odgovarajuće mesto ili uslove. |
 
-[Kako preračunati preporuku iz nalaza](analiza-zemljista.md) · [Merenje hraniva i primena komposta](https://extension.umn.edu/agriculture/specialty-crops/too-much-compost-and-manure)
+[Kako preračunati preporuku iz nalaza](analiza-zemljista.md)
 
 ## 5. Posle pripreme
 

@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 291" role="img" aria-labelledby="title desc">
+  <title id="title">Jednostavna slojevita leja</title>
+  <desc id="desc">Rastresit pokrov pridržava karton sa preklopljenim ivicama preko pokošenog busena.</desc>
+  <rect width="540" height="291" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#40594d"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#337180"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="35" font-size="23" font-weight="700">Slojevi preko pokošenog travnjaka</text>
+    <path d="M31 172H503V239H31Z" fill="#e9cfaa"/>
+    <path d="M31 152H503V174H31Z" fill="#a29073"/>
+    <path d="M31 117Q67 98 113 111T207 112Q253 102 299 112T404 110Q460 102 503 117V150H31Z" fill="#dcb77b"/>
+    <path d="M30 153H284M241 148H504" fill="none" stroke="#815b3d" stroke-width="4" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M30 174H504" fill="none" stroke="#779168" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="55" y="85" font-size="19" >Rastresiti malč</text>
+    <path d="M124 93L122 111" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="290" y="85" font-size="19" >Preklop kartona</text>
+    <path d="M327 94L272 144" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="49" y="214" font-size="19" >Pokošen busen</text>
+    <path d="M203 207L203 178" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="270" y="267" font-size="19" text-anchor="middle">Posle kiše proveri vlagu ispod spoja.</text>
+  </g>
+</svg>

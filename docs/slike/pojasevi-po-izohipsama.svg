@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 405" role="img" aria-labelledby="title desc">
+  <title id="title">Travni pojasevi i kretanje vode</title>
+  <desc id="desc">Rasut tok ide niz padinu preko poprečnih zatravljenih pojaseva. Zaseban zatravljeni odvod nosi koncentrisani tok do stabilnog izlaza.</desc>
+  <rect width="540" height="405" rx="16" fill="#f7f4e9"/>
+  <defs>
+    <marker id="leader" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#3f5549"/></marker>
+    <marker id="water" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#2f7181"/></marker>
+  </defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="35" font-size="24" font-weight="700">Pojasevi preko padine</text>
+    <rect x="31" y="63" width="480" height="266" rx="8" fill="#ede2ca"/>
+    <path d="M54 148Q148 184 246 145Q294 127 343 128" fill="none" stroke="#a9c19c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M54 220Q147 248 241 215Q291 198 338 198" fill="none" stroke="#a9c19c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M54 284Q141 306 232 278Q270 266 331 264" fill="none" stroke="#a9c19c" stroke-width="22" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M449 76Q410 132 431 192Q455 257 405 329" fill="none" stroke="#779775" stroke-width="28" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M449 76Q410 132 431 192Q455 257 405 329" fill="none" stroke="#b7d2a2" stroke-width="14" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M95 105Q100 129 110 146" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M172 117V157" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M262 103L251 135" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M111 173L116 222" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M179 178L183 226" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M271 157L263 204" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M121 245L127 283" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M190 246L189 280" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M446 90Q419 135 427 177" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M434 202Q447 239 429 279" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M424 290L402 338" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <text x="45" y="94" font-size="19">Rasut tok</text>
+    <path d="M113 350L163 293" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <text x="42" y="378" font-size="20">Travni pojas</text>
+    <path d="M472 357L411 334" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <text x="363" y="382" font-size="20">Stabilan izlaz</text>
+    <text x="275" y="92" font-size="18">Zatravljen odvod</text>
+    <path d="M411 97L436 110" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+  </g>
+</svg>

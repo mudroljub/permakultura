@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 384" width="550" height="384" role="img" aria-labelledby="title desc">
+  <title id="title">Put pare i kondenzata pri destilaciji bilja</title>
+  <desc id="desc">Voda na dnu posude stvara paru koja prolazi kroz bilje na rešetki. Para ide u hladnjak i kao kondenzat ulazi u separator. Lakša uljna faza leži iznad hidrolata i odvaja se u drugu posudu.</desc>
+  <defs>
+    <marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto" markerUnits="userSpaceOnUse">
+      <path d="M0 0 6 3 0 6Z" fill="#394e46"/>
+    </marker>
+    <pattern id="herbs" width="13" height="11" patternUnits="userSpaceOnUse">
+      <rect width="13" height="11" fill="#e1ebd9"/>
+      <path d="m2 8 4-4m1 5 3-2" stroke="#759276" stroke-width="1.4" stroke-linecap="round"/>
+    </pattern>
+  </defs>
+  <rect x="1" y="1" width="548" height="382" rx="12" fill="#fcfaf3" stroke="#d3cebd"/>
+  <g stroke="#394e46" stroke-width="2.5" stroke-linejoin="round">
+    <path d="M36 81q0-16 16-16h124q16 0 16 16v143q0 10-10 10H46q-10 0-10-10Z" fill="#fffdf7"/>
+    <path d="M38 126h152v49H38z" fill="url(#herbs)" stroke="none"/>
+    <path d="M37 175h154" fill="none" stroke-dasharray="6 4"/>
+    <path d="M38 200h152v23q0 9-9 9H47q-9 0-9-9Z" fill="#c4e1ec" stroke="none"/>
+    <path d="M38 200h152" fill="none" stroke="#528292" stroke-width="2"/>
+    <rect x="270" y="69" width="192" height="52" rx="12" fill="#d5eaf2"/>
+    <path d="M116 65V50h120v45h253v58H389v38" fill="none" marker-end="url(#arrow)"/>
+    <path d="M79 196v-80m35 80v-80m36 80v-80" fill="none" stroke="#607671" stroke-dasharray="4 4" marker-end="url(#arrow)"/>
+    <path d="M327 192h123v87q0 12-12 12h-99q-12 0-12-12Z" fill="#fffdf7"/>
+    <path d="M329 217h119v20H329z" fill="#efd282" stroke="none"/>
+    <path d="M329 237h119v41q0 11-11 11h-97q-11 0-11-11Z" fill="#c4e1ec" stroke="none"/>
+    <path d="M329 237h119" stroke="#766125" stroke-width="1.5"/>
+    <path d="M450 225h50v66M327 264h-58v53" fill="none" marker-end="url(#arrow)"/>
+  </g>
+  <g fill="#20302b" font-family="system-ui, sans-serif" font-size="16">
+    <g font-weight="700" text-anchor="middle">
+      <text x="114" y="31">Posuda sa biljem</text>
+      <text x="366" y="56">Hladnjak</text>
+      <text x="387" y="314">Separator</text>
+    </g>
+    <text x="49" y="152">Bilje</text>
+    <text x="48" y="221">Voda</text>
+    <text x="212" y="42">Para</text>
+    <text x="200" y="181">Rešetka</text>
+    <text x="399" y="144">Kondenzat</text>
+    <text x="501" y="312" text-anchor="middle">Ulje</text>
+    <text x="269" y="342" text-anchor="middle">Hidrolat</text>
+  </g>
+</svg>

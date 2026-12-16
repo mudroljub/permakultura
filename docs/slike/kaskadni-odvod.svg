@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 500" role="img" aria-labelledby="title desc">
+  <title id="title">Stepenasti odvod sa pragovima</title>
+  <desc id="desc">Prvi crtež je uzdužni pogled na dva praga i zaštitu dna nizvodno od njih. Drugi prikazuje kako su ivice praga više od srednjeg preliva.</desc>
+  <rect width="540" height="500" rx="16" fill="#f7f4e9"/>
+  <defs>
+    <marker id="leader" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#3f5549"/></marker>
+    <marker id="water" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#2f7181"/></marker>
+  </defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="36" font-size="24" font-weight="700">Uzduž kanala</text>
+    <path d="M35 142H165L185 182H314L334 223H478L501 230V263H35Z" fill="#e4c49d"/>
+    <path d="M35 142H165L185 182H314L334 223H478L501 230" fill="none" stroke="#80533a" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M146 142L155 119H167L185 182H175L159 142Z" fill="#9c8e78"/>
+    <path d="M295 182L304 159H316L334 223H324L307 182Z" fill="#9c8e78"/>
+    <path d="M185 181H221M334 222H378" fill="none" stroke="#76877d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 5"/>
+    <path d="M49 130H122" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M125 128Q155 102 169 118Q182 131 190 166" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M202 169H275" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M273 167Q306 142 320 159Q332 178 340 208" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <path d="M362 208L481 216" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <text x="101" y="80" font-size="20">Prag</text>
+    <path d="M147 84L158 111" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <text x="222" y="237" font-size="20">Zaštićeno dno</text>
+    <path d="M219 225L204 190" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <path d="M324 231L347 224" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <text x="374" y="156" font-size="20">Ka ispustu</text>
+    <path d="M442 161L466 205" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <path d="M24 273H516" fill="none" stroke="#d3d8cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="24" y="311" font-size="24" font-weight="700">Pogled preko praga</text>
+    <path d="M64 380L148 364L213 411H328L394 364L477 380V453H64Z" fill="#d8c2a2"/>
+    <path d="M64 380L148 364L213 411H328L394 364L477 380" fill="none" stroke="#80533a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M215 411H326L305 444H235Z" fill="#b7d8db"/>
+    <path d="M270 400V435" fill="none" stroke="#2f7181" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#water)"/>
+    <text x="80" y="348" font-size="19">Više ivice</text>
+    <path d="M138 350L145 361" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <path d="M169 345Q279 315 390 360" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <text x="270" y="477" font-size="21" text-anchor="middle">Niži preliv u sredini</text>
+  </g>
+</svg>

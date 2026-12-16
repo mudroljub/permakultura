@@ -6,7 +6,7 @@ Pripremi etikete za sorte, ocedito mesto na suncu i posude sa otvorima ako tlo d
 
 ## Izbor mesta i sadnog materijala
 
-Izaberi sunčan deo sa dobrom drenažom, van mesta gde se voda zadržava nakon kiše. Uporedi analizu tla, senke budućeg voćnjaka i dostupnost vode za prijem sadnica. Na skici ostavi prolaz za košenje i iznošenje biomase. [Cornell Cooperative Extension, osnove proizvodnje lavande](https://cpb-us-e1.wpmucdn.com/blogs.cornell.edu/dist/e/1628/files/2017/04/Lavender-Production-Basics-in-Northeastern-New-York-2021-revised.pdf)
+Izaberi sunčan deo sa dobrom drenažom, van mesta gde se voda zadržava nakon kiše. Uporedi analizu tla, senke budućeg voćnjaka i dostupnost vode za prijem sadnica. Na skici ostavi prolaz za košenje i iznošenje biomase.
 
 | Kandidat | Šta porediti u probnom zasadu |
 |---|---|
@@ -15,13 +15,13 @@ Izaberi sunčan deo sa dobrom drenažom, van mesta gde se voda zadržava nakon k
 | Ruzmarin (*Salvia rosmarinus*) | Manja grupa na zaklonjenom mestu i rezervne matične biljke u posudama za prezimljavanje u zaštićenom prostoru. Odluku o većoj sadnji u zemlji odloži do rezultata posle zime. |
 | Majčina dušica ili žalfija | Jedna dopunska vrsta ako već postoji namena i termin prerade. Vodi je kao posebnu seriju. |
 
-Lavandu i lavandin biraj prema nameni, dostupnim sortama i lokalnom iskustvu. Ruzmarin može biti osetljiv na zimu i traži proveru na samoj parceli. [NC State Extension, lavanda](https://newcropsorganics.ces.ncsu.edu/herb/lavender-history-taxonomy-and-production/) · [Illinois Extension, ruzmarin](https://extension.illinois.edu/herbs/rosemary)
+Lavandu i lavandin biraj prema nameni, dostupnim sortama i lokalnom iskustvu. Ruzmarin može biti osetljiv na zimu i traži proveru na samoj parceli.
 
 ## Sadnja, zalivanje i rez
 
 1. Postavi sadnicu na približno istu dubinu kao u posudi. Zalij pri sadnji i proveri da višak otiče. Na zemlji koja ostaje mokra izaberi izdignutu leju sa odlivom ili posudu sa odgovarajućim supstratom.
 2. Tokom prijema pregledaj vlažnost grude i tla oko nje. Posle ukorenjavanja zalivaj prema stanju zemlje i vrsti. Posude proveravaj češće tokom vrućine, jer se lakše isuše. Pri sadnji uz voćke [odvoji zalivne zone](raspored-kultura.md) ako im je potreban različit raspored vode.
-3. Lavandi nakon cvetanja ukloni cvetne drške i skrati deo zelenog porasta uz očuvano lišće. Ruzmarin po potrebi blago prikrati u lisnatom delu, nakon cvetanja. Izbegni dubok rez u golo staro drvo. [RHS, nega lavande](https://www.rhs.org.uk/plants/lavender/growing-guide) · [RHS, gajenje i rez ruzmarina](https://www.rhs.org.uk/herbs/rosemary/grow-your-own)
+3. Lavandi nakon cvetanja ukloni cvetne drške i skrati deo zelenog porasta uz očuvano lišće. Ruzmarin po potrebi blago prikrati u lisnatom delu, nakon cvetanja. Izbegni dubok rez u golo staro drvo.
 
 ## Prezimljavanje
 
@@ -31,8 +31,6 @@ Lavandu i lavandin biraj prema nameni, dostupnim sortama i lokalnom iskustvu. Ru
 | Lavanda u posudi | Postavi posudu u svetao zaklon od dugog kvašenja i izloženih mrazeva, prema otpornosti vrste. Ostavi otvoren odvod viška vode. | Pregledaj osnovu biljke i supstrat. Postepeno vrati posudu na izloženo mesto. |
 | Ruzmarin | Na mestu sa zimama koje sorta ne podnosi, premesti posudu na svetlo, prohladno mesto zaštićeno od mraza. Zalivaj prema vlažnosti i prosipaj vodu iz podmetača. | Posle rizika od mraza postepeno privikavaj biljku na sunce i vetar. Proveri novi rast i stanje zemlje u posudi. |
 
-[RHS, otpornost i prezimljavanje lavande](https://www.rhs.org.uk/plants/lavender/growing-guide) · [Illinois Extension, prezimljavanje ruzmarina](https://extension.illinois.edu/herbs/rosemary)
-
 [Razmnožavanje lavande i ruzmarina iz semena, reznicama i položenicama](reznice-aromaticnog-bilja.md)
 
 ## Postavljanje i praćenje probe
@@ -41,7 +39,4 @@ Lavandu i lavandin biraj prema nameni, dostupnim sortama i lokalnom iskustvu. Ru
 2. Obeleži svaku sortu i ponovi je u više blokova, kako položaj ne bi bio jedina razlika. Radu sličnih kultura ostavi isti tretman gde je cilj poređenje. Upiši datum sadnje, razmak, broj sadnica i izvor. Za probu u zemlji i posudama vodi evidenciju odvojeno.
 3. Održavaj red prohodnim i beleži sate uklanjanja korova ako porediš metode. Tokom prijema kontroliši vlažnost oko korena. Kasnije ritam zalivanja prilagodi stanju zemljišta. Voda utrošena po bloku i broj živih biljaka posle leta i zime pomažu pri poređenju sorti i položaja. [Podela zalivanja na zone](navodnjavanje/DIMENZIONISANJE.md#podela-na-zone)
 
-## Dalje čitanje
-
-- <span id="berba-destilacija-i-plasman"></span>[Eterična ulja i hidrolati](ulja-i-hidrolati.md)
-- [Sušare i tehnike sušenja voća i bilja](susare-i-susenje.md)
+<span id="berba-destilacija-i-plasman"></span>

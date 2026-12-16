@@ -60,7 +60,3 @@ Ako treba ujednačeniji pritisak, regulator može smanjivati višak samo dok ima
 Za bazen na oko 300–500 m nadmorske visine teorijska granica visine sifona je približno **9,5–9,8 m iznad površine vode**, pri temperaturi vode od oko 20 °C i standardnom atmosferskom pritisku za tu nadmorsku visinu. Stvarna granica je niža zbog protoka i gubitaka u crevu.
 
 Ova visina meri se od površine vode u bazenu do najviše tačke creva, a ne od dna bazena ili mesta zalivanja. Za crevo koje prelazi nekoliko desetina centimetara preko ivice bazena navedena nadmorska visina nema bitan uticaj.
-
-### Izvor
-
-[FAO — Water lifting devices, odeljak o sifonima](https://www.fao.org/4/ah810e/AH810E07.htm): uslovi sifonskog toka, nepropusnost voda i vakuumsko punjenje.

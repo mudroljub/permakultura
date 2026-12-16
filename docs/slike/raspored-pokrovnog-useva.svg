@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 377" role="img" aria-labelledby="title desc">
+  <title id="title">Vreme pokrovnog useva</title>
+  <desc id="desc">Posle berbe sledi setva pokrova, zatim pregled i završetak pre sledeće setve.</desc>
+  <rect width="540" height="377" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#40594d"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#337180"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="25" y="36" font-size="23" font-weight="700">Od jedne setve do druge</text>
+    <rect x="58" y="68" width="424" height="45" rx="8" fill="#ecd4b8"/>
+    <text x="270" y="97" font-size="21" text-anchor="middle">Slobodna leja posle berbe</text>
+    <rect x="58" y="141" width="424" height="45" rx="8" fill="#dde8ce"/>
+    <text x="270" y="170" font-size="21" text-anchor="middle">Posej pokrov i proveri nicanje</text>
+    <rect x="58" y="214" width="424" height="45" rx="8" fill="#dde8ce"/>
+    <text x="270" y="243" font-size="21" text-anchor="middle">Završi pokrov pre naredne kulture</text>
+    <rect x="58" y="287" width="424" height="45" rx="8" fill="#d4e4e3"/>
+    <text x="270" y="316" font-size="21" text-anchor="middle">Proveri vlagu i ponovni rast</text>
+    <path d="M270 115V137" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <path d="M270 188V210" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <path d="M270 261V283" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="270" y="357" font-size="19" text-anchor="middle">Rok prilagodi sledećoj setvi ili sadnji.</text>
+  </g>
+</svg>

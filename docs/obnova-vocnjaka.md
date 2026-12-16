@@ -20,7 +20,7 @@ Za negu i namenu plodova pogledaj [kartice pojedinačnih vrsta](pet-vocnih-vrsta
 | Kajsija | Probni red na položaju van mrazišta i provera lokalnog vremena cvetanja. | Sorta, podloga, vreme cvetanja i potreba za drugom sortom. |
 | Dud | Početi manjim brojem stabala uz odvojen termin i način sakupljanja zrelih plodova. | Sorta ili poreklo, očekivana veličina krošnje i način berbe. |
 
-Kompatibilnost i preklapanje cvetanja potvrdi za tačne sorte kod dobavljača ili savetodavne službe. Prva godina cvetanja na placu služi za proveru pre nego što se zasad proširi. [Izbor vrsta i sorti](dobre-prakse.md#izbor-vrsta-i-sorti) · [University of Maryland Extension, oprašivanje i podloge jabuke i kruške](https://extension.umd.edu/resource/growing-apple-and-pear-trees-home-garden)
+Kompatibilnost i preklapanje cvetanja potvrdi za tačne sorte kod dobavljača ili savetodavne službe. Prva godina cvetanja na placu služi za proveru pre nego što se zasad proširi. [Izbor vrsta i sorti](dobre-prakse.md#izbor-vrsta-i-sorti)
 
 Za prav red izmeri razmak između prvog i poslednjeg planiranog mesta, nakon što ostaviš prolaz na krajevima. Broj stabala je ceo deo rezultata deljenja te dužine razmakom između stabala, plus jedno stablo na početku reda. Na skici obeleži pozicije oprašivača i ostavi širinu za košenje i utovar. Za svaku kombinaciju sorte i podloge vodi poseban zapis.
 

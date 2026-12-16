@@ -1,12 +1,12 @@
 # Rakija po voćnim vrstama
 
-Prvo utvrdi vrstu, zrelost i stanje plodova. Tabele razlikuju sirovine sa domaćom ili opisanom proizvodnjom, vrste ispitane u ogledima i plodove za koje razgovor sa tehnologom treba da prethodi probi. RZS dokumentuje gajenje glavnih voćnih vrsta u Srbiji, a istraživanja dopunjavaju pregled ređim gajenim i samoniklim plodovima. [RZS, voćarstvo u Srbiji](https://publikacije.stat.gov.rs/G2025/pdf/G202512002.pdf#page=11) · [Univerzitet u Beogradu, voćne rakije iz različitih sirovina](https://eteze.bg.ac.rs/application/showtheses?thesesId=2350) · [Univerzitet u Kragujevcu, šumske voćkarice Pirotskog okruga](https://doi.ub.kg.ac.rs/2023/10-46793-etnbot23-039cm/)
+Prvo utvrdi vrstu, zrelost i stanje plodova. Tabele razlikuju sirovine sa domaćom ili opisanom proizvodnjom, vrste ispitane u ogledima i plodove za koje razgovor sa tehnologom treba da prethodi probi. RZS dokumentuje gajenje glavnih voćnih vrsta u Srbiji, a istraživanja dopunjavaju pregled ređim gajenim i samoniklim plodovima.
 
 Za svaku vrstu prati [zajednički postupak](rakija.md) od zdravog ploda do laboratorijske provere destilata. Šećer, kiselost, sadržaj pulpe i aroma menjaju se sa sortom i godinom. Zato prinose, recepte za dodatke i rezove frakcija prenosi samo kada su uslovi iz izvora primenljivi na konkretnu turu i opremu.
 
 ## Koštičavo voće
 
-Za ovu grupu je osnovna provera **uklanjanje koštica bez lomljenja**. Pri ručnom čišćenju ili radu sa pasirkama pregledaj deo gotovog kljuka da li sadrži komade koštica. Posebno beleži da li je deo ture ostao sa košticama. Kod višnje, trešnje i drugog koštičavog voća primeni [proveru cijanogenih jedinjenja i etil-karbamata](rakija.md#metanol-etil-karbamat-i-bezbednost-destilata) prema konkretnoj sirovini i procesu. [Codex, priprema koštičavog voća](https://www.fao.org/fao-who-codexalimentarius/sh-proxy/en/?lnk=1&url=https%253A%252F%252Fworkspace.fao.org%252Fsites%252Fcodex%252FStandards%252FCXC%2B70-2011%252FCXC_070e.pdf)
+Za ovu grupu je osnovna provera **uklanjanje koštica bez lomljenja**. Pri ručnom čišćenju ili radu sa pasirkama pregledaj deo gotovog kljuka da li sadrži komade koštica. Posebno beleži da li je deo ture ostao sa košticama. Kod višnje, trešnje i drugog koštičavog voća primeni [proveru cijanogenih jedinjenja i etil-karbamata](rakija.md#metanol-etil-karbamat-i-bezbednost-destilata) prema konkretnoj sirovini i procesu.
 
 | Vrsta | Priprema i odluka za tu vrstu |
 |---|---|
@@ -20,11 +20,9 @@ Za ovu grupu je osnovna provera **uklanjanje koštica bez lomljenja**. Pri ručn
 | **Višnja** (*Prunus cerasus*) | Odvojeno meri početnu kiselost i šećer. Ne prenosi odnos kiseline i šećera sa trešnje. Očisti peteljke i koštice pre pasiranja. U domaćem ogledu poređene su, između ostalih, Šumadinka i Sofija. |
 | **Trnjina** (*Prunus spinosa*) | Mala, često opora sirovina sa velikim udelom koštice. Potvrdi vrstu i izmeri koliko zdrave, zrele pulpe imaš. Domaće istraživanje obuhvata destilat od trnjine. Za postupak i analizu konkretne ture dogovori probu uz tehnologa. Rakija aromatizovana trnjinom i destilat prevrelog ploda imaju različit postupak. |
 
-[Institut za voćarstvo Čačak, uticaj obrade i čuvanja kljuka šljive](https://www.mdpi.com/2227-9717/11/3/863) · [Popović i saradnici, ogled sa šljivom i višnjom](https://doi.fil.bg.ac.rs/pdf/journals/pomology/2025-225_226/pomology-2025-59-225_226-5.pdf) · [Urošević, domaće sorte i postupak za kajsiju](https://eteze.bg.ac.rs/application/showtheses?thesesId=2350) · [Bohn i saradnici, destilati breskve i drugih voćnih vrsta](https://www.mdpi.com/2306-5710/7/2/21) · [Sõukand i saradnici, tradicionalno fermentisano voće istočne Evrope](https://etnobotanica.us/wp-content/uploads/2018/07/2015-Soukand-et-al-beverages.pdf)
-
 ## Jabučasto voće
 
-Zdrave plodove usitni tako da dobiješ ujednačen kljuk i uzorak koji se može izmeriti. Gubitke pri čišćenju, presovanju i odvajanju pulpe upiši u evidenciju. Kad radiš sa presom, meri masu voća i litre soka zasebno. Pektin u kljuku, način obrade i izbor enzima mogu uticati na sadržaj metanola, pa kod poređenja varijanti traži analizu obe ture. [Ogled sa kljukom, sokom i kominom jabuke](https://www.sciencedirect.com/science/article/pii/S1359511311002352) · [Blumenthal i saradnici, obrada kljuka i metanol](https://www.mdpi.com/1420-3049/26/9/2585)
+Zdrave plodove usitni tako da dobiješ ujednačen kljuk i uzorak koji se može izmeriti. Gubitke pri čišćenju, presovanju i odvajanju pulpe upiši u evidenciju. Kad radiš sa presom, meri masu voća i litre soka zasebno. Pektin u kljuku, način obrade i izbor enzima mogu uticati na sadržaj metanola, pa kod poređenja varijanti traži analizu obe ture.
 
 | Vrsta | Priprema i odluka za tu vrstu |
 |---|---|
@@ -35,9 +33,9 @@ Zdrave plodove usitni tako da dobiješ ujednačen kljuk i uzorak koji se može i
 | **Mušmula** (*Mespilus germanica*) | Zdrav plod dozri tako da omekša i izgubi tvrdoću. Odvoji plodove s kvarenjem, semenke i nejestivu kožicu. To je opis pripreme jestivog dela. Za samu rakiju prvo proveri mali dokumentovani postupak sa stručnom osobom. |
 | **Oskoruša** (*Sorbus domestica*) | Potvrdi vrstu i koristi zdrav plod nakon karakterističnog omekšavanja. Sortiraj ga pojedinačno. Zbog oskudnog uroda i oporosti najpre izmeri pulpu, kiselost i šećer, zatim proceni da li ima smisla odvojena proba. |
 
-[Univerzitet u Beogradu, ogledi sa vilijamovkom i dunjom](https://digitalnasljiva.unilib.rs/disertacije_naucni_clanci/pdf/RD_24463.pdf) · [RHS, dozrevanje i priprema mušmule](https://www.rhs.org.uk/fruit/medlars/grow-your-own) · [JRC, oskoruša i tradicionalni načini prerade](https://ies-ows.jrc.ec.europa.eu/efdac/download/Atlas/pdf/Sorbus_domestica.pdf#page=1)
-
 ## Grožđe
+
+Za odvajanje peteljki, vrenje celog kljuka i pripremu za pečenje vidi [Lozovača](lozovaca.md).
 
 | Sirovina | Priprema i odluka |
 |---|---|
@@ -45,11 +43,9 @@ Zdrave plodove usitni tako da dobiješ ujednačen kljuk i uzorak koji se može i
 | **Prevreli grožđani sok ili vino** | Fermentiši isceđeni sok ili koristi zdravo vino dokumentovanog porekla. Destiliše se vino. U evidenciji upiši da je čvrsti deo odvojen. |
 | **Grožđana komina posle presovanja** | Reč je o čvrstom ostatku sa pokožicom i semenjem. Komina koja je već prevrela uz crno vino i komina dobijena presovanjem neprevrelog belog grožđa traže odvojenu proveru. Za prevrelu kominu potvrdi stanje i vreme predaje, a kod neprevrele obezbedi kontrolisano vrenje pre destilacije. Opremu izaberi prema čvrstoj sirovini i bezbednoj kontroli zagorevanja. |
 
-[OIV, tehničke definicije vinskog destilata i destilata od grožđane komine](https://oiv.int/it/standards/international-code-of-oenological-practices/part-i-definitions/spirits%2C-alcohols-and-spirit-beverages-of-vitinicultural-origin) · [Univerzitet u Kragujevcu, uticaj načina prerade na destilat](https://scidar.kg.ac.rs/handle/123456789/19821)
-
 ## Bobičasto voće i dud
 
-Bobičasto voće brzo gubi kvalitet posle berbe. Izdvoji oštećene i buđave plodove, ukloni peteljke kad su prisutne i pripremi malu seriju tako da možeš izmeriti i sok i ukupnu masu. Ponekad je jaka aroma ploda praćena malim prinosom destilata. Studije za pojedine plodove opisuju konkretne oglede, pa ne prenosi njihov rezultat na sve vrste ili sorte. [Bezerra, Cosme i Nunes, destilati maline, borovnice i jagode](https://www.mdpi.com/2304-8158/13/8/1187)
+Bobičasto voće brzo gubi kvalitet posle berbe. Izdvoji oštećene i buđave plodove, ukloni peteljke kad su prisutne i pripremi malu seriju tako da možeš izmeriti i sok i ukupnu masu. Ponekad je jaka aroma ploda praćena malim prinosom destilata. Studije za pojedine plodove opisuju konkretne oglede, pa ne prenosi njihov rezultat na sve vrste ili sorte.
 
 | Vrsta | Priprema i odluka |
 |---|---|
@@ -62,8 +58,6 @@ Bobičasto voće brzo gubi kvalitet posle berbe. Izdvoji oštećene i buđave pl
 | **Ogrozd i josta** | Za svaki plod zapiši zrelost i odvoji prezrele ili zaprljane. Izmeri pH i šećer i prvo dogovori probu sa tehnologom. Njihova srodnost s ribizlom sama ne daje potvrđen režim vrenja ili destilacije. |
 | **Aronija** | U ogledu su ispitivani destilati aronije. Zasebno izmeri šećer i kiselost ture i proceni koliko oporosti prelazi u fermentisani materijal. Uporedi zaseban destilat sa pažljivo označenom malom probom mešanja. |
 | **Crni i beli dud** (*Morus nigra*, *Morus alba*) | Vodi ih odvojeno. Plod obrađuj čim možeš i proveri da među zrelim plodovima iz više berbi nema započetog kvarenja. Objavljena je analiza destilata crnog duda. Za beli dud postoje ogledi alkoholnog vrenja. Pre zasebne destilacije belog duda proveri postupak za tu sirovinu. |
-
-[Alonso i saradnici, destilati šumskog i bobičastog voća](https://www.aidic.it/frutic/62alonso.pdf) · [Studija o destilatima crnog duda i crne ribizle](https://pubs.acs.org/doi/10.1021/jf9037562) · [Ogled fermentacije aronije za destilat](https://journal.pan.olsztyn.pl/pdf-98266-30981?filename=30981.pdf) · [RHS, branje ribizle i duda](https://www.rhs.org.uk/fruit/fruit-trees/harvesting) · [Mihajilov-Krstev i saradnici, destilati od samoniklog voća iz Srbije](https://pubmed.ncbi.nlm.nih.gov/25043621/)
 
 ## Ređe gajeno i samoniklo voće
 
@@ -78,10 +72,6 @@ Bobičasto voće brzo gubi kvalitet posle berbe. Izdvoji oštećene i buđave pl
 | **Crna zova** (*Sambucus nigra*) | Analizirani su domaći destilati od zove. Sirove bobice, posebno nezrele, i zeleni delovi mogu sadržati jedinjenja koja oslobađaju cijanid. Analiza uzoraka iz literature sama ne daje bezbedan kućni postupak. Koristi je isključivo uz potvrđenu identifikaciju i stručno proveren postupak za tu sirovinu. |
 | **Jarebika i brekinja** (*Sorbus aucuparia*, *Sorbus torminalis*) | Potvrdi vrstu pre sakupljanja. Vodi ih zasebno od oskoruše (*Sorbus domestica*). U priručniku nema potvrđenog postupka za fermentaciju i destilaciju konkretne vrste. |
 
-[Tešević i saradnici, analiza rakije od drenjine](https://www.shd.org.rs/JSCS/Vol74/No2/JSCS_2009_V74_No2.pdf#page=17) · [Analiza destilata od sveže i suve smokve](https://openurl.ebsco.com/contentitem/gcd%3A109128153?crl=c&id=ebsco%3Agcd%3A109128153&jrnl=18400426&sid=ebsco%3Aplink%3Acrawler-gcd) · [Studija vrenja i sirćetne fermentacije kakija](https://www.sciencedirect.com/science/article/pii/S0740002011003005) · [RZS, pregled zastupljenosti voćnih vrsta](https://publikacije.stat.gov.rs/G2019/Pdf/G20196007.pdf#page=42) · [NIH NCCIH, zdravstveni rizici sirove zove](https://www.nccih.nih.gov/health/elderberry) · [Mihajilov-Krstev i saradnici, analiza destilata zove i drugih samoniklih vrsta u Srbiji](https://pubmed.ncbi.nlm.nih.gov/25043621/)
-
 ## Plodovi za macerate i sirupe
 
-Zeleni orah se koristi za macerat u postojećoj rakiji. Bobice potvrđene vrste kleke mogu služiti kao aromatska sirovina. Kod takvih pića alkohol dolazi iz osnovnog destilata. Zreli orah, lešnik, badem i kesten razlikuju se od sočnog voća po sastavu i načinu prerade. Njih nemoj ocenjivati prema tabeli za kljuk od šljive ili jabuke. Gorka jezgra i jezgra iz koštica kajsije izostavi zbog spojeva koji mogu osloboditi cijanid. Ostali jestivi plodovi koji se povremeno gaje na zaklonjenim mestima ili u posudama traže proveru vrste, fermentabilnog šećera i postupka za tu sirovinu. [OIV, tehnološko razlikovanje destilata i aromatizovanih proizvoda](https://oiv.int/it/standards/international-code-of-oenological-practices/part-i-definitions/spirits%2C-alcohols-and-spirit-beverages-of-vitinicultural-origin) · [EFSA, rizik od cijanida iz jezgara kajsije](https://www.efsa.europa.eu/en/press/news/160427)
-
-[Rakija](rakija.md) · [Mešane rakije](mesane-rakije.md)
+Zeleni orah se koristi za macerat u postojećoj rakiji. Bobice potvrđene vrste kleke mogu služiti kao aromatska sirovina. Kod takvih pića alkohol dolazi iz osnovnog destilata. Zreli orah, lešnik, badem i kesten razlikuju se od sočnog voća po sastavu i načinu prerade. Njih nemoj ocenjivati prema tabeli za kljuk od šljive ili jabuke. Gorka jezgra i jezgra iz koštica kajsije izostavi zbog spojeva koji mogu osloboditi cijanid. Ostali jestivi plodovi koji se povremeno gaje na zaklonjenim mestima ili u posudama traže proveru vrste, fermentabilnog šećera i postupka za tu sirovinu.

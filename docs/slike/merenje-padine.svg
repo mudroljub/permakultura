@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 471" role="img" aria-labelledby="title desc">
+  <title id="title">Izmeri nagib i obeleži izohipsu</title>
+  <desc id="desc">Horizontalna letva i uspravno merenje pokazuju nagib. Oznaka za istu visinu stopa A-rama je na sredini između dva položaja kanapa dobijena zamenom stopa.</desc>
+  <rect width="540" height="471" rx="16" fill="#f7f4e9"/>
+  <defs>
+    <marker id="leader" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#3f5549"/></marker>
+    <marker id="water" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#2f7181"/></marker>
+  </defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="36" font-size="24" font-weight="700">Merenje nagiba</text>
+    <path d="M49 114L490 181V212H49Z" fill="#e5c5a3"/>
+    <path d="M49 114L490 181" fill="none" stroke="#80533a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M97 121H420" fill="none" stroke="#486554" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="236" y="109" width="46" height="13" rx="8" fill="#c4d4ae"/>
+    <path d="M252 115H266" fill="none" stroke="#486554" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M420 121V170M413 121H427M413 170H427" fill="none" stroke="#3f5549" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M96 97H420M96 93V103M420 93V103" fill="none" stroke="#3f5549" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="260" y="82" font-size="21" text-anchor="middle">3 m horizontalno</text>
+    <text x="432" y="152" font-size="20">30 cm</text>
+    <text x="260" y="196" font-size="22" text-anchor="middle">30 ÷ 300 × 100 = 10%</text>
+    <path d="M24 227H516" fill="none" stroke="#d3d8cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="24" y="263" font-size="24" font-weight="700">Obeležavanje izohipse</text>
+    <path d="M73 412L179 294L282 412M111 363H246" fill="none" stroke="#80533a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M179 294V382" fill="none" stroke="#627365" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M173 379H185L189 393H169Z" fill="#627365"/>
+    <path d="M157 356V370M202 356V370" fill="none" stroke="#526b54" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M179 352V374" fill="none" stroke="#3f5549" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M62 412H291" fill="none" stroke="#829587" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M332 315L201 359" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <path d="M327 369L186 365" fill="none" stroke="#3f5549" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#leader)"/>
+    <text x="343" y="306" font-size="19">Dve oznake</text>
+    <text x="343" y="330" font-size="19">posle zamene stopa</text>
+    <text x="342" y="373" font-size="19">Oznaka sredine</text>
+    <text x="269" y="446" font-size="19" text-anchor="middle">Uz srednju oznaku stope su na istoj visini.</text>
+  </g>
+</svg>

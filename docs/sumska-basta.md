@@ -15,34 +15,32 @@ U našoj klimi, sa manje sunca nego u tropima, **svetlost je glavno ograničenje
 | Prizemni pokrivači | do 30 cm | šumska jagoda, jagoda, majčina dušica, bela detelina, divlji beli luk (sremuš, u senci) |
 | Korenasto | pod zemljom | čičoka (kontrolisati), beli luk, vlašac, ren, krompir na ivicama |
 | Puzavice | po drveću i ogradi | vinova loza, aktinidija (kivi, i otporni mini kivi), hmelj, bundeva u prvim godinama |
-| Gljive | u malču i trupcima | bukovače i šitake na trupcima hrasta i bukve, „vinska” šampinjonka (Stropharia) u sečki |
+| Gljive | u malču i na oblicama | šitake na hrastu ili bukvi, bukovača na odgovarajućem lišćaru i vinska strofarija u sečki. Postupak je u poglavlju [Gajenje jestivih gljiva](gajenje-jestivih-gljiva.md). |
 
 ![Presek šumske bašte sa višim stablima na severu, nižim drvećem, žbunjem i pokrivačima tla prema jugu](slike/spratovi-sumske-baste.svg)
 
 ## Raspored
 
-- **Visoko drveće na severnoj strani**, niže prema jugu: svi spratovi dobijaju sunce.
-- Krošnje odraslih stabala ne smeju se dodirivati; ostavi **proplanke i staze** jer su ivice najproduktivnije.
-- Žbunje na južnoj i istočnoj ivici krošnji, ne direktno u senci.
-- Senovite vrste (ribizla, ogrozd, sremuš, matičnjak) na severnoj strani stabala.
-- Staze tako da do svake biljke stigneš bez gaženja leje; za berbu i kosačicu.
+- Na skici proveri senku viših biljaka u vreme kada niže kulture rastu ili rađaju. Severna ivica je polazna mogućnost za visoko drveće kada sunce, vetar i pristup to omogućavaju.
+- Ucrtaj očekivane odrasle krošnje. Ostavi proplanke i ivice tamo gde usevu treba direktno sunce, a staze tamo gde ćeš često prolaziti radi berbe i košenja.
+- Vrste koje podnose delimičnu senku smesti prema izmerenom svetlu i vlazi. Ribizla i ogrozd mogu da rastu u polusenci, a prinos zavisi i od količine svetla. Za trajne leje vidi [Višegodišnje povrće](visegodisnje-povrce.md).
 
 ## Prelaz iz voćnjaka u šumsku baštu
 
-Šumska bašta se ne sadi odjednom; raste iz [voćnjaka sa gildama](nize-kulture.md):
+Novi deo razvijaj u etapama. U postojećem [voćnjaku sa gildama](nize-kulture.md) izaberi stablo ili kratak red uz koji možeš proveriti promenu.
 
-| Faza | Godine | Šta |
+| Faza | Znak za sledeći korak | Šta radiš |
 |---|---|---|
-| 1. Pionirska | 0–3 | voćke u redovima sa gildama; azotofiksatori (gumi, pasji trn, detelina) i brza biomasa (gavez); povrće i jednogodišnje biljke na slobodnom suncu; vetrobran |
-| 2. Popunjavanje | 3–7 | između redova bobičasto žbunje i višegodišnje zeljaste biljke; azotofiksatori se proređuju i seku za malč; prve gljive u sečki |
-| 3. Zrela bašta | 7–15+ | krošnje oblikovane, proplanci zadržani; senovite vrste ispod; povrće se seli na proplanke i ivice |
+| Prijem stabala | Voćke napreduju, a pojas uz stablo i prilaz su pregledni. | Zaštiti mlade voćke, odredi zaklon i probaj jednu nižu kulturu van zone jake konkurencije. Slobodan sunčan deo koristi za privremenu leju. |
+| Popunjavanje | Poznaješ senku, vodu i stvarnu širinu prolaza u više sezona. | Dodaj izdvojen blok bobičastog ili višegodišnjeg zeljastog bilja prema uslovima. Obeleži gde očekuješ dalje širenje krošnje. |
+| Obnova | Neka kultura ostaje bez svetla, vlage ili prostora za berbu. | Na delu prvo proredi ili premesti prateću vrstu. Sačuvaj sunčanu ivicu za svetloljubive useve i prebaci zadatak pokrivanja na vrstu koja podnosi nov položaj. |
 
-Nikad ne sadi gusto „za kasnije proređivanje”: proređivanje se najčešće ne uradi na vreme, i sve ostane u senci.
+![Isti deo šumske bašte pre i posle širenja krošnje. Sunčana traka pomera se ka ivici, a niži pokrivač ostaje u polusenci po potrebi.](slike/obnova-gilde.svg)
 
 ## Održavanje
 
-- **Seci i baci:** azotofiksatori i gavez se seku 2–4 puta godišnje, masa ostaje pod voćkama.
-- **Rez za svetlost:** svake zime proveri da li žbunje i zeljaste biljke još dobijaju bar pola dana sunca; po potrebi podigni ili proredi krošnje.
+- **Otkos kao pokrov.** Kosi prema rastu vrste, vlazi i planu cvetanja. Zdrav otkos ostavi kao pokrov tamo gde prija tlu, uz odmak od stabla. Kad biomasa izostaje ili mladim biljkama nedostaje voda, smanji konkurenciju pre dodavanja još pokrivača.
+- **Ponovi posmatranje svetla kad krošnja olista.** Na istom danu uporedi novi i stari položaj prateće kulture. Ako se slab rast ili rod ponavljaju, najpre proveri svetlo, vodu i zdravlje biljke. Premesti vrstu koja traži više sunca ili orezuj stablo prema vrsti i cilju uzgoja.
 - Agresivne vrste (nana, čičoka, malina, kupina, sremuš u dobrim uslovima) drži u granicama, inače preuzmu baštu.
 - Malč i lišće ostaju; zemlja se ne obrađuje (vidi [zemljiste.md](zemljiste.md)).
 
@@ -59,10 +57,3 @@ Nikad ne sadi gusto „za kasnije proređivanje”: proređivanje se najčešće
 ```
 
 Skica prikazuje moguće uloge i strane sveta. Pre sadnje ucrtaj poluprečnike odraslih krošnji i staze za odabrane sorte i podloge, pa raspored prilagodi svetlu i vodi. Za lavandu ili ruzmarin prvo pronađi sunčanu, oceditu zonu koju možeš zalivati odvojeno od mlade voćke. [Usklađivanje voćaka i aromatičnog bilja](raspored-kultura.md) · [Dokazi i granice združene sadnje](nize-kulture.md#šta-je-provereno-u-združenoj-sadnji)
-
-## Izvori
-
-- Martin Crawford: *Creating a Forest Garden* – glavni priručnik za umerenu klimu.
-- Dave Jacke i Eric Toensmeier: *Edible Forest Gardens* (2 knjige) – ekologija i dizajn.
-- Robert Hart: *Forest Gardening* – prvi opis šumske bašte u Evropi.
-- [Agroforestry Research Trust](https://www.agroforestry.co.uk/) – Crawfordov centar i baza vrsta.

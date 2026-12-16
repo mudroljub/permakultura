@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 413" role="img" aria-labelledby="title desc">
+  <title id="title">Leje i dohvat iz staze</title>
+  <desc id="desc">Dohvat je sa dve strane, sa jedne strane uz zid ili sa uvučenog prolaza.</desc>
+  <rect width="540" height="413" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#40594d"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#337180"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="35" font-size="23" font-weight="700">Odakle dohvataš biljke</text>
+    <rect x="40" y="65" width="251" height="71" rx="8" fill="#c4d5a1"/>
+    <path d="M42 100H145" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <path d="M289 100H190" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="319" y="101" font-size="20" >Ravna leja</text>
+    <text x="319" y="125" font-size="18" >Prilaz sa obe strane</text>
+    <path d="M25 154H514" fill="none" stroke="#d4dacb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <rect x="42" y="176" width="251" height="70" rx="8" fill="#c4d5a1"/>
+    <path d="M45 177H294" fill="none" stroke="#a37857" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M159 245V203" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="319" y="200" font-size="20" >Leja uz zid</text>
+    <text x="319" y="229" font-size="18" >Prilaz sa jedne strane</text>
+    <path d="M25 271H514" fill="none" stroke="#d4dacb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M43 296H292V379H188V331H144V379H43Z" fill="#c4d5a1"/>
+    <path d="M166 373V335" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <path d="M165 360H201" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <path d="M165 360H131" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="319" y="329" font-size="20" >Uvučeni prilaz</text>
+    <text x="319" y="358" font-size="18" >Dohvat iz sredine</text>
+  </g>
+</svg>

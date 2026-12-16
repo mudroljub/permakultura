@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 325" role="img" aria-labelledby="title desc">
+  <title id="title">Tri puta od grožđa do destilata</title>
+  <desc id="desc">Kljuk, vino i prevrela komina ulaze u odvojene postupke destilacije.</desc>
+  <rect width="540" height="325" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#3f5549"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="36" font-size="24" font-weight="700">Šta ide u kazan</text>
+    <rect x="189" y="55" width="162" height="42" rx="8" fill="#e7e1ed" stroke="none" stroke-width="2"/>
+    <text x="270" y="82" font-size="19" text-anchor="middle">Zrelo grožđe</text>
+    <path d="M270 97V123M103 123H437" fill="none" stroke="#3f5549" stroke-width="3" stroke-linecap="round" />
+    <path d="M103 123V149" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <path d="M270 123V149" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <path d="M437 123V149" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <rect x="29" y="152" width="148" height="42" rx="8" fill="#dfebd7" stroke="none" stroke-width="2"/>
+    <text x="103" y="179" font-size="19" text-anchor="middle">Ceo kljuk</text>
+    <rect x="196" y="152" width="148" height="42" rx="8" fill="#dfebd7" stroke="none" stroke-width="2"/>
+    <text x="270" y="179" font-size="19" text-anchor="middle">Sok u vino</text>
+    <rect x="363" y="152" width="148" height="42" rx="8" fill="#dfebd7" stroke="none" stroke-width="2"/>
+    <text x="437" y="179" font-size="19" text-anchor="middle">Komina</text>
+    <text x="103" y="220" font-size="17" text-anchor="middle">Prevreo kljuk</text>
+    <text x="270" y="220" font-size="17" text-anchor="middle">Gotovo vino</text>
+    <text x="437" y="220" font-size="17" text-anchor="middle">Prevrela komina</text>
+    <path d="M103 228V249" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <path d="M270 228V249" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <path d="M437 228V249" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <rect x="29" y="254" width="148" height="42" rx="8" fill="#ecdcc8" stroke="none" stroke-width="2"/>
+    <text x="103" y="281" font-size="19" text-anchor="middle">Lozovača</text>
+    <rect x="196" y="254" width="148" height="42" rx="8" fill="#ecdcc8" stroke="none" stroke-width="2"/>
+    <text x="270" y="281" font-size="19" text-anchor="middle">Vinski destilat</text>
+    <rect x="363" y="254" width="148" height="42" rx="8" fill="#ecdcc8" stroke="none" stroke-width="2"/>
+    <text x="437" y="281" font-size="19" text-anchor="middle">Komovica</text>
+  </g>
+</svg>

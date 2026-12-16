@@ -41,7 +41,7 @@ Kad blaga zima i topao mart pokrenu cvetanje ranije, mraz od –2 do –3 °C u 
 
 - Protivgradna mreža jedina pouzdano štiti, ali je skupa; isplati se za gust zasad i vredne sorte.
 - Raznovrsnost vrsta sa različitim vremenom zrenja smanjuje gubitak jednog nevremena.
-- Posle grada pregledaj koru i plodove, saniraj polomljene grane i zabeleži štetu. Za eventualni tretman proveri preporuku službe zaštite bilja, registraciju za konkretnu kulturu i karencu. [PSSS, sanacija voćnjaka posle grada](https://www.psss.rs/forums/topic/sta-raditi-posle-tuce-grada-u-vocnjaku-i-koje-mere-zastite-preduzeti/)
+- Posle grada pregledaj koru i plodove, saniraj polomljene grane i zabeleži štetu. Za eventualni tretman proveri preporuku službe zaštite bilja, registraciju za konkretnu kulturu i karencu.
 - Kolci za mlada stabla, vetrobran za starija; jaki vetrovi lome preopterećene grane, pa proređuj plodove.
 
 ## Bolesti i štetočine u toplijoj klimi
@@ -73,9 +73,3 @@ Stare domaće sorte jabuka i šljiva često bolje podnose sušu od novih; prover
 
 - Mala meteo stanica ili bar termometar sa minimumom i kišomer.
 - Dnevnik: datum cvetanja svake vrste, mrazevi, suša, prinos. Posle nekoliko godina se vidi koje vrste i sorte su pouzdane na tvom placu.
-
-## Izvori
-
-- [Copernicus Climate Change Service](https://climate.copernicus.eu/) – evropski klimatski podaci i projekcije.
-- RHMZ Srbije – klimatski podaci po stanicama.
-- Lee Reich: *Uncommon Fruits for Every Garden* – manje poznate otporne voćke.

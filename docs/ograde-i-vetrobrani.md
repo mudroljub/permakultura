@@ -6,7 +6,7 @@
 
 ## Žičane ograde
 
-Za manji obuhvat uporedi **gotov panel ili komplet** i **ogradu od rolne mreže** koju učvršćuješ na odgovarajuće stubove. Na skici prvo odredi kapiju, uglove i prelaze preko neravnog tla. Rolu razvuci, napni i pričvrsti tako da donja ivica prati teren. Posle postavljanja obiđi ceo obod i pregledaj prolaze ispod mreže i kapije. Visinu, donju ivicu i veličinu oka biraj prema životinji. [Forestry Commission, izbor i postavljanje zaštite](https://www.gov.uk/guidance/protecting-trees-from-mammal-damage-technical-guidance/modifying-mammal-access-to-trees)
+Za manji obuhvat uporedi **gotov panel ili komplet** i **ogradu od rolne mreže** koju učvršćuješ na odgovarajuće stubove. Na skici prvo odredi kapiju, uglove i prelaze preko neravnog tla. Rolu razvuci, napni i pričvrsti tako da donja ivica prati teren. Posle postavljanja obiđi ceo obod i pregledaj prolaze ispod mreže i kapije. Visinu, donju ivicu i veličinu oka biraj prema životinji.
 
 | Protiv čega | Šta | Napomena |
 |---|---|---|
@@ -20,12 +20,11 @@ Za manji obuhvat uporedi **gotov panel ili komplet** i **ogradu od rolne mreže*
 - Kapije široke za mašinu koja će ulaziti (kosačica, prikolica).
 - [Prepoznavanje tragova i izbor štitnika prema životinji](zastita-od-divljih-zivotinja.md#štitnici-i-ograde).
 
-## Dalje čitanje
-
-- <span id="uloge-u-sistemu"></span><span id="vetrobrani"></span>[Vetrobrani](vetrobrani.md)
-  - <span id="žive-ograde"></span>[Žive ograde](vetrobrani.md#žive-ograde)
-  - <span id="izbor-vrsta-domaće-otporne-na-sušu"></span>[Izbor vrsta (domaće, otporne na sušu)](vetrobrani.md#izbor-vrsta-domaće-otporne-na-sušu)
-  - <span id="sadnja"></span>[Sadnja](vetrobrani.md#sadnja)
-  - <span id="održavanje"></span>[Održavanje](vetrobrani.md#održavanje)
-  - <span id="četinari-kao-ograda-i-zaštita-voćnjaka"></span>[Četinari kao ograda i zaštita voćnjaka](vetrobrani.md#četinari-kao-ograda-i-zaštita-voćnjaka)
-- <span id="zasene"></span>[Zasene](klimatska-otpornost.md#zasene)
+<span id="uloge-u-sistemu"></span>
+<span id="vetrobrani"></span>
+<span id="žive-ograde"></span>
+<span id="izbor-vrsta-domaće-otporne-na-sušu"></span>
+<span id="sadnja"></span>
+<span id="održavanje"></span>
+<span id="četinari-kao-ograda-i-zaštita-voćnjaka"></span>
+<span id="zasene"></span>

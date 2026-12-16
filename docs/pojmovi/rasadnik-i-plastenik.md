@@ -29,6 +29,6 @@ Pojmovi za razmnožavanje biljaka, gajenje sadnica i izbor zaštićenog prostora
 - **Hladna leja** (cold frame) — niski okvir sa providnim poklopcem i bez aktivnog grejanja. **Topla leja** (hotbed) ima izvor toplote ispod zone gajenja.
 - **Prirodno provetravanje** (natural ventilation) — razmena vazduha kroz otvore koju pokreću vetar i razlika u temperaturi.
 - **Toplotna masa** (thermal mass) — materijal ili zapremina koji mogu da prime i kasnije otpuste toplotu, npr. voda u buradima.
+- **Pasivno solarno zagrevanje** (passive solar heating) — korišćenje položaja, providnih površina, izolacije i toplotne mase za prikupljanje i zadržavanje toplote od sunca.
+- **Walipini** (pit greenhouse) — tip ukopanog staklenika sa providnim krovom. Položaj leja i krova zavisi od zimskog sunca i uslova odvodnje.
 - **Plodored** (crop rotation) — smena useva po lejama kroz sezone. U plasteniku se često planira prema porodicama biljaka.
-
-Dalje čitanje: [Sopstveni rasadnik](../rasadnik.md) · [Plastenik](../plastenik.md) · [Pojmovnik voćnjaka i staništa](vocnjak-i-stanista.md)

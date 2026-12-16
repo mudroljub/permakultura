@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 400" role="img" aria-labelledby="title desc">
+  <title id="title">Salata između redova brokolija</title>
+  <desc id="desc">Dve slike iste leje pokazuju mali brokoli sa srednjim redom salate, zatim široke krošnje brokolija posle berbe salate.</desc>
+  <rect width="560" height="400" rx="16" fill="#f7f4e9"/>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#405a4e"/></marker>
+    <marker id="blue" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#2d7180"/></marker>
+    <marker id="sun" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="#b1671f"/></marker>
+  </defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="26" y="38" font-size="24" font-weight="700">Na početku</text>
+    <rect x="26" y="62" width="508" height="121" rx="9" fill="#e5c6a2" stroke="none" stroke-width="2"/>
+    <path d="M53 121H504" fill="none" stroke="#986948" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 6"/>
+    <circle cx="75" cy="87" r="14" fill="#527e53"/>
+    <circle cx="75" cy="155" r="14" fill="#527e53"/>
+    <circle cx="176" cy="87" r="14" fill="#527e53"/>
+    <circle cx="176" cy="155" r="14" fill="#527e53"/>
+    <circle cx="277" cy="87" r="14" fill="#527e53"/>
+    <circle cx="277" cy="155" r="14" fill="#527e53"/>
+    <circle cx="378" cy="87" r="14" fill="#527e53"/>
+    <circle cx="378" cy="155" r="14" fill="#527e53"/>
+    <circle cx="479" cy="87" r="14" fill="#527e53"/>
+    <circle cx="479" cy="155" r="14" fill="#527e53"/>
+    <circle cx="75" cy="121" r="9" fill="#a0b965"/>
+    <circle cx="176" cy="121" r="9" fill="#a0b965"/>
+    <circle cx="277" cy="121" r="9" fill="#a0b965"/>
+    <circle cx="378" cy="121" r="9" fill="#a0b965"/>
+    <circle cx="479" cy="121" r="9" fill="#a0b965"/>
+    <text x="32" y="215" font-size="19">Brokoli</text>
+    <circle cx="115" cy="209" r="9" fill="#527e53"/>
+    <text x="178" y="215" font-size="19">Salata za ranu berbu</text>
+    <circle cx="365" cy="209" r="8" fill="#a0b965"/>
+    <text x="26" y="262" font-size="24" font-weight="700">Posle berbe salate</text>
+    <rect x="26" y="279" width="508" height="95" rx="9" fill="#e5c6a2" stroke="none" stroke-width="2"/>
+    <circle cx="75" cy="302" r="21" fill="#527e53"/>
+    <circle cx="75" cy="351" r="21" fill="#527e53"/>
+    <circle cx="176" cy="302" r="21" fill="#527e53"/>
+    <circle cx="176" cy="351" r="21" fill="#527e53"/>
+    <circle cx="277" cy="302" r="21" fill="#527e53"/>
+    <circle cx="277" cy="351" r="21" fill="#527e53"/>
+    <circle cx="378" cy="302" r="21" fill="#527e53"/>
+    <circle cx="378" cy="351" r="21" fill="#527e53"/>
+    <circle cx="479" cy="302" r="21" fill="#527e53"/>
+    <circle cx="479" cy="351" r="21" fill="#527e53"/>
+    <path d="M50 327H505" fill="none" stroke="#986948" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="5 7"/>
+  </g>
+</svg>

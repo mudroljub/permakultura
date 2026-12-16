@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 384" role="img" aria-labelledby="title desc">
+  <title id="title">Kako se gilda menja</title>
+  <desc id="desc">Sa rastom krošnje svetloljubiva kultura se pomera na osunčan rub, uz proveru pokrivača i staze.</desc>
+  <rect width="540" height="384" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#40594d"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#337180"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="37" font-size="23" font-weight="700">Dok je krošnja mala</text>
+    <path d="M25 155H510" fill="none" stroke="#a37857" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M141 155v-43" fill="none" stroke="#a37857" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="141" cy="116" r="27" fill="#578353"/>
+    <circle cx="132" cy="109" r="14.040000000000001" fill="#a4be82"/>
+    <path d="M267 155v-23m0 10l-9-7m9 3l10-9" fill="none" stroke="#578353" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="259" cy="136" rx="6" ry="3" fill="#578353"/>
+    <ellipse cx="276" cy="131" rx="7" ry="3" fill="#578353"/>
+    <path d="M322 155v-23m0 10l-9-7m9 3l10-9" fill="none" stroke="#578353" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="314" cy="136" rx="6" ry="3" fill="#578353"/>
+    <ellipse cx="331" cy="131" rx="7" ry="3" fill="#578353"/>
+    <text x="240" y="96" font-size="20" >Sunčana traka</text>
+    <path d="M305 105L315 130" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <rect x="409" y="151" width="94" height="12" rx="8" fill="#b4ac94"/>
+    <text x="457" y="131" font-size="18" text-anchor="middle">Staza</text>
+    <path d="M25 189H515" fill="none" stroke="#ccd6cb" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+    <text x="24" y="227" font-size="23" font-weight="700">Kad se krošnja proširi</text>
+    <path d="M25 327H510" fill="none" stroke="#a37857" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <path d="M141 327v-58" fill="none" stroke="#a37857" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="141" cy="273" r="42" fill="#578353"/>
+    <circle cx="127" cy="267" r="22" fill="#a4be82"/>
+    <ellipse cx="176" cy="327" rx="111" ry="10" fill="#859581"/>
+    <path d="M205 326v-23m0 10l-9-7m9 3l10-9" fill="none" stroke="#6a9163" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="197" cy="307" rx="6" ry="3" fill="#6a9163"/>
+    <ellipse cx="214" cy="302" rx="7" ry="3" fill="#6a9163"/>
+    <path d="M352 327v-23m0 10l-9-7m9 3l10-9" fill="none" stroke="#578353" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="344" cy="308" rx="6" ry="3" fill="#578353"/>
+    <ellipse cx="361" cy="303" rx="7" ry="3" fill="#578353"/>
+    <path d="M388 327v-23m0 10l-9-7m9 3l10-9" fill="none" stroke="#578353" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="380" cy="308" rx="6" ry="3" fill="#578353"/>
+    <ellipse cx="397" cy="303" rx="7" ry="3" fill="#578353"/>
+    <rect x="426" y="325" width="79" height="10" rx="8" fill="#b4ac94"/>
+    <text x="219" y="271" font-size="19" >Pomerena traka</text>
+    <path d="M331 277L356 303" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="25" y="365" font-size="18" >Proveri pokrov u polusenci.</text>
+    <text x="323" y="370" font-size="18" >Sačuvaj prolaz.</text>
+  </g>
+</svg>

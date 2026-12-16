@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 430" role="img" aria-labelledby="title desc">
+  <title id="title">Dva načina rasporeda u dvorištu</title>
+  <desc id="desc">Dva pogleda odozgo pokazuju različit položaj leja i staza uz postojeće drvo.</desc>
+  <rect width="540" height="430" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#40594d"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#337180"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="35" font-size="23" font-weight="700">Uporedi rasporede na istoj skici</text>
+    <text x="25" y="82" font-size="23" font-weight="700">A. Radno mesto u senci</text>
+    <rect x="28" y="96" width="484" height="128" rx="8" fill="#e9e3d2"/>
+    <rect x="43" y="113" width="106" height="58" rx="8" fill="#b49b7e"/>
+    <text x="96" y="148" font-size="18" text-anchor="middle">Kuća</text>
+    <path d="M37 194H449" fill="none" stroke="#b49b7e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="247" cy="151" r="36" fill="#578353"/>
+    <ellipse cx="233" cy="177" rx="62" ry="15" fill="#829087"/>
+    <rect x="176" y="146" width="46" height="29" rx="8" fill="#f2c98d"/>
+    <rect x="340" y="114" width="130" height="24" rx="8" fill="#a4be82"/>
+    <rect x="340" y="147" width="130" height="24" rx="8" fill="#a4be82"/>
+    <text x="176" y="218" font-size="18" >Radno mesto</text>
+    <path d="M207 202L200 177" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="376" y="217" font-size="18" >Sunčane leje</text>
+    <path d="M414 199L413 175" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="25" y="269" font-size="23" font-weight="700">B. Leje uz zajednički prolaz</text>
+    <rect x="28" y="284" width="484" height="128" rx="8" fill="#e9e3d2"/>
+    <rect x="43" y="301" width="106" height="58" rx="8" fill="#b49b7e"/>
+    <text x="96" y="335" font-size="18" text-anchor="middle">Kuća</text>
+    <path d="M37 382H360Q384 381 385 350V298" fill="none" stroke="#b49b7e" stroke-width="10" stroke-linecap="round" stroke-linejoin="round" />
+    <circle cx="247" cy="338" r="36" fill="#578353"/>
+    <ellipse cx="233" cy="365" rx="62" ry="15" fill="#829087"/>
+    <rect x="310" y="302" width="57" height="24" rx="8" fill="#a4be82"/>
+    <rect x="310" y="337" width="57" height="24" rx="8" fill="#a4be82"/>
+    <rect x="403" y="302" width="74" height="24" rx="8" fill="#a4be82"/>
+    <rect x="403" y="337" width="74" height="24" rx="8" fill="#a4be82"/>
+    <text x="353" y="404" font-size="18" >Prolaz</text>
+    <path d="M398 393L387 370" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+  </g>
+</svg>

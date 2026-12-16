@@ -18,6 +18,9 @@ Pojmovi za izbor voćaka, negu zasada i uklapanje biljaka, korisnih insekata i �
 - **Sorta oprašivač** (pollinizer) — kompatibilna sorta koja daje polen u vreme cvetanja glavne sorte. **Insekt oprašivač** (pollinator) prenosi polen.
 - **Samooplodnost** (self-fertility) — sposobnost sorte da zametne plod uz oplodnju sopstvenim polenom.
 - **Gilda** (permaculture guild, plant guild) — kombinacija biljaka oko glavne kulture, odabrana prema ulogama kao što su pokrivanje tla, privlačenje insekata ili proizvodnja biomase.
+- **Polikultura** (polyculture) — gajenje više biljnih vrsta na istoj površini, tako da im se periodi rasta preklapaju.
+- **Koeficijent ekvivalentne površine** (land equivalent ratio, LER) — odnos površine koja bi u samostalnom gajenju dala iste količine pojedinačnih proizvoda i površine korišćene u združenom uzgoju.
+- **Voćna živa ograda** (fruiting hedge) — živi pojas u kojem deo biljaka ima ulogu da daje plod za berbu. Može da služi i kao zaklon ili stanište, zavisno od rasporeda i održavanja.
 - **Spratovi šumske bašte** (forest garden layers) — slojevi biljaka koji zauzimaju različite visine i prostore, od krošnji do prizemnog pokrivača i korena.
 - **Cvetna traka** (flower strip, wildflower strip) — pojas cvetnica koji obezbeđuje polen i nektar oprašivačima i drugim korisnim insektima.
 - **Azotofiksacija** (nitrogen fixation) — vezivanje azota iz vazduha u jedinjenja koja organizmi mogu iskoristiti. Kod biljaka poput deteline proces obavljaju mikroorganizmi u simbiozi sa korenom.
@@ -29,5 +32,3 @@ Pojmovi za izbor voćaka, negu zasada i uklapanje biljaka, korisnih insekata i �
 - **Rotaciona ispaša** (rotational grazing) — premeštanje životinja između odvojenih delova zasada kako bi vegetacija imala vreme za oporavak.
 - **Pokretni ispust** (portable run, mobile enclosure) — prenosiva ograda ili prostor za životinje koji omogućava kontrolu toga gde i koliko dugo borave.
 - **Štitnik za stablo** (tree guard, trunk guard) — fizička zaštita oko mladog stabla od glodanja, guljenja kore ili drugih oštećenja.
-
-Dalje čitanje: [Dobre prakse](../dobre-prakse.md) · [Niže kulture](../nize-kulture.md) · [Šumska bašta](../sumska-basta.md) · [Oprašivači](../oprasivaci.md) · [Životinje u voćnjaku](../zivotinje.md)

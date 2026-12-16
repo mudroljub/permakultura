@@ -2,6 +2,8 @@
 
 Izaberi koji usev i koju fazu želiš da zaštitiš. Pripremi metar, dva termometra sa beleženjem minimuma i maksimuma, etiketu useva i skicu terena. Izmeri mesto za leju i prolaz. Pogledaj senke u delu godine u kojem ćeš koristiti zaštitu i obeleži kuda voda otiče posle kiše.
 
+Za objekat u kojem možeš da stojiš i obrađuješ više leja pogledaj [Plastenici](tunelski-plastenici.md). Za upotrebu zimskog sunca i skladištenje toplote vidi [Poluukopani staklenici](poluukopani-staklenici.md).
+
 ## Vrste
 
 | Pokrivač | Kada ga koristiti | Pre postavljanja proveri |
@@ -11,8 +13,6 @@ Izaberi koji usev i koju fazu želiš da zaštitiš. Pripremi metar, dva termome
 | Hladna leja sa poklopcem | Za malu površinu, uzgoj ili kaljenje rasada i zaštitu biljaka pogodnih za hladniji period. | Stabilnost poklopca u otvorenom položaju, provetravanje, svetlo i odvod vode. |
 | Visoki tunel ili plastenik | Za više leja, redovan rad u zaklonu i veći raspon sezonskih uslova. | Deklaraciju konstrukcije za vetar i sneg, način sidrenja, bočne ili gornje otvore, pristup za održavanje i redovno zalivanje. |
 
-[University of Minnesota Extension, pokrivači i tuneli](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/extending-the-growing-season) · [Utah State University Extension, hladne leje i provetravanje](https://extension.usu.edu/yardandgarden/research/extending-the-garden-season)
-
 ### Gotovi kompleti i samogradnja
 
 | Posao | Gotovo rešenje | Uradi sam i provera |
@@ -20,8 +20,6 @@ Izaberi koji usev i koju fazu želiš da zaštitiš. Pripremi metar, dva termome
 | Zaštita jedne leje | Komplet lukova, kopči i deklarisanog pokrivača. | Postavi lukove od savitljive cevi na uparena sidra uz leju. Poveži ih uz vrh uzdužnom vezom, navuci odgovarajući pokrivač i učvrsti rubove. Jednu stranu ostavi pristupačnom za otvaranje. Pre sadnje proveri sidra, mesta gde pokrivač dodiruje oštre ivice i temperaturu pod pokrivačem. |
 | Hladna leja | Kutija sa providnim poklopcem i držačem za otvaranje. | Sastavi drveni ram na oceditoj podlozi. Na šarke pričvrsti providnu ploču namenjenu spoljnoj upotrebi. Poklopac osiguraj u otvorenom i zatvorenom položaju. Proveri da voda otiče mimo leje i da otvor omogućava provetravanje. |
 | Više leja pod plastenikom | Komplet konstrukcije sa specifikacijom sidrenja, vetra i snega. | Kod izvedbe po projektu možeš sam pripremiti leje, razvod vode i postaviti pokrivač prema detaljima proizvođača. Nosivost rama i sidrenje proveri prema projektu za mesto gradnje. |
-
-[Utah State University Extension, izrada niskog tunela](https://extension.usu.edu/planthealth/research/row-covers) · [Utah State University Extension, konstrukcija hladnih leja](https://extension.usu.edu/yardandgarden/research/extending-the-garden-season)
 
 ## Mesto i orijentacija
 
@@ -33,11 +31,11 @@ Izaberi koji usev i koju fazu želiš da zaštitiš. Pripremi metar, dva termome
 
 ![Poprečni presek plastenika sa bočnim otvorima i mogućim visokim otvorom za izlazak toplijeg vazduha](slike/provetravanje-plastenika.svg)
 
-Otvori hladnu leju ili tunel kada temperatura pri biljkama prelazi opseg za izabranu kulturu. Kod visokog tunela proveri bočne otvore i put vazduha kroz sredinu. Ako se i uz otvore usev pregreva, isprobaj zasenu i ponovi merenje na istim mestima. Prati kondenzaciju i koliko dugo ostaje vlažno lišće. Kod kultura kojima trebaju insekti za oprašivanje obezbedi pristup u odgovarajućoj fazi. [University of Minnesota Extension, upravljanje pokrivačima](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/extending-the-growing-season)
+Otvori hladnu leju ili tunel kada temperatura pri biljkama prelazi opseg za izabranu kulturu. Kod visokog tunela proveri bočne otvore i put vazduha kroz sredinu. Ako se i uz otvore usev pregreva, isprobaj zasenu i ponovi merenje na istim mestima. Prati kondenzaciju i koliko dugo ostaje vlažno lišće. Kod kultura kojima trebaju insekti za oprašivanje obezbedi pristup u odgovarajućoj fazi.
 
 ## Zalivanje i zemljište
 
-Proveri vlažnost u centru i na rubu leje. Kad krov isključuje padavine, proceni vodu prema dubini vlaženja i potrebi biljke. Pre dodavanja komposta ili đubriva pogledaj nalaz zemljišta. Ako se pojavljuju svetla kora, usporen rast ili ožegotine na rubovima listova, traži analizu rastvorljivih soli i proveri vodu za navodnjavanje. Ispiranje planiraj tek nakon provere odvoda i prema preporuci za rezultat analize. Menjaj biljne porodice kada prostor dozvoljava i beleži pojavu bolesti po leji. [University of Minnesota Extension, zemljište i hraniva u tunelu](https://extension.umn.edu/agriculture/specialty-crops/soil-health-and-nutrient-management-in-high-tunnels) · [Penn State Extension, rastvorljive soli](https://extension.psu.edu/high-tunnel-soil-test-report-soluble-salts-levels)
+Proveri vlažnost u centru i na rubu leje. Kad krov isključuje padavine, proceni vodu prema dubini vlaženja i potrebi biljke. Pre dodavanja komposta ili đubriva pogledaj nalaz zemljišta. Ako se pojavljuju svetla kora, usporen rast ili ožegotine na rubovima listova, traži analizu rastvorljivih soli i proveri vodu za navodnjavanje. Ispiranje planiraj tek nakon provere odvoda i prema preporuci za rezultat analize. Menjaj biljne porodice kada prostor dozvoljava i beleži pojavu bolesti po leji.
 
 ## Godišnji kalendar
 

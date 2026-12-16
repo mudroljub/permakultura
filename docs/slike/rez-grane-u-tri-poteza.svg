@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 550 252" width="550" height="252" role="img" aria-labelledby="title desc">
+  <title id="title">Rez teže grane u tri poteza</title>
+  <desc id="desc">Prvi, plitki zasek je sa donje strane, udaljen od debla. Drugi ide odozgo i malo dalje prema vrhu grane. Treći rez se izvodi posle pada spoljnog dela grane, spolja od ogrlice.</desc>
+  <rect x="1" y="1" width="548" height="250" rx="12" fill="#fcfaf3" stroke="#d3cebd"/>
+  <path d="M49 218q14-80 10-164h50q0 33-5 57c14 4 26 0 38-5 89-33 180-32 306-53l9 16c-134 26-218 34-297 76-20 9-40 12-61 9l-2 64Z" fill="#ac805a" stroke="#664832" stroke-width="2.5"/>
+  <path d="M103 117q15 22 4 37" fill="none" stroke="#664832" stroke-width="3"/>
+  <g fill="none" stroke="#93362a" stroke-width="3.5" stroke-linecap="round">
+    <path d="M231 128v-25"/>
+    <path d="M281 74v38"/>
+    <path d="M122 110l15 42"/>
+    <path d="M231 136v37M281 66V46M134 161l9 18" stroke-width="1.5"/>
+  </g>
+  <g fill="#733026" font-family="system-ui, sans-serif" font-weight="700" font-size="19">
+    <text x="216" y="197">1. Odozdo</text>
+    <text x="251" y="37">2. Odozgo, dalje od debla</text>
+    <text x="108" y="230">3. Spolja od ogrlice</text>
+  </g>
+  <path d="M144 184v20" stroke="#93362a" stroke-width="1.5"/>
+</svg>

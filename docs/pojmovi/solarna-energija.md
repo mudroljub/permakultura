@@ -21,5 +21,3 @@ Pojmovi za poređenje solarne pumpe, proizvodnje električne energije i toplotno
 - **Pasivno solarno grejanje** (passive solar heating) — korišćenje sunca kroz orijentaciju, otvore i materijale objekta radi zagrevanja prostora.
 - **Termosifon** (thermosiphon) — prirodna cirkulacija usled razlike u gustini tople i hladne tečnosti, na primer između kolektora i rezervoara.
 - **Solarna sušara** (solar dryer) — uređaj u kome sunce zagreva materijal ili vazduh koji odnosi vlagu iz proizvoda.
-
-Dalje čitanje: [Solarna energija](../solarna-energija.md) · [Napajanje u pojmovniku navodnjavanja](../navodnjavanje/POJMOVNIK.md#napajanje-i-daljinsko-upravljanje)

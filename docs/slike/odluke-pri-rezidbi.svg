@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 330" width="500" height="330" role="img" aria-labelledby="title desc">
+  <title id="title">Sačuvaj, skrati ili ukloni granu</title>
+  <desc id="desc">Dobro položena grana sa kratkom rodnom grančicom ostaje. Izdanak se skraćuje iznad pupoljka okrenutog ka spolja. Cela grana uklanja se spolja od zadebljanja, odnosno ogrlice pri osnovi.</desc>
+  <rect x="1" y="1" width="498" height="328" rx="12" fill="#fcfaf3" stroke="#d3cebd"/>
+  <path d="M22 110h456M22 219h456" stroke="#dfd8c8"/>
+  <g fill="none" stroke="#48664b" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M49 83q20-36 60-50l57-9" stroke-width="9"/>
+    <path d="M102 36l-2-14" stroke-width="6"/>
+    <path d="M48 192q35-22 86-40" stroke-width="9"/>
+    <path d="M111 160q-7-13 5-21 11 10 1 19" fill="#48664b" stroke-width="2"/>
+    <path d="M75 310v-63" stroke-width="24"/>
+    <path d="M80 278q12 0 35-9" stroke-width="14"/>
+    <path d="M85 289q13-2 24-12" stroke-width="3"/>
+  </g>
+  <g fill="none" stroke="#a45b48" stroke-width="7" stroke-linecap="round" stroke-dasharray="5 7">
+    <path d="M139 150l42-15"/>
+    <path d="M120 267l64-22"/>
+  </g>
+  <g stroke="#87362b" stroke-width="3.5" stroke-linecap="round">
+    <path d="M128 143l11 19M109 258l13 20"/>
+  </g>
+  <g font-family="system-ui, sans-serif" fill="#26352d" font-size="17">
+    <g font-size="23" font-weight="700">
+      <text x="211" y="37">Sačuvaj</text>
+      <text x="211" y="146">Skrati</text>
+      <text x="211" y="255">Ukloni</text>
+    </g>
+    <text x="211" y="65">Dobro položenu granu</text>
+    <text x="211" y="87">sa rodnom grančicom</text>
+    <text x="211" y="174">Iznad pupoljka</text>
+    <text x="211" y="196">okrenutog ka spolja</text>
+    <text x="211" y="283">Rez ide spolja</text>
+    <text x="211" y="305">od ogrlice grane</text>
+  </g>
+</svg>

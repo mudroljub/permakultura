@@ -15,6 +15,4 @@ Uzmi papir i olovku ili otvori beleške na telefonu. Izaberi jedan prostor koji 
 |---|---|---|---|---|
 | | | | | |
 
-Zadrži promenu ako pomaže i ako možeš tako redovno da radiš. Ako je pri drugoj proveri posao bio drugačijeg obima, zabeleži razliku i ponovi poređenje u sličnim uslovima. Za sistematičnije poređenje koristi [postupak za mali ogled](mali-ogledi.md). [Holmgren, Suština permakulture](https://files.permacultureprinciples.com/downloads/Essence_of_Pc_RS_LAT.pdf)
-
-[Sadržaj priručnika](README.md) · [Posmatraj sunce, vodu i vetar →](posmatranje-mikroklime.md)
+Zadrži promenu ako pomaže i ako možeš tako redovno da radiš. Ako je pri drugoj proveri posao bio drugačijeg obima, zabeleži razliku i ponovi poređenje u sličnim uslovima. Za sistematičnije poređenje koristi [postupak za mali ogled](mali-ogledi.md).

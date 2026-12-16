@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 416" role="img" aria-labelledby="title desc">
+  <title id="title">Dva oblika voćne živice</title>
+  <desc id="desc">Slobodni rodni žbunovi imaju širi pojas i stazu za berbu. U red na žici staju uži vezani izdanci, uz slobodan prolaz.</desc>
+  <rect width="560" height="416" rx="16" fill="#f7f4e9"/>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#405a4e"/></marker>
+    <marker id="blue" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#2d7180"/></marker>
+    <marker id="sun" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="#b1671f"/></marker>
+  </defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="25" y="37" font-size="24" font-weight="700">Slobodno rastući žbunovi</text>
+    <rect x="25" y="62" width="510" height="107" rx="9" fill="#e2d1b8" stroke="none" stroke-width="2"/>
+    <path d="M35 162H528" fill="none" stroke="#9b7a58" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="110" cy="122" r="33" fill="#7f9c6b"/>
+    <circle cx="102" cy="115" r="4" fill="#76536c"/>
+    <circle cx="119" cy="132" r="5" fill="#76536c"/>
+    <circle cx="165" cy="115" r="37" fill="#63865a"/>
+    <circle cx="157" cy="108" r="4" fill="#76536c"/>
+    <circle cx="174" cy="125" r="5" fill="#76536c"/>
+    <circle cx="228" cy="125" r="28" fill="#7f9c6b"/>
+    <circle cx="220" cy="118" r="4" fill="#76536c"/>
+    <circle cx="237" cy="135" r="5" fill="#76536c"/>
+    <circle cx="309" cy="110" r="42" fill="#63865a"/>
+    <circle cx="301" cy="103" r="4" fill="#76536c"/>
+    <circle cx="318" cy="120" r="5" fill="#76536c"/>
+    <circle cx="370" cy="122" r="32" fill="#7f9c6b"/>
+    <circle cx="362" cy="115" r="4" fill="#76536c"/>
+    <circle cx="379" cy="132" r="5" fill="#76536c"/>
+    <circle cx="448" cy="122" r="31" fill="#63865a"/>
+    <circle cx="440" cy="115" r="4" fill="#76536c"/>
+    <circle cx="457" cy="132" r="5" fill="#76536c"/>
+    <text x="30" y="197" font-size="19">Čuvaj pristup rodnim granama.</text>
+    <path d="M25 220H535" fill="none" stroke="#d4d9cc" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="25" y="254" font-size="24" font-weight="700">Uzak rodni red na žici</text>
+    <rect x="25" y="274" width="510" height="88" rx="9" fill="#e2d1b8" stroke="none" stroke-width="2"/>
+    <path d="M102 288V356M464 288V356" fill="none" stroke="#80533a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M104 303H462M104 329H462" fill="none" stroke="#65756b" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M144 351V323M144 338l-11 -8M144 333l12 -9" fill="none" stroke="#4e7d51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="134" cy="329" r="4" fill="#4e7d51"/>
+    <circle cx="155" cy="324" r="5" fill="#4e7d51"/>
+    <path d="M208 351V323M208 338l-11 -8M208 333l12 -9" fill="none" stroke="#4e7d51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="198" cy="329" r="4" fill="#4e7d51"/>
+    <circle cx="219" cy="324" r="5" fill="#4e7d51"/>
+    <path d="M272 351V323M272 338l-11 -8M272 333l12 -9" fill="none" stroke="#4e7d51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="262" cy="329" r="4" fill="#4e7d51"/>
+    <circle cx="283" cy="324" r="5" fill="#4e7d51"/>
+    <path d="M337 351V323M337 338l-11 -8M337 333l12 -9" fill="none" stroke="#4e7d51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="327" cy="329" r="4" fill="#4e7d51"/>
+    <circle cx="348" cy="324" r="5" fill="#4e7d51"/>
+    <path d="M401 351V323M401 338l-11 -8M401 333l12 -9" fill="none" stroke="#4e7d51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="391" cy="329" r="4" fill="#4e7d51"/>
+    <circle cx="412" cy="324" r="5" fill="#4e7d51"/>
+    <path d="M138 309L150 297M203 309L220 296M269 312L282 293M331 312L345 296M393 315L417 296" fill="none" stroke="#4e7d51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <text x="30" y="395" font-size="19">Ostavi prolaz za vezivanje, berbu i rez.</text>
+  </g>
+</svg>

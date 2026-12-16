@@ -10,7 +10,7 @@ Za veću zalihu pogledaj [dovod, zaptivanje i preliv iskopanog bazena od 5 do 10
 
 `Priliv (l) = tlocrtna površina krova (m²) × padavine (mm) × koeficijent oticanja`
 
-Jedan milimetar kiše na kvadratnom metru daje jedan litar pre gubitaka. Za račun koristi tlocrt samo onog dela krova koji se sliva ka odabranom oluku. Koeficijent zavisi od pokrivača i stanja oluka. Ako imaš kišomer i oznake zapremine na rezervoaru, uporedi procenu sa promenom zapremine tokom kiše bez upotrebe vode i bez preliva. [FAO, skupljanje kišnice sa krova](https://www.fao.org/family-farming/detail/en/c/1619225/)
+Jedan milimetar kiše na kvadratnom metru daje jedan litar pre gubitaka. Za račun koristi tlocrt samo onog dela krova koji se sliva ka odabranom oluku. Koeficijent zavisi od pokrivača i stanja oluka. Ako imaš kišomer i oznake zapremine na rezervoaru, uporedi procenu sa promenom zapremine tokom kiše bez upotrebe vode i bez preliva.
 
 ### Dimenzionisanje rezervoara
 
@@ -22,16 +22,16 @@ Jedan milimetar kiše na kvadratnom metru daje jedan litar pre gubitaka. Za rač
 
 ![Put kišnice od oluka preko odvajača prve kiše u rezervoar, sa posebnim prelivom i odvodom ka navodnjavanju](slike/tok-kisnice.svg)
 
-**Gotovo rešenje** je zatvoreno bure ili cisterna sa priključcima, mrežicom i prikladnim odvojnikom. **Uradi sam** možeš preurediti čisto bure poznatog porekla koje je držalo prehrambeni sadržaj. Ugradi slavinu sa prirubnicom iznad dna, odvojeni preliv pri vrhu i poklopac sa mrežicom na otvorima. Za odvajač prve vode postavi T-spoj sa vertikalnom komorom koja se prazni i čisti sa dna. Najpre pusti vodu kroz sklop i proveri da li se komora puni pre ulaska vode u bure, a zatim napuni bure do preliva i pregledaj spojeve i ispust. [Oregon State University Extension, izvedba odvajača prve kiše](https://extension.oregonstate.edu/catalog/em-9101-harvesting-rainwater-use-garden) · [University of Minnesota Extension, postavljanje bureta](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/rain-barrels)
+**Gotovo rešenje** je zatvoreno bure ili cisterna sa priključcima, mrežicom i prikladnim odvojnikom. **Uradi sam** možeš preurediti čisto bure poznatog porekla koje je držalo prehrambeni sadržaj. Ugradi slavinu sa prirubnicom iznad dna, odvojeni preliv pri vrhu i poklopac sa mrežicom na otvorima. Za odvajač prve vode postavi T-spoj sa vertikalnom komorom koja se prazni i čisti sa dna. Najpre pusti vodu kroz sklop i proveri da li se komora puni pre ulaska vode u bure, a zatim napuni bure do preliva i pregledaj spojeve i ispust.
 
-- Mrežica na oluku zadržava lišće. Odvajač prve kiše skreće početni, zaprljani deo oticanja. Rezervoar zatvori, zaštiti od svetla i stavi mrežicu protiv komaraca na otvore. Drži instalaciju odvojenu od pijaće vode. Krovsku kišnicu iz običnog rezervoara koristi za ukrasne biljke. Za povrće i druge jestive biljke prednost daj vodi poznatog kvaliteta, naročito kada zalivanje kvasi deo koji se jede. [CDC, skupljanje kišnice](https://www.cdc.gov/drinking-water/about/collecting-rainwater-and-your-health-an-overview.html) · [University of Minnesota Extension, upotreba vode iz bureta](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/rain-barrels)
+- Mrežica na oluku zadržava lišće. Odvajač prve kiše skreće početni, zaprljani deo oticanja. Rezervoar zatvori, zaštiti od svetla i stavi mrežicu protiv komaraca na otvore. Drži instalaciju odvojenu od pijaće vode. Krovsku kišnicu iz običnog rezervoara koristi za ukrasne biljke. Za povrće i druge jestive biljke prednost daj vodi poznatog kvaliteta, naročito kada zalivanje kvasi deo koji se jede.
 - Izaberi rezervoar poznatog porekla i sadržaja. Pun rezervoar od 1.000 l nosi oko tonu vode, uz sopstvenu masu. Postavi ga na ravnu, nosivu osnovu. Za podignut rezervoar proveri nosivost i stabilnost postolja.
-- Ostavi pristup poklopcu, filteru, odvodu za čišćenje i prelivu. Pregledaj ih posle jakih kiša. Pred mraz isprazni izložene delove prema uputstvu proizvođača. Ako odvajaš bure, zadrži odvod oluka od objekta. [University of Minnesota Extension, održavanje bureta](https://extension.umn.edu/garden-and-home/yard-and-garden/gardening-in-minnesota/rain-barrels)
+- Ostavi pristup poklopcu, filteru, odvodu za čišćenje i prelivu. Pregledaj ih posle jakih kiša. Pred mraz isprazni izložene delove prema uputstvu proizvođača. Ako odvajaš bure, zadrži odvod oluka od objekta.
 
 ### Preliv i proba sistema
 
-1. Utvrdi kuda će otići sav dotok kad je rezervoar pun. Kod odvojnika koji vraća vodu u oluk, prati izlaz oluka. Kod zasebnog preliva, proveri da li cev i završetak mogu propustiti očekivani dotok. Za prelaz od oluka direktno u bure, University of Nebraska–Lincoln kao polaznu meru navodi otvor preliva približno veličine dovodnog oluka. Kod više dovoda, duge cevi ili većeg krovnog sliva proveri kapacitet celog puta vode. [University of Nebraska–Lincoln Extension, preliv bureta](https://extensionpubs.unl.edu/publication/g2220/na/html/view)
-2. Odredi stabilno prijemno mesto dalje od objekata, prolaza i susednog zemljišta. Proveri i kuda voda ide iz tog mesta kada se zemlja zasiti. [Virginia Cooperative Extension, odvod viška iz bureta](https://www.pubs.ext.vt.edu/content/dam/pubs_ext_vt_edu/spes/spes-10/SPES-609.pdf#page=2)
+1. Utvrdi kuda će otići sav dotok kad je rezervoar pun. Kod odvojnika koji vraća vodu u oluk, prati izlaz oluka. Kod zasebnog preliva, proveri da li cev i završetak mogu propustiti očekivani dotok. Za prelaz od oluka direktno u bure, University of Nebraska–Lincoln kao polaznu meru navodi otvor preliva približno veličine dovodnog oluka. Kod više dovoda, duge cevi ili većeg krovnog sliva proveri kapacitet celog puta vode.
+2. Odredi stabilno prijemno mesto dalje od objekata, prolaza i susednog zemljišta. Proveri i kuda voda ide iz tog mesta kada se zemlja zasiti.
 3. Propuštanjem vode kroz kaptažu ili odvojnik pri punom rezervoaru proveri put preliva. Sa bezbednog mesta nakon prvog jačeg pljuska pogledaj spojeve, temelj, izlaz i tlo nizvodno. Podlivanje i brazde traže korekciju trase, izlaza ili kapaciteta.
 
 ## Voda u zemlji

@@ -4,9 +4,9 @@ Propisi i iznosi podsticaja se menjaju svake godine. Ovaj dokument daje mapu: **
 
 ## 1. Registracija poljoprivrednog gazdinstva (RPG)
 
-- Zahtev za upis u **Registar poljoprivrednih gazdinstava** podnosi se elektronski kroz eAgrar. U prijavu unesi podatke o parcelama, kulturama i životinjama prema uputstvu. [UAP, postupak upisa](https://uap.gov.rs/cesta-pitanja/)
+- Zahtev za upis u **Registar poljoprivrednih gazdinstava** podnosi se elektronski kroz eAgrar. U prijavu unesi podatke o parcelama, kulturama i životinjama prema uputstvu.
 - Upis je uslov za podsticaje, za prodaju na pijaci kao poljoprivredni proizvođač i za većinu programa.
-- Obnovu za tekuću godinu podnesi preko eAgrara. Za podsticaje proveri rok i uslove konkretnog poziva. [UAP, obnova registracije](https://uap.gov.rs/poziv-poljoprivrednim-proizvodjacima-da-obnove-registracije-gazdinstava-za-tekucu-godinu/)
+- Obnovu za tekuću godinu podnesi preko eAgrara. Za podsticaje proveri rok i uslove konkretnog poziva.
 - Fizičko lice može imati porodično poljoprivredno gazdinstvo bez osnivanja firme.
 
 ## 2. Podsticaji
@@ -28,7 +28,7 @@ Propisi i iznosi podsticaja se menjaju svake godine. Ovaj dokument daje mapu: **
 - **Period konverzije:** za višegodišnje zasade (voće) okvirno 3 godine pre nego što se plodovi prodaju kao organski. Za to vreme se radi po pravilima i vodi evidencija.
 - Dozvoljena sredstva su na posebnoj listi (npr. bakar u ograničenoj količini, sumpor, kaolin, Bacillus thuringiensis).
 - Sertifikacija košta (godišnja kontrola), pa se za malo imanje isplati samo ako se prodaje kao organsko po višoj ceni. Za sopstvene potrebe permakulturni voćnjak može raditi organski bez sertifikata, samo ne sme da se prodaje sa oznakom „organsko”.
-- Za stavljanje proizvoda u promet pod oznakom „organski proizvod” potreban je važeći sertifikat ovlašćene kontrolne organizacije. [Direkcija za nacionalne referentne laboratorije, organska oznaka](https://www.dnrl.minpolj.gov.rs/lat/o_nama/organska/nacionalni_znak.html)
+- Za stavljanje proizvoda u promet pod oznakom „organski proizvod” potreban je važeći sertifikat ovlašćene kontrolne organizacije.
 
 ## 4. Prodaja
 
@@ -47,10 +47,3 @@ Propisi i iznosi podsticaja se menjaju svake godine. Ovaj dokument daje mapu: **
 - **Paljenje biljnih ostataka:** proveri važeće zabrane i uslove kod lokalne nadležne službe pre bilo kakvog paljenja na otvorenom. Za upotrebu već pripremljenog proizvoda vidi [biougalj u zemljištu](biougalj.md).
 - **Životinje:** registracija gazdinstva kod veterinarske službe i obeležavanje grla; vidi [zivotinje.md](zivotinje.md).
 - **Prečica:** većinu ovih pitanja može da odgovori lokalna PSS ili savetodavac iz Instituta za primenu nauke u poljoprivredi (IPN), koji koordinira savetodavnu službu.
-
-## Zvanični izvori
-
-- Ministarstvo poljoprivrede, šumarstva i vodoprivrede – [minpolj.gov.rs](https://www.minpolj.gov.rs/)
-- Uprava za agrarna plaćanja – [uap.gov.rs](https://uap.gov.rs/)
-- Upis i obnova registracije poljoprivrednog gazdinstva [eAgrar, uputstvo i pristup registru](https://eagrar.gov.rs/vest/sr/81/krece-prijavljivanje-u-elektronski-registar-poljoprivrednih-gazdinstava-.php)
-- Poljoprivredna savetodavna i stručna služba Srbije – [psss.rs](https://www.psss.rs/)

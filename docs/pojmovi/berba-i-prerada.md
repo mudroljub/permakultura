@@ -33,5 +33,3 @@ Pojmovi za čuvanje plodova, proizvodnju rakije i vina i planiranje prerade arom
 - **Hidrolat, cvetna voda** (hydrosol, aromatic water) — vodena frakcija destilacije koja sadrži rastvorene mirisne sastojke.
 - **Uljani macerat** (infused oil, oil macerate) — biljno ulje u kome je odstajao biljni materijal kako bi deo njegovih sastojaka prešao u ulje.
 - **Prinos ulja** (essential oil yield) — količina dobijenog ulja u odnosu na masu sirovine. Za poređenje rezultata zabeleži jedinicu i da li je sirovina merena sveža ili suva.
-
-Dalje čitanje: [Od berbe do skladišta](../berba-i-prerada.md) · [Prerada voća](../prerada-voca.md) · [Vino](../vino.md) · [Rakija](../rakija.md) · [Mešane rakije](../mesane-rakije.md) · [Gajenje aromatičnog bilja](../aromaticno-bilje.md)

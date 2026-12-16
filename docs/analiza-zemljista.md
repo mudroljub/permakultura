@@ -1,19 +1,19 @@
 # Uzorkovanje i analiza zemljišta
 
-Pripremi čistu lopatu ili sondu, kantu, kese i etikete. Pre uzorkovanja reci laboratoriji šta gajiš ili nameravaš da sadiš. Dogovori dubinu, broj poduzoraka, potrebnu količinu, pakovanje i koje analize ulaze u nalaz. Traži teksturu ako želiš da saznaš udeo peska, praha i gline. [PSSS, agrohemijska analiza zemljišta](https://www.psss.rs/forums/topic/agrohemijska-analiza-zemljista/)
+Pripremi čistu lopatu ili sondu, kantu, kese i etikete. Pre uzorkovanja reci laboratoriji šta gajiš ili nameravaš da sadiš. Dogovori dubinu, broj poduzoraka, potrebnu količinu, pakovanje i koje analize ulaze u nalaz. Traži teksturu ako želiš da saznaš udeo peska, praha i gline.
 
 ## Uzmi uzorak za svaki deo koji želiš da oceniš
 
 1. Na skici odvoji površine sa različitim nagibom, tipom tla ili prethodnom negom. Ako ispituješ zašto biljke na jednom delu zaostaju, izdvoji taj deo i posebno uzorkuj deo gde napreduju.
 2. Uzmi poduzorke u cik-cak hodu. Pomešaj samo poduzorke iste zone i iste dubine. Upadljivo drugačije tačke, poput mesta na kome je stajala gomila komposta, uzorkuj zasebno kad su predmet provere.
 3. Za višegodišnje zasade PSSS navodi odvojene uzorke sa 0–30 i 30–60 cm. Ako naiđeš na kamen ili tvrdi sloj, upiši stvarnu dubinu i pitaj laboratoriju kako da postupiš.
-4. Obeleži uzorak oznakom zone, dubinom i datumom. Laboratoriji prijavi prethodnu kulturu, planiranu sadnju i poznate skorašnje dodatke zemljištu. [PSSS, uzorkovanje](https://www.psss.rs/forums/topic/agrohemijska-analiza-zemljista/)
+4. Obeleži uzorak oznakom zone, dubinom i datumom. Laboratoriji prijavi prethodnu kulturu, planiranu sadnju i poznate skorašnje dodatke zemljištu.
 
 ![Cik-cak uzorkovanje u dve zone sa odvojenim zbirnim uzorcima po dubini](slike/uzorkovanje-zemljista.svg)
 
 ## Pročitaj nalaz pre kupovine dodataka zemljištu
 
-Najpre proveri oznaku uzorka i dubinu, zatim prepiši vrednost, jedinicu i metodu ako je navedena. Ako porediš dva nalaza, koristi istu dubinu i istu metodu. Laboratorijske oznake za pristupačni fosfor i kalijum tumače se prema korišćenoj metodi i kulturi. [PSS Subotica, tumačenje agrohemijske analize](https://pss-subotica.rs/dokumenti/PSS_2021/03-SEPT/Tumacenje%20rezultata%20analize%20zemljista.pdf) · [UMN Extension, čitanje nalaza zemljišta](https://extension.umn.edu/agriculture/crop-production/nutrient-management-for-minnesota-crops/understanding-the-soil-test-report)
+Najpre proveri oznaku uzorka i dubinu, zatim prepiši vrednost, jedinicu i metodu ako je navedena. Ako porediš dva nalaza, koristi istu dubinu i istu metodu. Laboratorijske oznake za pristupačni fosfor i kalijum tumače se prema korišćenoj metodi i kulturi.
 
 | Stavka nalaza | Šta prepisati | Šta proveriti pre rada |
 |---|---|---|

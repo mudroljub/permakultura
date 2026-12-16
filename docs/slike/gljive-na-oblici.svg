@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 318" role="img" aria-labelledby="title desc">
+  <title id="title">Raspored rupica na oblici</title>
+  <desc id="desc">Rupe za micelijum na zdravoj oblici raspoređene su naizmenično. Otvori se posle punjenja pokrivaju.</desc>
+  <rect width="540" height="318" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#40594d"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#337180"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="24" y="38" font-size="23" font-weight="700">Oblica sa sačuvanom korom</text>
+    <rect x="64" y="104" width="376" height="108" rx="8" fill="#a27b5e"/>
+    <ellipse cx="427" cy="158" rx="47" ry="54" fill="#d9b287"/>
+    <ellipse cx="428" cy="158" rx="35" ry="40" fill="#c99769"/>
+    <ellipse cx="426" cy="157" rx="26" ry="30" fill="#ddbb95"/>
+    <circle cx="94" cy="127" r="6" fill="#4e4b38"/>
+    <circle cx="153" cy="127" r="6" fill="#4e4b38"/>
+    <circle cx="212" cy="127" r="6" fill="#4e4b38"/>
+    <circle cx="271" cy="127" r="6" fill="#4e4b38"/>
+    <circle cx="330" cy="127" r="6" fill="#4e4b38"/>
+    <circle cx="122" cy="160" r="6" fill="#4e4b38"/>
+    <circle cx="181" cy="160" r="6" fill="#4e4b38"/>
+    <circle cx="240" cy="160" r="6" fill="#edc578"/>
+    <circle cx="299" cy="160" r="6" fill="#4e4b38"/>
+    <circle cx="358" cy="160" r="6" fill="#4e4b38"/>
+    <circle cx="94" cy="193" r="6" fill="#4e4b38"/>
+    <circle cx="153" cy="193" r="6" fill="#4e4b38"/>
+    <circle cx="212" cy="193" r="6" fill="#4e4b38"/>
+    <circle cx="271" cy="193" r="6" fill="#4e4b38"/>
+    <circle cx="330" cy="193" r="6" fill="#4e4b38"/>
+    <text x="25" y="85" font-size="20" >Naizmenični redovi</text>
+    <path d="M203 89L213 120" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="142" y="250" font-size="20" >Popuni i zatvori voskom</text>
+    <path d="M257 229L243 169" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="270" y="291" font-size="19" text-anchor="middle">Označi soj, drvo i datum.</text>
+  </g>
+</svg>

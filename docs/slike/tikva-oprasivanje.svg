@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 299" role="img" aria-labelledby="title desc">
+  <title id="title">Ručno oprašivanje tikve</title>
+  <desc id="desc">Ženski cvet ima zadebljanje ispod cveta. Polen se prenosi sa odabranog muškog cveta.</desc>
+  <rect width="540" height="299" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#40594d"/></marker><marker id="b" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#337180"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="25" y="36" font-size="23" font-weight="700">Prepoznaj cvetove na tikvi</text>
+    <text x="146" y="79" font-size="21" text-anchor="middle">Muški cvet</text>
+    <text x="398" y="79" font-size="21" text-anchor="middle">Ženski cvet</text>
+    <path d="M147 226V155M397 226V169" fill="none" stroke="#578353" stroke-width="7" stroke-linecap="round" stroke-linejoin="round" />
+    <ellipse cx="397" cy="181" rx="23" ry="29" fill="#578353"/>
+    <path d="M146 163Q112 163 89 112L121 118L146 102L170 118L205 112Q182 163 146 163Z" fill="#e4b355"/>
+    <path d="M397 157Q361 157 344 111L371 116L397 101L422 117L448 112Q431 155 397 157Z" fill="#e4b355"/>
+    <circle cx="146" cy="137" r="8" fill="#9a612c"/>
+    <circle cx="397" cy="133" r="8" fill="#9a612c"/>
+    <path d="M221 132H315" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="268" y="118" font-size="18" text-anchor="middle">Polen</text>
+    <text x="411" y="232" font-size="17" >Zametak ploda</text>
+    <path d="M444 215L418 194" fill="none" stroke="#40594d" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#a)"/>
+    <text x="271" y="272" font-size="20" text-anchor="middle">Zaštiti i označi oprašeni ženski cvet.</text>
+  </g>
+</svg>

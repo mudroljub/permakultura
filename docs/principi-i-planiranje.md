@@ -1,52 +1,88 @@
-# Osnovna načela i analiza placa
+# Kako povezati delove domaćinstva
 
-## Tri etička načela
+<span id="osnovna-načela-i-analiza-placa"></span>
 
-Briga o zemlji, briga o ljudima i pravedna podela viškova (vraćanje viška u sistem). U voćnjaku to znači: ne trošiti zemlju brže nego što se obnavlja, ne praviti sistem koji ne možeš da održavaš i vraćati organsku materiju (lišće, orezano granje, ostatke) nazad u zemlju.
+Uzmi skicu terena, olovku, metar i dva lista papira. Odaberi jedan rezultat koji želiš, na primer voće za preradu, sadnice za sadnju ili berbu aromatičnog bilja. Zapiši koji se poslovi ponavljaju, odakle dolaze voda i materijal i gde završava ono što ubereš. Ako imaš više namena, stavi ih na istu skicu i pogledaj šta mogu da dele.
 
-## Načela dizajna koja se najčešće koriste
+Permakulturni pristup koristi te veze pri izboru rasporeda. Postojeća živica, na primer, može da ublaži vetar i obezbedi stanište. Njena odrasla krošnja istovremeno utiče na količinu svetla i vode koju dobijaju susedne biljke. Položaj jednog pojasa zato biraš zajedno sa položajem zasada, prilaza i zalivanja.
 
-- **Posmatraj pre nego što deluješ.** Zabeleži uslove kroz više sezona i kreni sa probnim redom na delu koji već dovoljno poznaješ.
-- **Uhvati i sačuvaj energiju.** Kiša, sunce, organska materija: zadrži ih na placu.
-- **Svaki element ima više funkcija, svaka funkcija ima više elemenata.** Živa ograda je i vetrobran, i hrana za pčele, i stanište za ptice; vodu ne daje samo jedna cisterna nego i jarci, malč i bara.
-- **Mala i spora rešenja.** Posadi deo placa, nauči, pa proširi.
-- **Koristi ivice i raznovrsnost.** Prelazi između šume, livade i vode su najproduktivniji.
-- **Bez otpada.** Orezano granje postaje malč ili hugel lehe, lišće ostaje pod krošnjom.
+Za redosled provere na dva različita terena koristi [Uređenje domaćinstva kroz više sezona](primeri-uredjenja-domacinstva.md).
 
-## Analiza placa (šta zapisati)
+<span id="analiza-placa-šta-zapisati"></span>
+<span id="sektori"></span>
 
-| Šta | Kako | Zašto je važno |
+## Napravi skicu terena
+
+1. **Počni od postojećeg.** Ucrtaj sever, granice, kuću, ulaz, izvore vode i postojeće staze, stabla i živice. Obiđi prostor i prođi put kojim stvarno nosiš alat, vodu ili berbu. Označi gde moraš da zaobilaziš prepreku ili gde se pri radu gazi mokro tlo. To možeš proveriti tokom [prvog obilaska](osnove-permakulture.md).
+2. **Na kopiji skice označi uslove.** Ucrtaj senke u nekoliko delova dana, pravac jakog vetra, put vode posle kiše, udubljenja i mesta gde se zadržava mraz. Zapiši datum. Ponavljaj opažanja kada se uslovi promene. Najpre [posmatraj mikroklimu](posmatranje-mikroklime.md), a tamo gde visina menja raspored izmeri [nagib i izohipse](uredjenje-padina.md#izmeri-nagib-i-obeleži-izohipse). U proceni mrazišta proveri gde hladan vazduh može da otiče.
+3. **Odvoji merenja od procena.** Punu širinu budućih krošnji proceni prema vrsti, podlozi ili sorti. Ucrtaj očekivanu senku i obeleži je kao procenu. Zabeleži gde već raste različita vegetacija, pa vlagu, dubinu korena i zbijenost proveri na terenu. Za neujednačene delove uzmi [odvojene uzorke zemljišta](analiza-zemljista.md).
+
+![Dve skice iste površine. Na prvoj se ucrtavaju postojeće staze, drveće i izvor vode. Na drugoj se dodaju vetar, tok vode i buduća senka pre izbora položaja.](slike/skica-domacinstva.svg)
+
+## Poveži ono što može da deli prostor ili resurs
+
+Za svaki deo napiši šta mu treba i šta može da pruži drugom delu. Na skici strelicama spoji samo veze koje možeš da objasniš. Uz svaku napiši šta treba da proveriš.
+
+| Šta već imaš ili planiraš | Gde tražiš vezu | Šta proveriš pre odluke |
 |---|---|---|
-| Nagib i izohipse | vodena libela, A-ram ili laserski nivelir; ili karta sa izohipsama | određuje kuda teče voda i gde idu jarci (swale) |
-| Mrazišta | gde se ujutru u proleće zadržava inje i magla | kasni mraz uništava cvet; osetljive vrste (kajsija, breskva) nikad u najnižu tačku |
-| Vetar | pravac dominantnih i olujnih vetrova | gde ide vetrozaštitni pojas |
-| Sunce | senke zgrada i drveća u različita doba godine | voće traži bar 6–8 sati sunca leti |
-| Voda | gde stoji posle kiše, gde je suvo; postoji li izvor, bunar, krov | plan vode i izbor vrsta za vlažna mesta |
-| Zemljište | analiza u laboratoriji + test lopatom (vidi [zemljiste.md](zemljiste.md)) | pH, humus, tekstura, zbijenost |
-| Postojeće biljke | šta raste samo od sebe | daje tragove o vlažnosti i ranijem korišćenju, koje proveri analizom i pregledom tla |
-| Pristup | putevi, kapija, gde staje traktor ili kolica | zone i staze se crtaju prema svakodnevnom kretanju |
+| Krov i mesto za skupljanje vode | Zajednički izvor za više delova zasada | Raspoloživu vodu u sušnom periodu, pristup filteru i put preliva. Ritam zalivanja odvoji kad se potrebe razlikuju. |
+| Postojeće drveće ili živica | Zaklon od vetra i stanište uz zasad | Sa koje strane stiže štetan vetar, gde će pasti senka i da li krošnja ili koren ograničavaju susedne kulture. |
+| Trava u međuredu ili pojas cvetnica | Pokrov tla, cvet za insekte i prolaz kada je tlo nosivo | Vreme cvetanja, način košenja, prolaz i konkurenciju za vodu uz mlade sadnice. |
+| Zdravo lišće, trava i biljni ostaci | Pokrivanje tla ili kompost | Šta može bezbedno u kompost ili pod biljke, gde stoji i koliko često ga prenosiš. |
+| Prilaz i radna površina | Alat, pregled rasada, istovar i berba | Da li isti prolaz mogu koristiti ljudi i kolica kad su krošnje odrasle i kada je berba u toku. |
 
-## Zone
+Važne potrebe proveri i kada jedna veza zakaže. Za vodu proceni šta se dešava kad nema nove kiše, a mlad zasad i rasadnik istovremeno traže zalivanje. Ako zaliha tada ne pokriva planirani obim, smanji probnu površinu, promeni ritam po zonama ili obezbedi dopunu. Vlažnost tla proveri pre nego što proceniš koliko treba dodati.
 
-Zone se raspoređuju prema tome koliko često tamo ideš:
+<span id="zone"></span>
+<span id="plan-rasporeda"></span>
 
-- **Zona 1** (uz kuću ili ulaz): bašta, začinsko bilje, bobičasto voće, rasadnik.
-- **Zona 2**: voćnjak koji obilaziš nekoliko puta nedeljno, kokoške, kompost.
-- **Zona 3**: veće površine voća i orašastih plodova, ispaša.
-- **Zona 4–5**: šumarak, divlji pojas za ptice i korisne insekte, ogrev.
+## Uporedi rasporede pre sadnje
 
-## Sektori
+Napravi bar dve verzije iste skice. Mesta koja često obilaziš rasporedi prema stvarnom putu od ulaza, vode i alata. To je upotreba **zona**. Zabeleži broj odlazaka tokom dana ili nedelje. Obiđi oba zamišljena rasporeda sa kolicima ili opremom koju koristiš. Na oba ucrtaj senku odraslih krošnji i smerove spoljašnjih uticaja, odnosno **sektore**.
 
-Na planu ucrtaj strelice za spoljne uticaje: sunce (leto/zima), vetar, mraz koji se sliva niz padinu, voda, požar, pogled, buka. Elementi se onda postavljaju tako da ih koriste ili od njih štite (npr. vetrobran na strani olujnog vetra, osetljive vrste iznad mrazišta).
+| Raspored za probu | Kada ima smisla | Šta može da ga ograniči |
+|---|---|---|
+| Rasad i ostali česti poslovi uz zajedničko radno mesto | Lako dolaziš do vode, pribora i klupa, a berba ima slobodan put do istovara. | Prostor postaje tesan, bilo zbog odraslih krošnji, bilo tokom prijema sadnica i berbe. |
+| Zajednički izvor vode, zasadi razdvojeni prema mikroklimi | Osunčan i ocedit deo odgovara aromatičnom bilju, a rasadnik je pristupačan i ima uslove za pojedine faze nege. | Razvod je duži. Uporedi visinsku razliku, prohodnost i stvarni protok na krajevima pri niskom nivou vode. |
+| Dopuna oko postojećeg zasada ili živice | Već imaš zdrav zasad, zaklon i prolaz koji rade. Dodaj jedan pojas bilja ili mali deo za rasad. | Odrasla stabla mogu da smanje osunčanost ili da troše vodu u zoni novih biljaka. |
 
-## Plan rasporeda
+Poređenje počni od uslova koji odlučuju da li je raspored upotrebljiv. Ako se u nekoj varijanti voda zadržava kraj osetljivih biljaka, nema prostora za kolica ili se redovno gubi potrebno svetlo, promeni položaj tog dela. Između preostalih varijanti uporedi dužinu prolaza, broj odlazaka sa teretom, potrebu za opremom i koliko koristi već postojeći zaklon, pokrov ili izvor vode.
 
-- Na padini planiraj smer redova prema eroziji, oticanju, bezbednom prolazu i osunčanosti. Izohipse su početna orijentacija. Proveri gde preliv i hladan vazduh mogu da napuste parcelu.
-- Razmak zavisi od vrste, podloge i uzgojnog oblika. Kao početna orijentacija za snažnije i slabije podloge: patuljasta podloga 1,5–3 m, srednja 3–5 m, bujna (sejanac) 6–10 m. Između redova ostavi prolaz za kosačicu ili kolica.
-- Visoke vrste (orah, kesten, kruška na sejancu) na severnu stranu, da ne zasenjuju niže.
-- Orah ne sadi blizu jabuka i paradajza: lišće i koren luče juglon koji im smeta.
-- Ostavi mesta za vetrobran, staze, cisternu i bar jedan „divlji” kutak.
+## Primer sa voćnjakom, rasadnikom i aromatičnim biljem
 
-Za prvi obilazak ponesi skicu parcele i zabeleži datum, padavine prethodnih dana, senke, nivo izvora vode i mesta gde se zadržavaju lokve. U proleće na istoj skici upiši mrazišta i vreme cvetanja postojećih voćaka.
+Na jednoj skici najkraći je put od izvora vode do klupa za rasad i trake lavande. Istom trakom treba da prolaze kolica za berbu, a na skici odrasle krošnje deo trake ostaje u senci. Na drugoj skici klupe ostaju blizu svakodnevnog prolaza, dok je traka lavande pomerena na sunčanu i oceditu ivicu. Sva tri dela mogu da koriste isti izvor ako ima dovoljno vode. Odvojeni ventili omogućavaju da proveriš i prilagodiš ritam za rasadničke posude, mlade voćke i ukorenjeno bilje.
 
-Na skici sa severom i razmerom korisno je obeležiti postojeće zasade, prirodne pravce slivanja vode, pristup i najveće buduće senke krošnji i vetrobrana. Pri poređenju položaja proveri dužinu i visinsku razliku vodova, put preliva, širinu prolaza i izlaz za hladan vazduh. Uporedi minimalne temperature na višoj i nižoj tački tokom iste noći ako procenjuješ rizik od mraza.
+![Veze u primeru. Zajednički izvor napaja tri grane sa zasebnim ventilima. Radno mesto je blizu rasadnika, a traka bilja leži van očekivane senke krošnji voćnjaka.](slike/veze-domacinstva.svg)
+
+Za ruzmarin posebno proveri prezimljavanje. U prvom krugu možeš držati deo biljaka u pokretnim posudama. Izaberi četinarske sadnice prema njihovoj budućoj nameni. Ako deo koristiš za zaklon, ucrtaj odraslu širinu i senku novog pojasa prema voćnjaku i bilju, pa uporedi i mogućnost da zadržiš postojeću živicu. Isti postupak možeš primeniti na drugi skup aktivnosti, na primer na povrtnjak, rasad na malom prostoru i kompost.
+
+## Obeleži na terenu i isprobaj najmanji deo
+
+1. **Obeleži kanapom.** Postavi kočiće na ivice probne leje ili reda i prolaza. Ucrtaj širinu koju će zauzeti odrasla biljka. Prođi od ulaza do najudaljenije tačke koju moraš redovno da obiđeš.
+2. **Pokreni jednu probu.** Izaberi kratak red, nekoliko posuda ili jedan ventil. Pre probe izmeri koliko traje obilazak ili koliko vode stvarno potrošiš. Posle promene ponovi isto merenje u što sličnijim uslovima. Ako meriš vlagu, proveri je kod korena, posebno u posudama i zemlji.
+3. **Proveri kada su uslovi zahtevniji.** Posle pljuska prođi trasu i pogledaj kuda je otišao višak vode. Tokom suše proveri koliko zalivaš i da li zaliha pokriva odabrani obim. Pred sadnju višegodišnjih kultura proveri očekivanu senku i u sezoni kada ti je svetlo najvažnije.
+4. **Prilagodi pa proširi.** Zabeleži šta se popravilo i ko je time dobio još jedan posao. Ako obilazak traje kraće, a tanki razvod ne zaliva poslednje posude, popravi razvod i ponovi probu pre proširenja. Za poređenje malča, zalivanja ili druge pojedinačne mere koristi [mali ogled](mali-ogledi.md).
+
+| Promena koju probaš | Izmeri pre i posle | Šta još proveriš |
+|---|---|---|
+| Premesti klupe ili alat bliže prolazu | Broj odlazaka ili vreme istog obilaska | Da li kolica i dalje prolaze kada su klupe popunjene. |
+| Odvoji ventil za rasad ili probnu traku | Isporučene litre i vlaga u zoni korena | Da li poslednje posude ili biljke dobijaju dovoljno pri uobičajenom radu. |
+| Koristi postojeću živicu kao zaklon | Osunčanost i prirast u uporedivim delovima reda | Mesto gde krošnja pravi senku ili se tlo brže suši uz živicu. |
+
+<span id="tri-etička-načela"></span>
+<span id="načela-dizajna-koja-se-najčešće-koriste"></span>
+
+Pri odluci o proširenju proveri tri ishoda. Da li tlo ostaje pokriveno i voda ima bezbedan izlaz? Da li ljudi mogu da održe taj obim rada kroz sezonu? Koji se zdravi viškovi vraćaju kao pokrov ili kompost, čuvaju za kasnije ili dele? Odgovori pokazuju šta raspored daje i šta traži od onoga ko ga održava.
+
+## Od skice do posla
+
+| Odluka sa skice | Gde je postupak |
+|---|---|
+| Razmakni redove i ostavi prolaz za berbu | [Raspored kultura i radnih prostora](raspored-kultura.md) · [Obnova i sadnja voćnjaka](obnova-vocnjaka.md) |
+| Skupljaj kišnicu i odvoji režime zalivanja | [Skupljanje i čuvanje kišnice](kisnica.md) · [Dimenzionisanje navodnjavanja i bilans vode](navodnjavanje/DIMENZIONISANJE.md) |
+| Iskoristi ili dopuni zaklon i pokrov tla | [Vetrobrani](vetrobrani.md) · [Niže kulture između voćaka](nize-kulture.md) · [Uloga četinara u ekosistemu](uloga-cetinara.md) |
+| Složi kulture koje dele površinu ili napravi jestivi rub | [Združeno gajenje kultura](zdruzeno-gajenje.md) · [Voćne žive ograde](vocne-zive-ograde.md) |
+| Odredi ritam rada u rasadniku i probaj traku aromatičnog bilja | [Rasadnik četinara](rasadnik-cetinara.md) · [Sopstveni rasadnik](rasadnik.md) · [Gajenje aromatičnog bilja](aromaticno-bilje.md) |
+| Produži berbu i proveri koliko pomaže zimsko sunce | [Produženje sezone gajenja](plastenik.md) · [Plastenici](tunelski-plastenici.md) · [Poluukopani staklenici](poluukopani-staklenici.md) |
+| Obezbedi hranu i zaklon za korisne vrste | [Pčele, korisni insekti i ptice](oprasivaci.md) · [Šumska bašta](sumska-basta.md) |
+| Smesti berbu i vrati zdrave biljne ostatke u tlo | [Od berbe do skladišta](berba-i-prerada.md) · [Kućno kompostiranje biljnih ostataka](kucno-kompostiranje.md) |

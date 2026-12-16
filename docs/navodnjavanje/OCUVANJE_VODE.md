@@ -15,7 +15,7 @@
 4. Zadržavanje kišnice. 
 - korita oko stabala (uzdignuto u sredini da drvo ne truli) 
 - rovovi i kanali na kosini. 
-- terase na strmini.
+- [terase na strmini](../uredjenje-padina.md#zemljane-terase-i-potporni-zidovi).
 - kolektorski bazeni.
 
 5. Obrada tla. 

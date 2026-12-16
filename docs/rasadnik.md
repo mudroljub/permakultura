@@ -1,10 +1,12 @@
 # Sopstveni rasadnik
 
+Za izbor biljaka koje ostavljaš za seme i za čuvanje sortnih osobina povrća vidi [Sopstveno seme povrća](sopstveno-seme-povrca.md).
+
 Za povrće pogledaj [proizvodnju rasada od semena do presađivanja](proizvodnja-rasada.md).
 
 Postupci po vrstama su u vodičima za [voćke](razmnozavanje-vocaka.md), [lavandu i ruzmarin](reznice-aromaticnog-bilja.md) i [četinare](rasadnik-cetinara.md).
 
-Izaberi jednu vrstu i način razmnožavanja. Pripremi zdrave matične biljke ili seme, čist alat, etikete i označenu leju ili posude. Veličinu rasadnika odredi prema broju istovremeno zauzetih mesta i ishodu probne ture. [NC State Extension, izbor načina razmnožavanja](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation)
+Izaberi jednu vrstu i način razmnožavanja. Pripremi zdrave matične biljke ili seme, čist alat, etikete i označenu leju ili posude. Veličinu rasadnika odredi prema broju istovremeno zauzetih mesta i ishodu probne ture.
 
 ## 1. Šta rasadnik proizvodi
 
@@ -51,7 +53,7 @@ Orijentacione mere po zonama za oko 150 m²:
 
 ### Seme i stratifikacija
 
-Predtretman biraš prema vrsti i partiji. Vlažna stratifikacija podrazumeva držanje semena u vlažnom supstratu na određenoj temperaturi. Neke vrste traže samo hladnu fazu, a druge i toplu. Gledičija ima tvrd omotač, pa se koristi postupak omekšavanja omotača prema vodiču za vrstu. Za lesku, orah, kesten, glog, šipak, dren, trnjinu i druge drvenaste vrste prvo proveri tačan naziv i režim iz stručnog vodiča. Jesenju setvu zaštiti mrežom od ptica i glodara. [Forest Research, tabela predtretmana i tehnike](https://cdn.forestresearch.gov.uk/2007/08/fcpg018.pdf#page=28) · [Oklahoma State University, seme voćaka i orašastih vrsta](https://extension.okstate.edu/fact-sheets/propagation-of-fruit-and-nuts-by-seed)
+Predtretman biraš prema vrsti i partiji. Vlažna stratifikacija podrazumeva držanje semena u vlažnom supstratu na određenoj temperaturi. Neke vrste traže samo hladnu fazu, a druge i toplu. Gledičija ima tvrd omotač, pa se koristi postupak omekšavanja omotača prema vodiču za vrstu. Za lesku, orah, kesten, glog, šipak, dren, trnjinu i druge drvenaste vrste prvo proveri tačan naziv i režim iz stručnog vodiča. Jesenju setvu zaštiti mrežom od ptica i glodara.
 
 [Koraci setve, stratifikacije i poređenje voćnih vrsta](razmnozavanje-vocaka.md#iz-semena-i-koštica)
 
@@ -62,17 +64,17 @@ Najlakši način za bobičasto voće i deo grmova.
 - Kada: od opadanja lišća do kraja februara.
 - Uzmi zdrav jednogodišnji prut debljine olovke, iseci na 20–25 cm; donji rez odmah ispod pupoljka, gornji koso iznad pupoljka.
 - Pobodi u leju tako da napolju ostanu 1–2 pupoljka, na 10–15 cm u redu; utabaj zemlju, malčiraj.
-- Ovaj postupak koristi se kod ribizle, ogrozda, smokve i pojedinih drugih voćaka. Kod podloga proveri način razmnožavanja za konkretan klon. [RHS, biljne vrste pogodne za odrvenele reznice](https://www.rhs.org.uk/propagation/hardwood-cuttings) · [Odrvenele reznice dunje i belog duda](razmnozavanje-vocaka.md#odrvenele-reznice-dunje-i-belog-duda)
+- Ovaj postupak koristi se kod ribizle, ogrozda, smokve i pojedinih drugih voćaka. Kod podloga proveri način razmnožavanja za konkretan klon. · [Odrvenele reznice dunje i belog duda](razmnozavanje-vocaka.md#odrvenele-reznice-dunje-i-belog-duda)
 
 ### Zelene i poluodrvenjene reznice (letnje)
 
-Odaberi zdrav ovogodišnji izdanak u stadijumu prikladnom za vrstu. Bazu pripremi čistim rezom, ukloni listove koji bi bili u supstratu i umetni reznicu u rastresit, vlažan supstrat. Obezbedi svetliji zaklon bez direktnog sunca i redovno provetravanje. Pre presađivanja proveri da li je koren razvijen. Za lavandu i ruzmarin koristi [postupak po vrstama](reznice-aromaticnog-bilja.md). [NC State Extension, zelene i poluodrvenele reznice](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation)
+Odaberi zdrav ovogodišnji izdanak u stadijumu prikladnom za vrstu. Bazu pripremi čistim rezom, ukloni listove koji bi bili u supstratu i umetni reznicu u rastresit, vlažan supstrat. Obezbedi svetliji zaklon bez direktnog sunca i redovno provetravanje. Pre presađivanja proveri da li je koren razvijen. Za lavandu i ruzmarin koristi [postupak po vrstama](reznice-aromaticnog-bilja.md).
 
 ### Izdanci, položenice i deljenje
 
 - **Izdanci iz korena** kod maline, pasjeg trna, leske i šljive na svom korenu mogu se odvojiti kad imaju razvijen koren. Na kalemljenim biljkama korenski izdanci pripadaju podlozi.
 - **Polegnuti vrh** kupine pričvrsti u vlažnu zemlju i odvoji nakon što razvije koren.
-- **Položenicu** napravi savijanjem niske grane. Pričvrsti deo grane u zemlji, ostavi vrh iznad tla i odvoji je tek po razvoju korena. [NC State Extension, položenice i izdanci](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation)
+- **Položenicu** napravi savijanjem niske grane. Pričvrsti deo grane u zemlji, ostavi vrh iznad tla i odvoji je tek po razvoju korena.
 - **Deljenje:** gavez, rabarbara, vlašac, hajdučka trava; u rano proleće ili jesen.
 
 ### Nagrtanje (matičnjak klonskih podloga)
@@ -102,11 +104,11 @@ Postupak T-okulacije:
 
 1. Izaberi kompatibilnu podlogu u porastu, sa korom koja se lako odvaja, i zdrav zreo pupoljak iz rasta te sezone. Na glatkom delu podloge napravi plitak rez u obliku slova T. Ako se kora ne odvaja, koristi zasebno uputstvo za čip okulaciju.
 2. Izreži pupoljak sa štitom kore, uvedi ga u otvor i fiksiraj trakom za okulaciju prema tipu trake. Obeleži datum, sortu i podlogu.
-3. Po srastanju pregledaj da li je pupoljak živ, spoj čvrst, bez isušivanja ili usecanja trake. Pre početka rasta ukloni vezu ako se ne raspada sama i, prema postupku za izabranu vrstu i termin, preusmeri rast na primljeni pupoljak. Kada novi izdanak krene, uklanjaj konkurentne izdanke podloge. [NC State Extension, T-okulacija, čip okulacija i nega spoja](https://content.ces.ncsu.edu/extension-gardener-handbook/13-propagation)
+3. Po srastanju pregledaj da li je pupoljak živ, spoj čvrst, bez isušivanja ili usecanja trake. Pre početka rasta ukloni vezu ako se ne raspada sama i, prema postupku za izabranu vrstu i termin, preusmeri rast na primljeni pupoljak. Kada novi izdanak krene, uklanjaj konkurentne izdanke podloge.
 
 Pravila koja odlučuju o uspehu: oštar nož, čiste ruke, kambijum podloge i plemke se moraju poklopiti bar sa jedne strane, spoj čvrsto vezan i zaštićen od isušivanja (voskom za kalemljenje), traka se olabavi kad spoj nabrekne.
 
-Za svaku sortu proveri potvrđenu podlogu, naročito kada podloga i plemka pripadaju različitim vrstama. Deo sorti kruške traži međukalem na dunji. Izbor podloge za šljivu, breskvu, kajsiju, trešnju i višnju takođe zavisi od konkretne kombinacije i uslova sadnje. [UC ANR, tabela kompatibilnosti i izuzeci](https://ucanr.edu/sites/default/files/2026-03/Propagation%20of%20Temperate-Zone%20Fruit%20Plants_21103.pdf#page=29) · [Kalemljenje i okulacija voćaka, korak po korak](razmnozavanje-vocaka.md#kalemljenje-i-okulacija)
+Za svaku sortu proveri potvrđenu podlogu, naročito kada podloga i plemka pripadaju različitim vrstama. Deo sorti kruške traži međukalem na dunji. Izbor podloge za šljivu, breskvu, kajsiju, trešnju i višnju takođe zavisi od konkretne kombinacije i uslova sadnje. · [Kalemljenje i okulacija voćaka, korak po korak](razmnozavanje-vocaka.md#kalemljenje-i-okulacija)
 
 ## 4. Školica (gajenje do sadnice)
 
@@ -173,10 +175,3 @@ U probnoj seriji podeli broj upotrebljivih sadnica brojem započetih. Kada imaš
 ## 9. Propisi
 
 Pre prometovanja ili premeštanja sadnog materijala proveri da li za tu biljnu vrstu i namenu važe posebni uslovi. Za gajenje, registraciju i zdravstveni pregled u Srbiji pogledaj [propise i kontakt nadležne službe](propisi-i-prodaja.md#4-prodaja).
-
-## Izvori
-
-- R. J. Garner: *The Grafter's Handbook* – sve tehnike kalemljenja.
-- Hartmann, Kester i dr.: *Hartmann & Kester's Plant Propagation: Principles and Practices* – stratifikacija i reznice po vrstama.
-- Institut za voćarstvo Čačak – podloge i sorte za naše uslove.
-- Lokalna poljoprivredna stručna služba (PSS) – kursevi kalemljenja i lokalne preporuke.

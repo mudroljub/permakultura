@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 560 448" role="img" aria-labelledby="title desc">
+  <title id="title">Svetlo i odvodnja poluukopanog staklenika</title>
+  <desc id="desc">Nisko zimsko sunce sa juga prolazi kroz providnu plohu do leje. Na severnoj strani su izolovani potporni zid i odvodnja koja vodi do ispusta.</desc>
+  <rect width="560" height="448" rx="16" fill="#f7f4e9"/>
+  <defs>
+    <marker id="arrow" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#405a4e"/></marker>
+    <marker id="blue" markerWidth="9" markerHeight="9" refX="8" refY="4.5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L9 4.5 0 9Z" fill="#2d7180"/></marker>
+    <marker id="sun" markerWidth="10" markerHeight="10" refX="9" refY="5" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L10 5 0 10Z" fill="#b1671f"/></marker>
+  </defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="25" y="36" font-size="24" font-weight="700">Poluukopani staklenik u preseku</text>
+    <text x="28" y="89" font-size="19">Jug</text>
+    <text x="487" y="89" font-size="19">Sever</text>
+    <path d="M29 254H130L163 303H429V203L476 180L534 169V338H29Z" fill="#e3c5a1"/>
+    <path d="M28 254H130L163 303H429M448 198L478 180L534 169" fill="none" stroke="#80533a" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M132 253L194 143L249 106H429V302H163Z" fill="#faf4df"/>
+    <path d="M130 255L195 140L248 105" fill="none" stroke="#72a2a0" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M248 105H430V303" fill="none" stroke="#536d61" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M437 117V297" fill="none" stroke="#b78345" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M444 195V303" fill="none" stroke="#80533a" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M163 303H430" fill="none" stroke="#80533a" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <rect x="215" y="278" width="139" height="25" rx="9" fill="#ac8663" stroke="none" stroke-width="2"/>
+    <path d="M245 279V251M245 266l-11 -8M245 261l12 -9" fill="none" stroke="#4e7d51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="235" cy="257" r="4" fill="#4e7d51"/>
+    <circle cx="256" cy="252" r="5" fill="#4e7d51"/>
+    <path d="M275 279V251M275 266l-11 -8M275 261l12 -9" fill="none" stroke="#4e7d51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="265" cy="257" r="4" fill="#4e7d51"/>
+    <circle cx="286" cy="252" r="5" fill="#4e7d51"/>
+    <path d="M309 279V251M309 266l-11 -8M309 261l12 -9" fill="none" stroke="#4e7d51" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+    <circle cx="299" cy="257" r="4" fill="#4e7d51"/>
+    <circle cx="320" cy="252" r="5" fill="#4e7d51"/>
+    <rect x="380" y="260" width="24" height="41" rx="9" fill="#6ca2a2" stroke="none" stroke-width="2"/>
+    <circle cx="58" cy="127" r="19" fill="#e5b456"/>
+    <path d="M90 151L264 225" fill="none" stroke="#b1671f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#sun)"/>
+    <path d="M66 174L245 256" fill="none" stroke="#b1671f" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#sun)"/>
+    <text x="27" y="222" font-size="19">Zimsko sunce</text>
+    <text x="260" y="76" font-size="19">Izolovani krov</text>
+    <path d="M324 81L326 100" fill="none" stroke="#405a4e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <text x="280" y="156" font-size="19">Potporni zid</text>
+    <path d="M398 160L427 169" fill="none" stroke="#405a4e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <text x="278" y="198" font-size="18">sa izolacijom</text>
+    <path d="M405 195L434 210" fill="none" stroke="#405a4e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <path d="M530 172L481 189" fill="none" stroke="#2d7180" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+    <path d="M476 195l-6 8 -8 -3" fill="none" stroke="#2d7180" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M450 300H471" fill="none" stroke="#2d7180" stroke-width="3" stroke-linecap="round" stroke-linejoin="round" stroke-dasharray="3 5"/>
+    <path d="M473 301L528 317" fill="none" stroke="#2d7180" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#blue)"/>
+    <text x="35" y="371" font-size="19">Providna strana</text>
+    <path d="M120 348L168 191" fill="none" stroke="#405a4e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <text x="220" y="355" font-size="19">Toplotna masa</text>
+    <path d="M366 342L387 303" fill="none" stroke="#405a4e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <text x="397" y="393" font-size="18">Odvod do ispusta</text>
+    <path d="M485 374L494 317" fill="none" stroke="#405a4e" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" marker-end="url(#arrow)"/>
+    <text x="280" y="425" font-size="18" text-anchor="middle">Položaj otvora i odvoda određuje se na terenu.</text>
+  </g>
+</svg>

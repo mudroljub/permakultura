@@ -26,5 +26,3 @@ Pojmovi za čitanje analize zemljišta, pripremu tla i vraćanje organske materi
 
 - **Sive vode** (greywater, graywater) — otpadne vode iz izvora kao što su tuš, umivaonik i mašina za veš. Koji se izvori tako razvrstavaju zavisi od sistema i primenljivih pravila.
 - **Suvi toalet** (dry toilet) — toalet bez vodenog ispiranja. **Kompostni toalet** (composting toilet) je suvi toalet čiji sistem uključuje kompostiranje izdvojenog sadržaja.
-
-Dalje čitanje: [Priprema livade](../priprema-livade.md) · [Nega zemljišta](../zemljiste.md) · [Biougalj](../biougalj.md) · [Sive vode](../sive-vode.md) · [Suvi toaleti](../kruzenje-materije.md)

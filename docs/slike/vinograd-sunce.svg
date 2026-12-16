@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 540 330" role="img" aria-labelledby="title desc">
+  <title id="title">Sunce sa obe strane špalira</title>
+  <desc id="desc">Jutarnja strana je postepeno otvorena, a nekoliko listova na toplijoj strani štiti grozd.</desc>
+  <rect width="540" height="330" rx="16" fill="#f7f4e9"/>
+  <defs><marker id="a" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto" markerUnits="userSpaceOnUse"><path d="M0 0L8 4 0 8Z" fill="#3f5549"/></marker></defs>
+  <g font-family="Arial, sans-serif" fill="#24362b">
+    <text x="25" y="36" font-size="24" font-weight="700">Sunce i lišće oko grozdova</text>
+    <text x="125" y="83" font-size="20" text-anchor="middle">Jutarnje sunce</text>
+    <text x="422" y="83" font-size="20" text-anchor="middle">Vrelo popodne</text>
+    <circle cx="84" cy="124" r="22" fill="#e6b25b"/>
+    <circle cx="460" cy="124" r="24" fill="#d99551"/>
+    <path d="M113 130L196 164" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <path d="M430 132L358 167" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <path d="M46 262H494" fill="none" stroke="#80533a" stroke-width="4" stroke-linecap="round" />
+    <path d="M270 263V195M270 195V118M174 195H369" fill="none" stroke="#829086" stroke-width="3" stroke-linecap="round" />
+    <path d="M270 258V202Q234 190 212 155M270 202Q310 191 328 139" fill="none" stroke="#80533a" stroke-width="5" stroke-linecap="round" />
+    <ellipse cx="216" cy="156" rx="17" ry="10" fill="#578054" transform="rotate(32 216 156)"/>
+    <ellipse cx="244" cy="179" rx="18" ry="10" fill="#407146" transform="rotate(40 244 179)"/>
+    <ellipse cx="305" cy="159" rx="22" ry="12" fill="#578054" transform="rotate(-22 305 159)"/>
+    <ellipse cx="335" cy="159" rx="24" ry="12" fill="#407146" transform="rotate(-25 335 159)"/>
+    <ellipse cx="330" cy="180" rx="26" ry="12" fill="#578054" transform="rotate(24 330 180)"/>
+    <ellipse cx="308" cy="189" rx="19" ry="11" fill="#407146" transform="rotate(40 308 189)"/>
+    <circle cx="215" cy="201" r="6" fill="#775178"/>
+    <circle cx="228" cy="201" r="6" fill="#775178"/>
+    <circle cx="220" cy="211" r="6" fill="#775178"/>
+    <circle cx="234" cy="211" r="6" fill="#775178"/>
+    <circle cx="227" cy="221" r="6" fill="#775178"/>
+    <circle cx="226" cy="230" r="6" fill="#775178"/>
+    <circle cx="306" cy="203" r="6" fill="#775178"/>
+    <circle cx="319" cy="203" r="6" fill="#775178"/>
+    <circle cx="311" cy="213" r="6" fill="#775178"/>
+    <circle cx="325" cy="213" r="6" fill="#775178"/>
+    <circle cx="318" cy="223" r="6" fill="#775178"/>
+    <circle cx="317" cy="232" r="6" fill="#775178"/>
+    <text x="128" y="301" font-size="19" text-anchor="middle">Postepeno otvori</text>
+    <text x="403" y="301" font-size="19" text-anchor="middle">Zadrži deo lišća</text>
+    <path d="M137 280L213 235" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+    <path d="M394 280L331 229" fill="none" stroke="#3f5549" stroke-width="2.5" stroke-linecap="round" marker-end="url(#a)"/>
+  </g>
+</svg>
