@@ -1,6 +1,6 @@
 # TODO
 
-Nema otvorenih zadataka za prvo izdanje [Priručnika za permakulturu](SADRZAJ-KNJIGE.md).
+Nema otvorenih zadataka za prvo izdanje [Priručnika za permakulturu](docs/README.md).
 
 ## Uredničke smernice
 

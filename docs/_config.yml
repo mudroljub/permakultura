@@ -9,8 +9,11 @@ kramdown:
   hard_wrap: false
 
 header_pages:
-  - sadrzaj-knjige.md
+  - README.md
   - izvori.md
+
+plugins:
+  - jekyll-redirect-from
 
 defaults:
   - scope:
