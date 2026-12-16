@@ -34,6 +34,8 @@ Za dve kulture, prinos prve u mešavini po kvadratnom metru podeli njenim prinos
 
 U primeru računice brokoli iz mešavine daje 1,8 kg/m², a brokoli sam 3,0 kg/m². Salata iz mešavine daje 1,2 kg/m², a salata sama 2,4 kg/m². Zbir je **1,8 ÷ 3,0 + 1,2 ÷ 2,4 = 1,10**. Za te količine oba proizvoda samostalni usevi bi u tom poređenju tražili oko 10% više zemlje. Ako ti je brokoli glavni cilj, zabeleži i njegov zaseban pad prinosa. Za kućnu odluku dodaj broj berbi, vreme rada i količinu vode.
 
+Metaanalize poljskih ogleda, uglavnom sa žitaricama i mahunarkama, nalaze prosečan LER oko 1,2 do 1,3, odnosno oko petine manje zemlje za isti prinos ([Yu i sar. 2015](https://doi.org/10.1016/j.fcr.2015.08.010), [Martin-Guay i sar. 2018](https://doi.org/10.1016/j.scitotenv.2017.10.024)). Prednost je veća kad kulture sazrevaju u različito vreme. Za povrće u bašti nema tako pouzdanog proseka, pa je tvoja računica jedini pravi podatak.
+
 ## Prenesi postupak u voćnjak i uz ogradu
 
 - **Voćka sa više slojeva.** Ucrtaj odraslu krošnju, pa probaj niže kulture sa određenim ulogama, na primer cvetnu traku na osunčanoj ivici i pokrov na delu gde odgovara vodi i svetlu. Uz mlado stablo sačuvaj prostor bez jake konkurencije. Postupci su u poglavljima [Niže kulture između voćaka](nize-kulture.md) i [Šumska bašta](sumska-basta.md).

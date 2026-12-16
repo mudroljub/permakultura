@@ -16,7 +16,7 @@ Kod izdanačkog gazdovanja zdrava biljka koja ima sposobnost obnove pušta nove 
 ![Prikaz obnove izdanaka uz sačuvane više krošnje. Obeleženi su stariji žbun, novi izdanci i odvojena staza.](slike/obnova-sumarka.svg)
 
 - Pri malom ručnom zahvatu radi tokom mirovanja i prema vrsti, uz pregled gnezda i drugih aktivnih staništa. Za vlasničke granice i seču proveri lokalne uslove. Seču stabala, uklanjanje teških grana i rad kraj vodova prepusti osposobljenim izvođačima.
-- Zabeleži kada je zahvat napravljen, da li su se izdanci pojavili i koliko ih preživi do kraja sezone. Po potrebi ih zaštiti od brsta. Sačekaj da dobiju debljinu i dužinu potrebnu za namenu pre narednog reza.
+- Zabeleži kada je zahvat napravljen, da li su se izdanci pojavili i koliko ih preživi do kraja sezone. Po potrebi ih zaštiti od brsta. Sačekaj da dobiju debljinu i dužinu potrebnu za namenu pre narednog reza. Leska se u Britaniji obično seče na 7 do 9 godina, a pitomi kesten na 15 do 20 ([EuroCoppice, Velika Britanija](https://www.eurocoppice.uni-freiburg.de/intern/coppiceineurope-volume/coppiceforestsineurope-6-35-unitedkingdom-sept2018.pdf), [National Trust](https://www.nationaltrust.org.uk/hatfield-forest/features/coppicing-in-the-forest)). Ako žbunove podeliš u onoliko delova koliko godina traje ciklus i svake godine sečeš jedan deo, dobijaš pruće svake godine.
 - Obnavljaj male delove u različitim sezonama. Ako se mladi rast suši ili ga životinje stalno oštećuju, uporedi svetlo, vlagu i stanje zaštićenih izdanaka pre širenja rada na druge žbunove.
 
 ## Ostavi deo mrtvog drveta i rasporedi zdravo granje

@@ -6,7 +6,7 @@ Pri obnovi voćnjaka korisno je proceniti postojeća stabla, a pri novoj sadnji 
 
 Korisni podaci pri proceni su poznata vrsta, sorta i podloga, stanje krošnje, godišnji prirast, vreme cvetanja, vreme berbe i izmeren rod.
 
-Obeleži produktivna stabla i ona koja vrede kao oprašivači. Kod stabala sa slabim rodom uporedi cvetanje, mraz, vodu i simptome bolesti pre odluke o zameni. Obnovu probaj na manjoj grupi i zabeleži reakciju stabala. Nepoznate sorte vodi kao nepoznate dok ih ne identifikuješ.
+Obeleži produktivna stabla i ona koja vrede kao oprašivači. Kod stabala sa slabim rodom uporedi cvetanje, mraz, vodu i simptome bolesti pre odluke o zameni. Obnovu probaj na manjoj grupi i zabeleži reakciju stabala. Zapuštenu krošnju vraćaj u toku nekoliko zima, sa najviše četvrtinom krošnje godišnje, po [postupku za staru jabuku](rezidba-vocaka.md#primer-obnove-stare-jabuke). Nepoznate sorte vodi kao nepoznate dok ih ne identifikuješ.
 
 ## Izbor za novu sadnju
 

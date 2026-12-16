@@ -22,11 +22,11 @@ Posudu ili komoru, ventilaciju, zaštitu od insekata i servisni pristup odredi p
 
 ## Kompostiranje i upotreba
 
-Drži sadržaj toaleta odvojeno od [biljnog komposta](kucno-kompostiranje.md). Doba odležavanja, miris i izgled sami po sebi ne potvrđuju higijensku bezbednost. Ako postoji mogućnost upotrebe posle tretmana, nadležna služba i projektant utvrđuju tretman, kontrolu izloženosti i dozvoljenu namenu.
+Drži sadržaj toaleta odvojeno od [biljnog komposta](kucno-kompostiranje.md). Doba odležavanja, miris i izgled sami po sebi ne potvrđuju higijensku bezbednost. Ako postoji mogućnost upotrebe posle tretmana, nadležna služba i projektant utvrđuju tretman, kontrolu izloženosti i dozvoljenu namenu. Kao okvir, smernice EcoSanRes (Schönning i Stenström 2004) navode da u krajevima gde je temperatura do oko 20 °C ukupno odležavanje fekalija od 1,5 do 2 godine uklanja većinu bakterija i znatno smanjuje viruse i parazite ([EcoSanRes](https://susana.org/_resources/documents/default/2-323-esr-factsheet-5-en.pdf)). Te smernice nisu propis u Srbiji.
 
 ## Urin
 
-Odvajanje urina je moguć deo sanitarnog sistema. Tretman i konačno zbrinjavanje utvrđuju se zajedno sa ostalim otpadnim tokovima.
+Odvajanje urina je moguć deo sanitarnog sistema. Tretman i konačno zbrinjavanje utvrđuju se zajedno sa ostalim otpadnim tokovima. Za đubrenje useva koje jedu drugi ljudi smernice SZO iz 2006. predviđaju čuvanje urina u zatvorenom sudu najmanje šest meseci na oko 20 °C ([EcoSanRes](https://susana.org/_resources/documents/default/2-323-esr-factsheet-5-en.pdf)).
 
 ## Pre gradnje
 

@@ -17,6 +17,8 @@ Na [skici domaćinstva](principi-i-planiranje.md#napravi-skicu-terena) ucrtaj ko
 - **Ne zatvaraj donju stranu padine:** hladan vazduh se u prolećnim noćima sliva niz padinu kao voda. Gust pojas na dnu ga zadrži i od voćnjaka napravi mrazište. Na nižoj strani ostavi otvore ili podigni krošnju (bez grana do 1,5–2 m).
 - Gore na padini gust pojas, naprotiv, skreće hladan vazduh koji dolazi odozgo oko voćnjaka.
 
+Gustina, dužina i zaštićena zona su polazne vrednosti iz savetodavnog vodiča [How Windbreaks Work](https://www.env.nm.gov/wp-content/uploads/sites/2/2017/02/How_windbreaks_work.pdf) i preglednog rada [Brandle i saradnika (2004)](https://digitalcommons.unl.edu/agronomyfacpub/389) o vetrobranima u poljoprivredi Severne Amerike.
+
 ## Žive ograde
 
 Ako želiš da živa ograda daje i rod, u poglavlju [Voćne žive ograde](vocne-zive-ograde.md) uporedi oblike reda, pristup za berbu i rez prema vrsti.

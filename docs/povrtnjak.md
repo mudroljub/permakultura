@@ -36,6 +36,12 @@ Za grašak, penjački pasulj ili sitnoplodni krastavac uporedi gotovu rešetku i
 
 Na zemlji obeleži dva oblika kanapom. Prođi od vode ili alata, sagni se ili sedni kao pri uobičajenom radu i probaj da dohvatiš najudaljenije mesto. Položi prazno crevo ili razvod i proveri da li prelazi preko putanje. Za plastenik i više jednakih leja često je praktičan ponovljiv prav red. Za malu baštu sa jednim prilazom poredi koliko ti oblika zaista ostavlja dostupno.
 
+### Leja na granju (hugelkultur)
+
+Ovo je uzdignuta leja na zakopanim trupcima i granju, pokrivenim busenom, kompostom i zemljom. Zagovornici tvrde da drvo upija vodu kao sunđer i godinama hrani biljke. [Washington State University Extension](https://pubs.extension.wsu.edu/?p=10701) navodi da recenziranih istraživanja ove leje nema i da nema potvrde da ona pouzdano bolje zadržava vodu. Navodi i da drvo dok se razgrađuje privremeno vezuje azot. U [SARE ogledu sa jagodičastim voćem](https://projects.sare.org/?p=475514) ocena zemljišta je porasla, ali je ta leja bila skoro dvostruko skuplja od kontrolne.
+
+Ima smisla ako ti posle krčenja ostane granje koje ionako treba negde smestiti. Napravi jednu takvu leju pored obične i u obe prati vlagu i porast. Drvo prekrij zemljom ili zrelim kompostom, a prve godine prihranjuj azotom prema izgledu biljaka.
+
 ## Smena useva i sukcesivna setva
 
 Za dve kulture koje deo sezone rastu na istoj leji vidi [Združeno gajenje kultura](zdruzeno-gajenje.md). Kad leje deliš prema plodoredu, evidentiraj svaku biljnu porodicu iz mešavine.

@@ -79,6 +79,7 @@ Otvor iskopa na terenu je širi od prikazane površine vode zbog kosina iznad pr
 |---|---|---|
 | Geomembrana za bazene | Kad je tlo propusno ili želiš kontrolisanu vodonepropusnu oblogu. | Deklarisanu membranu za tu namenu i izloženost suncu, podlogu i sistem spojeva i sidrenja prema uputstvu proizvođača. |
 | Zbijeni glinoviti sloj | Kad ispitivanje potvrdi da je tlo ili dovezeni materijal pogodan za zaptivku. | Proveru propusnosti i ugradnju kontrolisanih slojeva uz odgovarajuću vlagu i zbijanje. Površinski sloj gline i gruba proba teksture sami ne potvrđuju zaptivanje. |
+| Bez obloge, na prirodno nepropusnom tlu | Kad želiš da voda polako ulazi u okolno tlo i podzemne slojeve, kao kod jezera Zepa Holcera i u [Tameri](https://climate-adapt.eea.europa.eu/en/metadata/case-studies/tamera-water-retention-landscape-to-restore-the-water-cycle-and-reduce-vulnerability-to-droughts/). Tamo je posle prvog jezera nizvodno potekao izvor, ali te podatke je dao sam projekat. | Proveru upijanja pre iskopa i računicu da li ćeš uopšte imati zalihu u suši. Za nasip i akumulaciju proveri [vodna akta](propisi-i-prodaja.md#5-gradnja-voda-i-ostalo). |
 | Dodatak bentonita | Kad ispitivanje pokaže da mešavina sa konkretnim tlom postiže potrebnu propusnost. | Dozu i način mešanja prema ispitivanju materijala, kao i zaštitu od isušivanja i oštećenja prema projektu. |
 
 ### Redosled rada sa geomembranom

@@ -27,7 +27,7 @@ Poredi **istu ciljnu U-vrednost celog sklopa**. Za orijentaciju, sloj izolacije 
 
 - Na preseku prati izolaciju oko celog prostora, posebno kod temelja, strehe, prozora i prodora instalacija. Kod tavana koji se ne greje, izolovanje i zaptivanje plafona često nudi jednostavniju izvedbu.
 - Ucrtaj neprekinut zaptivni sloj i odredi gde i kako sklop može da se suši. Položaj parne kočnice zavisi od klime, materijala i načina korišćenja. Za zid u zemlji reši hidroizolaciju i odvodnjavanje kao deo projekta.
-- Predvidi dovod i odvod vazduha, posebno za tuširanje i kuvanje. Za često korišćen objekat uporedi mehaničku ventilaciju sa povratom toplote i jednostavniji sistem prema realnim potrebama. Grejanje dimenzioniši prema gubicima objekta. Ako razmatraš peć, obuhvati projektovan dovod vazduha za sagorevanje, dimnjak i detektor ugljen-monoksida.
+- Predvidi dovod i odvod vazduha, posebno za tuširanje i kuvanje. Za često korišćen objekat uporedi mehaničku ventilaciju sa povratom toplote i jednostavniji sistem prema realnim potrebama. Grejanje dimenzioniši prema gubicima objekta. Ako razmatraš peć, obuhvati projektovan dovod vazduha za sagorevanje, dimnjak i detektor ugljen-monoksida. Zidana raketna peć sa toplotnom masom čest je predlog u permakulturi, a postupak gradnje opisuju [Evans i Džekson](https://www.cobcottage.com/node/403); ali objavljenih nezavisnih merenja emisija i efikasnosti je malo, a izmerene podatke ima tek nekoliko fabričkih modela. Za objekat u kome boraviš izaberi ispitan ložni uređaj, a zidanu varijantu proveri sa dimničarom.
 
 ## Pre naručivanja
 

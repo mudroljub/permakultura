@@ -20,7 +20,13 @@ Uzmi papir, olovku, sat i kompas ili telefon sa kompasom. Izaberi dva mesta koja
 2. Postavi jedan termometar na višu, drugi na nižu tačku, na istoj visini iznad tla. Koristi istovetne provetrene štitnike od sunčevog zračenja.
 3. Očitaj najnižu temperaturu na oba mesta za isti period. Upiši vrednosti i ponovi postupak tokom više noći pre izbora mesta za osetljivu biljku.
 
+Razlika se najviše vidi u vedrim noćima bez vetra. Tada hladan vazduh sa padina otiče i skuplja se na dnu udoline ([FAO, zaštita od mraza](https://www.fao.org/4/y7223e/y7223e07.htm)). U merenjima u maloj dolini u Velikoj Britaniji dno je bilo bar 1 °C hladnije od vrha brda u velikom delu noći, a za više od 4 °C u 12% noći ([Jemmett-Smith i saradnici, 2018](https://eprints.whiterose.ac.uk/130494/1/COLPEX_climatology_weather_v3_submit.pdf)). Toliko može da odluči da li će cvet preživeti kasni mraz.
+
 ![Presek padine. Jedan termometar je na padini, a drugi u udolini gde se može zadržati hladan vazduh.](slike/mraz-na-padini.svg)
+
+## Toplija mesta uz kamen i vodu
+
+Kamen se danju zagreva i noću vraća toplotu, a vodena površina odbija svetlo ka obali. Zep Holcer koristi kamene gomile i jezerca da bi na velikoj visini gajio osetljivije vrste ([Holcer, *Sepp Holzer's Permaculture*](https://search.worldcat.org/oclc/694395083)). Merenja sa njegovog imanja nisu objavljena. Razliku izmeri sam: jedan termometar postavi uz kameni zid ili gomilu sa južne strane, a drugi na otvorenom, pa uporedi najniže temperature kao u prethodnom postupku.
 
 ## Izaberi mesto prema onome što si zabeležio
 

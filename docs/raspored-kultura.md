@@ -2,6 +2,8 @@
 
 Pripremi skicu terena, metar, kanap ili kočiće i opremu koja će prolaziti kroz zasad. Za svaku voćku pribavi podatke o sorti, podlozi i planiranom uzgojnom obliku. Na osnovu njih proceni širinu odrasle krošnje.
 
+Kod jabuke podloga najviše određuje razmak. [Penn State Extension](https://extension.psu.edu/home-orchards-table-4-3-apple-and-pear-tree-spacings-on-various-rootstocks) za slabu podlogu M9 navodi oko 0,9–1,5 m u redu i 3,7 m između redova. [Kraljevsko hortikulturno društvo](https://www.rhs.org.uk/fruit/fruit-trees/rootstocks) za srednje bujnu podlogu MM106 navodi 2,4–3,6 m u redu i 4,5 m između redova. Na sejancu ili bujnoj podlozi stabla traže još više prostora. Slaba podloga zahteva stalan oslonac i zalivanje, a bujna podnosi sušu i manje nege, ali kasnije rađa.
+
 Ako još određuješ položaj zasada, radnog mesta i zajedničkih izvora, [uporedi rasporede domaćinstva](principi-i-planiranje.md#uporedi-rasporede-pre-sadnje) pre obeležavanja pojedinačnih redova.
 
 ## Prvo obeleži prolaz

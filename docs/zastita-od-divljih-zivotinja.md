@@ -22,6 +22,8 @@ Gotov štitnik biraj prema životinji, veličini oka, visini i prostoru za rast.
 
 1. **Za voluharice oko debla** savij pocinkovanu mrežu sitnog oka u samostojeći cilindar. Penn State za mlad voćnjak navodi mrežu oka oko 6 mm. Ostavi razmak za rast i ventilaciju, donju ivicu učvrsti u tlu prema tipu štitnika, a vrh podigni iznad očekivanog snega. Posle košenja, snega i sleganja zemljišta pregledaj da li se otvorio prolaz oko osnove i da li štitnik dodiruje koru. Ovom merom štitiš korenov vrat i stablo. Ako se šteta pojavljuje ispod zemlje, pregledaj koren i hodnike pre izbora dodatne mere.
 2. **Za zečeve i srne** izaberi zaštitu prema opaženoj visini oštećenja, smetovima i prilazu sa padine. Zečevima zatvori otvore pri zemlji. Za srne štitnik postavi dovoljno daleko od stabla da kroz njega ne mogu dohvatiti vrh i bočne izdanke. Ako zaštita ide oko celog zasada, proveri kapije, neravnine i prelaze preko jaraka.
+Za ogradu oko celog zasada savetodavne službe navode visinu od oko 1,8 do 2,4 m protiv srna. Protiv zečeva dovoljna je zategnuta mreža visoka oko 60 do 90 cm. Njena donja ivica se ukopa 5 do 15 cm ili savije napolje po zemlji ([UGA](https://fieldreport.caes.uga.edu/publications/C1027-9/garden-fencing/), [University of Arizona](https://www.extension.arizona.edu/sites/default/files/2025-04/Managing-Critters-in-Vegetable-Gardens.pdf)).
+
 3. **Za divlje svinje** prvo proveri gde životinje ulaze. Osiguraj mrežu pri dnu, učvrsti stubove i zatvori prostor ispod kapije. Pregled ponovi posle jače kiše i čim vidiš novo rovanje. Ako je napad čest ili razmatraš električnu ogradu pored prolaza, proveri izbor i postavljanje opreme sa stručnim dobavljačem.
 
 ## Miševi i pacovi kod hrane i semena

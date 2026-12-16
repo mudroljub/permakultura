@@ -1,6 +1,6 @@
 # Seme i proizvodnja rasada
 
-Pripremi seme sa oznakom vrste i sorte, čiste posude sa odvodnim otvorima, nov supstrat za setvu, etikete, vodu i dobro osvetljeno mesto za nikle biljke. Na pakovanju pogledaj da li se vrsta preporučuje za direktnu setvu ili za rasad. Datum planirane sadnje odredi prema osetljivosti kulture na hladnoću, lokalnom riziku od mraza i stanju zemljišta. Od njega odbroj vreme koje je sorti potrebno da razvije rasad. Uračunaj i kaljenje.
+Pripremi seme sa oznakom vrste i sorte, čiste posude sa odvodnim otvorima, nov supstrat za setvu, etikete, vodu i dobro osvetljeno mesto za nikle biljke. Na pakovanju pogledaj da li se vrsta preporučuje za direktnu setvu ili za rasad. Datum planirane sadnje odredi prema osetljivosti kulture na hladnoću, lokalnom riziku od mraza i stanju zemljišta. Od njega odbroj vreme koje je sorti potrebno da razvije rasad. Uračunaj i kaljenje. Savetodavne službe za paradajz računaju oko 5 do 8 nedelja od setve do sadnje, a za papriku 8 do 10 ([Clemson](https://hgic.clemson.edu/factsheet/starting-seeds-indoors/), [University of Maryland](https://extension.umd.edu/resource/started-seed-indoors)). Preranom setvom dobiješ izdužen rasad sa korenom koji je ispunio posudu, a takav se lošije prima.
 
 Ako želiš da obnoviš zalihu iz svoje bašte, označi biljke i isplaniraj oprašivanje po postupku za [sopstveno seme povrća](sopstveno-seme-povrca.md).
 
@@ -8,7 +8,7 @@ Ako želiš da obnoviš zalihu iz svoje bašte, označi biljke i isplaniraj opra
 
 Kesice posle setve označi i čuvaj na hladnom, suvom mestu u dobro zatvorenoj posudi. Posudu nakon iznošenja iz frižidera ostavi zatvorenu dok se ne zagreje na sobnu temperaturu. Tako se vlaga iz vazduha neće kondenzovati na hladnom semenu pri otvaranju.
 
-Za starije seme ili seriju čiji kvalitet ne poznaješ proveri uzorak pre glavne setve.
+Za starije seme ili seriju čiji kvalitet ne poznaješ proveri uzorak pre glavne setve. Pri dobrom čuvanju seme crnog luka obično zadrži klijavost oko godinu dana, paprike oko dve, a paradajza oko četiri godine ([Colorado State](https://extension.colostate.edu/resource/storing-vegetable-and-flower-seeds/)). Posle tog roka seme ne propada odjednom, ali procenat klijanja opada, pa proba postaje važnija.
 
 1. Izbroj uzorak iz kesice, na primer deset semenki. Rasporedi ih na navlažen papirni ubrus, odvojene jednu od druge, pa ga savij i stavi u označenu kesu ili kutiju da ne gubi vlagu.
 2. Drži uzorak na temperaturi i u uslovima svetlosti koji odgovaraju toj vrsti. Proveravaj da je papir vlažan. Sačekaj očekivani rok za klijanje prema pakovanju ili vodiču za vrstu.
@@ -22,6 +22,18 @@ Za vrste sa mirovanjem semena prvo proveri zahteve konkretne vrste. [Seme drvena
 
 1. Navlaži supstrat, napuni posude i poravnaj površinu. Svaku sortu obeleži datumom i nazivom. Posej na dubinu sa pakovanja. Vrste kojima je potrebno svetlo za klijanje ostavi na površini prema uputstvu.
 2. Lagano zalij da se seme ne pomeri. Ako koristiš providni poklopac da zadrži vlagu, redovno pregledaj setvu i poklopac ukloni po nicanju. Temperaturu meri blizu supstrata i uskladi je sa vrstom.
+Toplota supstrata najviše određuje brzinu nicanja:
+
+| Temperatura supstrata | Paradajz, dana do nicanja | Paprika, dana do nicanja |
+|---|---|---|
+| 10 °C | oko 43 | gotovo ne niče |
+| 15 °C | oko 14 | oko 25 |
+| 20 °C | oko 8 | oko 13 |
+| 25 °C | — | oko 8 |
+| 30 °C | oko 6 | oko 8 |
+
+Podaci su iz tabele [UC ANR](https://ucanr.edu/node/166690), zasnovane na starijim merenjima (Harrington), pa su okvirni. Paprika je na svakoj temperaturi sporija od paradajza i hladnije tlo podnosi lošije. Zato je seju na toplije mesto ili na grejnu podlogu.
+
 3. Posle nicanja obezbedi dovoljno svetla. Pri veštačkom osvetljenju prati uputstvo za položaj lampe i podiži je kako biljke rastu. Proveri vlagu svakodnevno. Zalij dok je supstrat još blago vlažan ili počinje da se suši, pa prosipaj vodu koja ostane u podmetaču.
 
 ## Nega i pikiranje
@@ -32,7 +44,7 @@ Za vrste sa mirovanjem semena prvo proveri zahteve konkretne vrste. [Seme drvena
 
 ## Kaljenje i presađivanje
 
-Počni približno jednu do dve nedelje pre sadnje, u skladu sa vrstom i vremenom. Prvih dana ostavi biljke kratko napolju u zaklonu i blagoj senci. Postepeno produžavaj boravak i izlaži ih suncu i vetru. Unesi ih ako se očekuju mraz ili hladnoća koju ta vrsta ne podnosi.
+Počni približno jednu do dve nedelje pre sadnje, u skladu sa vrstom i vremenom ([Cornell](https://blogs.cornell.edu/gblblog/files/2022/04/Factsheet-Indoor-Vegetable-Seed-Starting-2-pgs-2.pdf)). Prvih dana ostavi biljke kratko napolju u zaklonu i blagoj senci. Postepeno produžavaj boravak i izlaži ih suncu i vetru. Unesi ih ako se očekuju mraz ili hladnoća koju ta vrsta ne podnosi.
 
 ### Rasađivanje u leju ili posudu
 

@@ -60,6 +60,10 @@ Voćnjak bez struje i vode. I bez hladovine. Voćke su spržene, zakržljale i r
 
 Napraviti neku površinu za sakupljanje kiše u rezervoar ili bazen, pa zalivati gravitaciono ili solarnom pumpom.
 
+### Ole
+
+Ola je neglaziran glinen ćup zakopan do grla između biljaka. Voda kroz zidove polako ulazi u okolno tlo, pa je dovoljno da je dopunjavaš iz kante ili bureta. [Bainbridge (2001)](https://ideas.repec.org/a/eee/agiwat/v48y2001i2p79-88.html) u preglednom radu u *Agricultural Water Management* opisuje zakopane ćupove kao jedan od najefikasnijih tradicionalnih načina navodnjavanja za male proizvođače. [University of Arizona Extension](https://extension.arizona.edu/sites/extension.arizona.edu/files/pubs/az1911-2021.pdf) procenjuje uštedu od 60–70% u odnosu na uobičajeno zalivanje. Navodi i da za razmak između ola nema dovoljno istraživanja, i da mladu biljku treba zalivati i spolja dok koren ne dođe do ole. Pokrij grlo poklopcem i pred mraz izvadi ili isprazni olu. Za probu ukopaj jednu olu između nekoliko biljaka i beleži koliko vode dosipaš.
+
 ## Zajednički proračun za sve scenarije
 
 - **Potreba zone.** Zbir protoka svih istovremeno aktivnih kapljača daje potreban protok. Na primer, 20 stabala × 2 kapljača × 2 l/h = **80 l/h** pri propisanom radnom pritisku. Za 10 l po stablu u tom primeru potrebno je **2,5 sata i 200 l**. Proveri stvarni protok i količinu u probnoj zoni.

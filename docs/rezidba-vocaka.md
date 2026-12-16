@@ -11,6 +11,10 @@ Pre reza utvrdi vrstu, starost i oblik stabla. Na mladoj voćki biraš grane koj
 
 ![Tri odluke pri rezidbi. Očuvana je dobro postavljena grana, mlad izdanak skraćen je iznad spoljašnjeg pupoljka, a grana koja se uklanja seče se spolja od ogrlice.](slike/odluke-pri-rezidbi.svg)
 
+### Voćke bez rezidbe
+
+Zep Holcer ne skraćuje grane i ostavlja donje grane. Navodi da takva stabla na velikoj visini bolje podnose sneg i mraz ([Holcer, *Sepp Holzer's Permaculture*](https://search.worldcat.org/oclc/694395083)). Za to nema uporednih merenja. Ako želiš da probaš, ostavi nekoliko stabala bez reza pored onih koje režeš i uporedi lomove, rod i krupnoću ploda. Kod sorti za prodaju računaj na sitniji plod i težu berbu.
+
 ## Gde postaviti alat
 
 - **Tanak izdanak.** Postavi makaze malo iznad pupoljka koji želiš da ostaviš. Na vrhu izdanka sačuvaj zdrav pupoljak i kratko tkivo iznad njega. Oštro sečivo makaza postavi prema delu koji ostaje.
@@ -35,4 +39,4 @@ Pre reza utvrdi vrstu, starost i oblik stabla. Na mladoj voćki biraš grane koj
 
 ## Primer obnove stare jabuke
 
-Na jabuci sa dva velika vrha i zbijenom unutrašnjošću prvo proveri stabilnost oba račvanja. Ukloni polomljenu granu i jednu manju koja se tare. Ako treba sniziti krošnju, odaberi jedan od vrhova za skraćivanje do odgovarajuće zdrave bočne grane. Drugi zahvat odloži do sledeće sezone. Posle leta pogledaj gde su izrasli snažni uspravni mladari i koji mogu da posluže kao zamena. Za naredni rez uporedi novi porast, osunčanost i rod.
+Na jabuci sa dva velika vrha i zbijenom unutrašnjošću prvo proveri stabilnost oba račvanja. Ukloni polomljenu granu i jednu manju koja se tare. Ako treba sniziti krošnju, odaberi jedan od vrhova za skraćivanje do odgovarajuće zdrave bočne grane. Drugi zahvat odloži do sledeće sezone. RHS savetuje da se pri obnovi u jednoj godini ne ukloni više od četvrtine krošnje, jer jači rez izaziva mnogo uspravnih vodopija; za redovnu zimsku rezidbu navodi 10 do 20% krošnje ([RHS, obnova](https://www.rhs.org.uk/fruit/apples/renovating-old-trees), [RHS, regulisana rezidba](https://www.rhs.org.uk/fruit/apples/winter-regulated-pruning)). Posle leta pogledaj gde su izrasli snažni uspravni mladari i koji mogu da posluže kao zamena. Za naredni rez uporedi novi porast, osunčanost i rod.

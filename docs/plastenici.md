@@ -1,3 +1,8 @@
+---
+redirect_from:
+  - /tunelski-plastenici.html
+---
+
 # Plastenici
 
 Odredi u kom mesecu želiš da seješ, presađuješ ili bereš i koliko obilazaka možeš da obaviš. Tunelski plastenik propušta sunčevo zračenje i štiti od padavina i vetra. Danju može brzo da se zagreje, a noću se bez dogrevanja hladi. Zato izbor počni od kulture, svetla i najniže temperature koju treba da izdrži, pa tek onda biraj oblik, foliju i veličinu.
@@ -27,7 +32,7 @@ Za probu stavi jedan zaštićen senzor iznad listova pod unutrašnjim tunelom, d
 
 Kad je vreme mirno, otvaraj prema temperaturi izmerenoj pri biljkama. Bočni otvori omogućavaju ulaz i poprečno strujanje, a odgovarajući visoki otvor pomaže izlasku toplog vazduha. Pregledaj i sredinu plastenika, gde vazduh može slabije da se kreće čak i kad su vrata otvorena. Pri jakom vetru koristi položaj otvora i učvršćenja prema uputstvu konstrukcije.
 
-Ako se lišće dugo suši ili voda kaplje sa folije, proveri strujanje, gustinu sadnje i vreme zalivanja. Kratko provetravanje kada spoljni uslovi to dozvole može izneti višak vlage. Zaštitu od pregrevanja najpre proveri otvaranjem. Ako je i dalje prevruće, probaj zasenu predviđenu za objekat i ponovi merenje. U hladnom ili oblačnom delu godine zasenu ukloni kada usevu nedostaje svetla. [Crtež kretanja vazduha](plastenik.md#provetravanje) pokazuje odnos bočnih i visokih otvora.
+Ako se lišće dugo suši ili voda kaplje sa folije, proveri strujanje, gustinu sadnje i vreme zalivanja. Kratko provetravanje kada spoljni uslovi to dozvole može izneti višak vlage. Zaštitu od pregrevanja najpre proveri otvaranjem. Ako je i dalje prevruće, probaj zasenu predviđenu za objekat i ponovi merenje. U hladnom ili oblačnom delu godine zasenu ukloni kada usevu nedostaje svetla. [Crtež kretanja vazduha](produzenje-sezone.md#provetravanje) pokazuje odnos bočnih i visokih otvora.
 
 ## Zalivanje, tlo i izbor kultura
 
@@ -38,4 +43,4 @@ Ako se lišće dugo suši ili voda kaplje sa folije, proveri strujanje, gustinu 
 
 ## Gotov komplet ili samogradnja
 
-Kod gotovog kompleta pitaj koje su strane predviđene za otvaranje, kako se menja folija, kako se izvode prodori za vodu i da li su ram i sidra prilagođeni tvojoj lokaciji. Možeš sam postaviti leje, jednostavan razvod i unutrašnje pokrivače. Za probu proceni [niski tunel ili hladnu leju](plastenik.md#gotovi-kompleti-i-samogradnja) pre izbora velikog prostora. Za ručno provetravanje zabeleži kada tokom dana neko može da otvori i zatvori plastenik. Ako koristiš automatiku, proveri položaj u kojem ostaje pri kvaru i mogućnost ručnog upravljanja.
+Kod gotovog kompleta pitaj koje su strane predviđene za otvaranje, kako se menja folija, kako se izvode prodori za vodu i da li su ram i sidra prilagođeni tvojoj lokaciji. Možeš sam postaviti leje, jednostavan razvod i unutrašnje pokrivače. Za probu proceni [niski tunel ili hladnu leju](produzenje-sezone.md#gotovi-kompleti-i-samogradnja) pre izbora velikog prostora. Za ručno provetravanje zabeleži kada tokom dana neko može da otvori i zatvori plastenik. Ako koristiš automatiku, proveri položaj u kojem ostaje pri kvaru i mogućnost ručnog upravljanja.

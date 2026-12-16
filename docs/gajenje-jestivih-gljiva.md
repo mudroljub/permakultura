@@ -18,6 +18,16 @@ Odvoji čisto drvo od tretiranog drveta, građevinskog otpada i starih oblica sa
 2. Popuni rupe i zatvori ih voskom koji preporučuje dobavljač. Obeleži oblicu. Čuvaj je na provetrenom, zasenjenom mestu, iznad blata i van neposrednog sunca. Kad se drvo dugo suši, vlaži ga prema postupku za soj. Proveravaj da kora ostaje cela.
 3. Sačekaj da micelijum proraste drvo. Za podsticanje roda vodom prvo proveri da li je oblica dovoljno prorasla i da li je sezona pogodna za taj soj. Cornell za određene prorasle oblice šitake opisuje potapanje približno jedan dan u čistoj vodi. Posle toga postavi oblicu tako da se plodna tela mogu pregledati i da vazduh struji oko njih.
 
+Okvirne mere iz savetodavnih vodiča:
+
+- **Oblica:** prečnika oko 10 do 15 cm, jer tanja ima više beljike po zapremini, i dužine oko 1 m da je možeš nositi.
+- **Rupe:** svakih oko 15 cm duž reda, a redovi oko 5 cm jedan od drugog, smaknuti u obliku romba.
+- **Vreme od seče:** inokuliši što pre posle seče, a najkasnije za oko tri nedelje. U Cornellovim ogledima kraće vreme od seče do inokulacije davalo je veći rod po oblici.
+- **Prvi rod:** prvo potapanje ima smisla posle oko 12 meseci, a bolje posle 14 do 16. Duže prorastanje davalo je veći rod.
+- **Trajanje:** oblica zatim rađa oko dva puta godišnje tokom 3 do 4 godine, sa oko četvrt kilograma ili više po talasu.
+
+Izvori: [Cornell Small Farms](https://smallfarms.cornell.edu/resources/methods-of-commercial-mushroom-cultivation-in-the-northeastern-united-states/3-inoculating-logs/), [University of New Hampshire](https://extension.unh.edu/resources/files/Resource002013_Rep2978.pdf).
+
 ![Oblica šitake sa rupama u naizmeničnim redovima. U rupe se stavlja micelijum, a otvor se zatvara voskom pre odlaganja u zasenjen, provetren deo.](slike/gljive-na-oblici.svg)
 
 ## Gredica na sečki i gotov blok

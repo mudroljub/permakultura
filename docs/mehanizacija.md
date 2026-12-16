@@ -26,7 +26,7 @@ Za pripremu jedne leje uporedi malu mašinu i plitko ručno rahljenje vilama kad
 
 1. Prođi pešice planiranom trasom. Ukloni kamenje, žicu i granje sa površine, obeleži rupe, cevovod, ivice nasipa i mesta za okretanje. Poredi izmereni nagib, podlogu i priključak sa uputstvom za konkretan model. Ako su trava ili tlo klizavi, odloži posao ili promeni sredstvo i način održavanja.
 2. Pregledaj stanje sečiva, drški, točkova, kočnica, komandi i svih zaštitnih poklopaca. Proveri da nema curenja goriva ili tečnosti. Za motokultivator isprobaj komandu za brzo zaustavljanje i proveri instrukcije za hod unazad i držanje freze odvojene od rukovaoca.
-3. Kod traktora proveri kategoriju kačenja, dozvoljeno opterećenje, brzinu priključnog vratila (PTO), zahteve za protivtegom i kompatibilnost svih spojeva. Priključi prema uputstvu oba proizvođača. Proveri štitnik vratila i osiguranje klinova. Traktor koristi sa funkcionalnom zaštitnom konstrukcijom protiv prevrtanja i zakopčanim pojasom.
+3. Kod traktora proveri kategoriju kačenja, dozvoljeno opterećenje, brzinu priključnog vratila (PTO), zahteve za protivtegom i kompatibilnost svih spojeva. Priključi prema uputstvu oba proizvođača. Proveri štitnik vratila i osiguranje klinova. Traktor koristi sa funkcionalnom zaštitnom konstrukcijom protiv prevrtanja i zakopčanim pojasom. Prevrtanje traktora je u SAD vodeći uzrok smrti u poljoprivredi. Zaštitni ram sa vezanim pojasom sprečava oko 99% smrti i teških povreda pri prevrtanju, a bez pojasa znatno manje ([NIOSH](https://cdc.gov/niosh/bulletin/2017/rops.html), [Penn State](https://extension.psu.edu/rollover-protection-for-farm-tractor-operators)).
 4. Isprazni radnu zonu od ljudi i životinja. Koristi obuću, zaštitu za oči i sluh i ostalu opremu prema poslu i uputstvu. Izvedi probu praznog hoda i zatim mali prolaz po pregledanom delu terena. Stani ako se priključak pomera, mašina proklizava ili se ponaša neočekivano.
 
 ## Bezbedno zaustavljanje i održavanje
@@ -38,7 +38,7 @@ Posle rada očisti i osuši opremu. Pregledaj da li je nešto labavo, istrošeno
 ## Kupovina, iznajmljivanje ili usluga
 
 1. Iz probnog rada proceni sate godišnje. Uključi put do površine, okretanje, promenu priključka i čišćenje.
-2. Za kupovinu zabeleži godišnji deo nabavne cene umanjen za očekivanu prodajnu vrednost, trošak finansiranja, skladištenja, održavanja, potrošnog materijala i rada. Za iznajmljivanje uračunaj transport, rok vraćanja, odgovornost za kvar i mogućnost rezervisanja baš kada tlo dozvoli rad.
+2. Za kupovinu zabeleži godišnji deo nabavne cene umanjen za očekivanu prodajnu vrednost, kamatu na uloženi novac (u Purdueovom primeru 5% godišnje), osiguranje i smeštaj (oko 1 do 1,5% vrednosti godišnje) i popravke ([Purdue](https://ag.purdue.edu/commercialag/home/resource/2017/08/farm-machinery-costs-and-custom-rates), [Mississippi State](https://extension.msstate.edu/publications/farm-machinery-cost-calculations)), kao i potrošni materijal i rad. Za iznajmljivanje uračunaj transport, rok vraćanja, odgovornost za kvar i mogućnost rezervisanja baš kada tlo dozvoli rad.
 3. Uporedi ponudu izvođača za istu površinu i ishod. Usluga sa rukovaocem je korisna kada je posao redak, oprema specijalizovana ili teren zahteva iskustvo koje trenutno nemaš.
 
 | Posao i stanje tla | Oprema i priključak | Površina, prolaz i nagib | Utrošeni sati | Trošak kupovine, najma ili usluge | Ishod, kvar ili termin servisa |

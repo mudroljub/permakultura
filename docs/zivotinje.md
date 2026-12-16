@@ -21,6 +21,14 @@ Pregon je deo ograđenog terena u koji životinje puštaš na ograničeno vreme.
 3. Vreme povratka odredi prema obnovi trave i nosivosti tla. U suši uspori rotaciju i obezbedi krmu iz drugog izvora kad se paša slabo obnavlja. Broj grla i vreme boravka prilagodi raspoloživoj krmi. Pomeri pojilicu ili hranilicu kad se oko nje nagomila izmet ili izbije blato.
 4. Obeleži ishod. Za ispašu uporedi stanje travnog pokrivača i kore pre i posle ulaska. Za suzbijanje puževa ili drugih štetočina posmatraj i oštećenje biljaka, po mogućnosti uz susedni deo koji životinje nisu koristile. · [Kako voditi mali ogled](mali-ogledi.md)
 
+### Kokošji traktor
+
+Ovo je pokretni kavez bez dna koji svakog dana pomeraš na novo mesto. Kokoške tu plevle, đubre i rahle tlo, a zaštićene su od grabljivica. U trinaestomesečnom ogledu [Oregon State University](https://extension.oregonstate.edu/catalog/pub/em-9320-chicken-tractors-moveable-flocks-help-manage-orchard-pests) u organskom zasadu jabuke pokrovnost trave pod pokretnim kavezima tovnih pilića smanjila se za 9%, a na kontroli porasla za 23%. Na širokolisne korove nije bilo značajnog uticaja. Nosilje u slobodnijem pregonu bile su manje zaštićene, a grabljivice su smanjile jato. U organskoj proizvodnji proveri i propisani razmak između đubrenja živinskim stajnjakom i berbe. Pre gradnje proveri da li teren dozvoljava pomeranje i da li ćeš kavez zaista pomerati svaki dan.
+
+### Ispaša ispod voćaka
+
+Zep Holcer pušta životinje na terase sa voćkama da pojedu opali plod, pa se manje okreću stablima ([Holcer, *Sepp Holzer's Permaculture*](https://search.worldcat.org/oclc/694395083)). U [ogledu Michigan State University](https://d.lib.msu.edu/etd/25935) kokoške u zasadu jabuke jele su japanske bube i druge insekte, ali udeo oštećenih plodova nije bio manji. Ovce i koze ipak gule koru mladih stabala, pa štitnike postavi pre prvog puštanja.
+
 ## Higijena i hrana
 
 - Povrće koje se jede sirovo i područje gde se bere ili pakuje hrana drži van životinjskih prolaza. Tamo gde koristiš isti prostor u različitim delovima godine, unapred odredi raspored ispaše i berbe prema nameni i proceni rizika od kontakta sa izmetom.
@@ -42,6 +50,13 @@ Pregon je deo ograđenog terena u koji životinje puštaš na ograničeno vreme.
 ## Gotov ili samogradni kokošinjac
 
 Kod gotovog kokošinjca proveri za koliko odraslih ptica je predviđen, kako se provetrava i kako pristupaš gnezdima, prečkama i prostirci. Za samogradnju koristi nacrt ventilisanog zaklona i sastavi ram sa punim krovom, vratima za čišćenje i otvorima za vazduh osiguranim čvrstom metalnom mrežom. Pripremi suve prečke i gnezda, pristupačan ispust i zasun koji predator ne može da podigne. Pre useljenja pregledaj uglove, područje ispod vrata, ventilacione otvore i donju ivicu ispusta. Probaj sa zatvorenim vratima da li prostor i dalje ima ventilaciju i možeš li lako izvaditi zaprljanu prostirku.
+
+| Mera po kokoški | Okvirna vrednost | Izvor |
+|---|---|---|
+| Pod u kokošinjcu | oko 0,3 m² ako ima ispust, za krupne rase više | [Oregon State](https://extension.oregonstate.edu/catalog/pub/ec-1644-backyard-chicken-coop-design) |
+| Ispust | oko 1 m² | [Oregon State](https://extension.oregonstate.edu/catalog/pub/ec-1644-backyard-chicken-coop-design) |
+| Prečka | 15 do 25 cm dužine, oko 45 do 60 cm iznad poda | [Utah State](https://extension.usu.edu/poultry/research/housing-backyard-chickens), [Penn State](https://extension.psu.edu/small-scale-poultry-housing) |
+| Gnezdo | jedno na 4 do 5 kokošaka, oko 30 × 30 cm | [Utah State](https://extension.usu.edu/poultry/research/housing-backyard-chickens) |
 
 | Deo terena i životinje | Ulazak i izlazak | Pregled ograde i stabala | Stanje tla i vode | Odvajanje od berbe | Sledeći obilazak |
 |---|---|---|---|---|---|

@@ -24,16 +24,18 @@ Voćnjak posađen danas raste 30–60 godina, pa se planira za klimu kakva će b
 - **Živa zasena:** suncokret, kukuruz, topinambur ili grmovi gumi i pasji trn na jugozapadnoj strani mladih sadnica prvih godina; seku se kad voćka ojača.
 - Ne zasenjuj voćke trajno: za cvet i slatke plodove traže punu svetlost.
 
+U ogledu [Washington State University](https://pure.psu.edu/en/publications/shade-netting-reduces-sunburn-damage-and-soil-moisture-depletion-/) mreža sa 20% zasene na jabuci 'Granny Smith' povećala je udeo plodova bez opekotina na 92%, prema 51% bez mreže. Pregled istraživanja [Mupambi i saradnika (2018)](https://wpcdn.web.wsu.edu/cahnrs/uploads/sites/30/Mupambi-etal-2018-protective-netting-apple-review.pdf) navodi da pod mrežom raste lisna površina i porast mladara, a da je uticaj na kvalitet ploda nedosledan i više zavisi od vremena u toj godini nego od mreže.
+
 ## Kasni mraz
 
 ![Hladan vazduh se sliva u udolinu; dva termometra porede uslove na padini i u najnižem delu voćnjaka](slike/mraz-na-padini.svg)
 
-Kad blaga zima i topao mart pokrenu cvetanje ranije, mraz od –2 do –3 °C u aprilu uništi cvet.
+Kad blaga zima i topao mart pokrenu cvetanje ranije, mraz od –2 do –3 °C u aprilu uništi cvet. Otpornost zavisi od faze: zatvoren pupoljak podnosi niže temperature od otvorenog cveta i zametnutog ploda. [Penn State Extension](https://extension.psu.edu/frost-critical-temperatures-and-frost-protection) daje tablice kritičnih temperatura po vrstama i fazama. Za jabuku u punom cvetu oko –2 °C ošteti desetinu cvetova, a oko –4 °C gotovo sve.
 
 - **Položaj:** osetljive vrste na topliji, viši deo placa; nikad u mrazište (vidi [principi-i-planiranje.md](principi-i-planiranje.md)).
 - **Kasnocvetne sorte:** kod kajsije, breskve, badema i trešnje biraj kasnije sorte; jabuke i kruške su manje osetljive.
 - **Raznovrsnost:** vrste koje cvetaju kasno (dunja, mušmula, oskoruša, kaki, dud, šipak, kesten, orah sa kasnim listanjem) daju rod i u godinama kada mraz uzme ranije voće.
-- **Za mala stabla:** pokrivanje agrotekstilom preko noći kada se najavi mraz; zemlja ispod krošnje sabijena i vlažna (bez sveže pokošene trave) jer otpušta više toplote.
+- **Za mala stabla:** pokrivanje agrotekstilom preko noći kada se najavi mraz; zemlja ispod krošnje sabijena i vlažna (bez sveže pokošene trave) jer danju upije i noću otpusti više toplote ([FAO, pasivna zaštita od mraza](https://www.fao.org/4/y7223e/y7223e07.htm)).
 - **Dim i vatre** u voćnjaku pomažu samo pri slabom mrazu i bez vetra; nisu pouzdani.
 - Prati najave: aplikacije i RHMZ upozorenja za mraz; termometar na visini cveta u najnižoj tački voćnjaka.
 

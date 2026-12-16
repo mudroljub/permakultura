@@ -36,6 +36,8 @@ Posle pljuska obiđi krajeve redova i svaki prekid travnog pojasa. Nanosi na gor
 
 **Upijanje.** Jarak po izohipsi privremeno zadržava vodu u stabilnom delu padine. Za početnu proveru odredi površinu koja mu daje vodu i ispitaj upijanje na dubini planiranog dna. Ucrtaj i put kojim će višak otići kada se jarak napuni. Ako bezbednog izlaza nema, promeni položaj ili izaberi meru koja ne skuplja vodu. Postupak provere je u poglavlju [Upijanje vode i zaštita tla od erozije](oticanje-i-erozija.md#proveri-mesto-pre-upijajuće-leje).
 
+**Keyline.** Ovaj pristup raspoređuje vodu iz udolina ka grebenima, oranjem ili jarcima blago nagnutim od izohipse ([Yeomans, *Water for Every Farm*](https://matdisc.unitech.ac.pg/Record/70234/Details), [pojmovnik](pojmovi/teren-i-mikroklima.md)). Objavljenih ogleda koji izdvajaju učinak samog keyline oranja ima malo. Isto kao kod jarka, uspeh zavisi od upijanja i bezbednog izlaza viška vode. Na nepropusnom ili klizavom tlu voda koju zadržiš na padini može pogoršati stanje.
+
 **Odvođenje.** Jarak sa uzdužnim padom provodi vodu do stabilnog ispusta. Kad je dotok koncentrisan, proveri celu trasu i zaštitu dna na krivinama i prelazima. Ako je namena dovod kišnice do skladišta, pogledaj [bočni zahvat i taložnik](iskopani-bazen-za-kisnicu.md#bočni-zahvat-na-padini-i-taložnik).
 
 Obim dotoka prvo proceni na skici. Na 100 m² tokom kiše od 20 mm padne 2.000 l vode. Koliko od toga stigne do jarka zavisi od upijanja, pokrivača, prethodne vlažnosti i priliva sa drugih površina. Za probu na stabilnom tlu odaberi mali, jasno ograničen sliv. Uz kuću, put ili nestabilnu padinu traži stručnu procenu pre zadržavanja ili preusmeravanja vode.
@@ -43,6 +45,8 @@ Obim dotoka prvo proceni na skici. Na 100 m² tokom kiše od 20 mm padne 2.000 l
 ## Zemljane terase i potporni zidovi
 
 Terasa ima radnu površinu i čelo prema sledećem, nižem nivou. Kod zemljane terase čelo je kosina koju treba oblikovati i zaštititi od spiranja. Potporni zid zadržava zemlju na strmijem čelu. Šira radna površina na istom nagibu obično traži dublji usek i viši nasip.
+
+[FAO priručnik za upravljanje slivovima](https://www.fao.org/4/ad083e/AD083e08.htm) preporučuje terase sa ravnom radnom površinom samo tamo gde je tlo dovoljno duboko: ručno građene na nagibima od 12% do 47%, a mašinski građene od 12% do 36%. Na blažim nagibima, ispod 12%, preporučuje jednostavnije mere poput širokih terasa, obrade i zatravljenih pojaseva po izohipsi.
 
 ![Poprečni presek zemljane terase. Na uzbrdnoj strani je usek, a na nizbrdnoj nasip sa zatravljenim čelom. Isprekidana linija pokazuje prvobitni nagib.](slike/zemljana-terasa-presek.svg)
 
@@ -53,6 +57,10 @@ Terasa ima radnu površinu i čelo prema sledećem, nižem nivou. Kod zemljane t
 5. **Zaštiti izloženo tlo odmah posle oblikovanja.** Odvoji trasu pristupa od ivice nasipa, ozeleni čelo i pregledaj ga posle prvog jačeg pljuska. Prati tragove spiranja, ispupčenja i sleganja, naročito gde se nasip nastavlja na prirodno tlo.
 
 Za malu samostalnu probu možeš napraviti zatravljeni pojas ili obeležiti uže leje popreko na padinu, uz zadržavanje postojećeg tla između njih. Za dublje useke, veće nasipe, strme padine i nivoe koji utiču na objekte ili put unapred dogovori stručnu procenu stabilnosti, količine iskopa i izlaza vode.
+
+### Terase sa upojnim jarkom (Holcer)
+
+Na imanju Krameterhof, na 1.100–1.500 m nadmorske visine, Zep Holcer je bagerom napravio niz terasa, jezeraca i vodenih tokova između voćnjaka i šumskih bašta ([Holcer, *Sepp Holzer's Permaculture*](https://search.worldcat.org/oclc/694395083)). Između terasa je jarak koji hvata vodu sa padine i pušta je da se upije u terasu. Životinje pasu na terasama i jedu opali plod. Holcer ne daje mere ni proporcije, pa za preseke, zbijanje i izlaz vode važe isti koraci kao iznad. Pre posla bagerom napravi jednu probnu terasu i posmatraj je posle jakih kiša.
 
 ## Kaskade i stepenasti prelivi
 

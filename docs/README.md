@@ -75,8 +75,8 @@ redirect_from:
 - [Povrtnjak u leji i posudi](povrtnjak.md)
 - [Višegodišnje povrće](visegodisnje-povrce.md)
 - [Združeno gajenje kultura](zdruzeno-gajenje.md)
-- [Produženje sezone gajenja](plastenik.md)
-- [Plastenici](tunelski-plastenici.md)
+- [Produženje sezone gajenja](produzenje-sezone.md)
+- [Plastenici](plastenici.md)
 - [Poluukopani staklenici](poluukopani-staklenici.md)
 
 ### Vinograd

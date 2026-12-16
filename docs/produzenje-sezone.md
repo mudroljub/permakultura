@@ -1,14 +1,19 @@
+---
+redirect_from:
+  - /plastenik.html
+---
+
 # Produženje sezone gajenja
 
 Izaberi koji usev i koju fazu želiš da zaštitiš. Pripremi metar, dva termometra sa beleženjem minimuma i maksimuma, etiketu useva i skicu terena. Izmeri mesto za leju i prolaz. Pogledaj senke u delu godine u kojem ćeš koristiti zaštitu i obeleži kuda voda otiče posle kiše.
 
-Za objekat u kojem možeš da stojiš i obrađuješ više leja pogledaj [Plastenici](tunelski-plastenici.md). Za upotrebu zimskog sunca i skladištenje toplote vidi [Poluukopani staklenici](poluukopani-staklenici.md).
+Za objekat u kojem možeš da stojiš i obrađuješ više leja pogledaj [Plastenici](plastenici.md). Za upotrebu zimskog sunca i skladištenje toplote vidi [Poluukopani staklenici](poluukopani-staklenici.md).
 
 ## Vrste
 
 | Pokrivač | Kada ga koristiti | Pre postavljanja proveri |
 |---|---|---|
-| Agrotekstil preko leje | Za privremenu zaštitu niskih kultura. | Propustljivost svetlosti i deklaraciju za zaštitu od mraza. Ostavi prostora za rast i učvrsti ivice. |
+| Agrotekstil preko leje | Za privremenu zaštitu niskih kultura. Okvirno, lak (oko 15 g/m²) štiti oko 1 °C, srednji (17–34 g/m²) 2–3 °C, a težak (50–75 g/m²) do oko 4 °C, ali propušta samo 30–50% svetla ([University of Maryland](https://extension.umd.edu/resource/row-covers/)). | Propustljivost svetlosti i deklaraciju za zaštitu od mraza. Ostavi prostora za rast i učvrsti ivice. Na suncu ispod pokrivača može biti 3–8 °C toplije nego napolju. |
 | Niski tunel | Za jednu leju, gde lukovi drže pokrivač odmaknut od biljaka. | Kako ćeš otvarati bočnu stranu ili krajeve i pristupiti zalivanju. Folija brže zadržava toplotu na suncu, pa zahteva pregled i otvaranje. |
 | Hladna leja sa poklopcem | Za malu površinu, uzgoj ili kaljenje rasada i zaštitu biljaka pogodnih za hladniji period. | Stabilnost poklopca u otvorenom položaju, provetravanje, svetlo i odvod vode. |
 | Visoki tunel ili plastenik | Za više leja, redovan rad u zaklonu i veći raspon sezonskih uslova. | Deklaraciju konstrukcije za vetar i sneg, način sidrenja, bočne ili gornje otvore, pristup za održavanje i redovno zalivanje. |

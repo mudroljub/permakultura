@@ -13,6 +13,8 @@ Pogledaj koliko dana ima od berbe do sledeće setve. Izaberi pokrov koji može d
 
 Kad se u leji ponavlja bolest, proveri porodice svih komponenti smeše. Kupusnjače u pokrovu i u glavnom usevu mogu deliti bolesti i štetočine. U smeši odmeri svaku komponentu prema preporuci za tu mešavinu. Brža ili gušće posejana vrsta može postati dominantna. Mahunarke vezuju azot uz odgovarajuće mikroorganizme. Dostupnost azota narednom usevu zavisi od mase, stadijuma i razlaganja.
 
+Prema [SARE priručniku o pokrovnim usevima](https://www.sare.org/publications/building-soils-for-better-crops/cover-crops), mahunarke u pokrovu obično daju oko 55–170 kg azota po hektaru. Najbolji zabeleženi rezultati za grahoricu i ozimi grašak su oko 170 kg/ha, a uobičajeni su niži. Za procenu na svojoj leji [SARE](https://sare.org/publications/managing-cover-crops-profitably/legume-cover-crops/hairy-vetch) za grahoricu navodi merenje sveže nadzemne mase. Preračunato u metričke jedinice: kilogrami sveže mase sa 1 m² puta 44 daju približno kilograme azota po hektaru koji će narednom usevu biti dostupni, a puta 88 ukupni azot u masi.
+
 ## Od setve do uklanjanja
 
 1. **Upiši datum sledeće setve ili sadnje.** Odbroj unazad vreme potrebno da prethodni pokrov završiš i pripremiš mesto. Za sitno seme predvidi čistu, ravnu traku. Kroz rahle ostatke je često lakše presaditi rasad.

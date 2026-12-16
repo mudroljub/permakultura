@@ -2,6 +2,8 @@
 
 Pre kupovine sadnice zapiši najslabije mesto planiranog položaja. Proveri da li je to mraz u cvetanju, voda koja dugo stoji, slab dotok vode leti, manjak sunca ili prostor za odraslu krošnju. U rasadniku pitaj za vrstu, sortu, podlogu, zrelost ploda za tvoju namenu i oprašivanje. Unesi odgovore u karticu i uporedi ih sa [uslovima terena](posmatranje-mikroklime.md) i [nalazom zemljišta](analiza-zemljista.md).
 
+Okvirno, po savetodavnim službama: dunja i većina kajsija rađaju i bez druge sorte, kod šljiva zavisi od tipa (japanske uglavnom traže oprašivača), a većina jabuka traži drugu sortu sa preklopljenim cvetanjem u blizini ([UC Master Gardeners](https://www.ucanr.edu/node/164662), [Michigan State](https://www.canr.msu.edu/home_gardening/uploads/files/Backyard-Fruit-Trees_2024-04-25-AA.pdf)). Do prvog roda kalemljena jabuka obično treba 3 do 7 godina, na slaboj podlozi kraće, kajsija 2 do 5, šljiva 3 do 6, a dunja 5 do 6 godina ([UConn](https://homegarden.cahnr.uconn.edu/factsheets/fruit-trees-that-fail-to-bear), [Iowa State](https://yardandgarden.extension.iastate.edu/faq/how-soon-will-newly-planted-fruit-tree-begin-bear-fruit)). Zato je pri obnovi voćnjaka važno ne seći rodna stabla pre nego što nova uđu u rod.
+
 Za sopstvenu proizvodnju sadnica pogledaj [izbor postupka razmnožavanja za svaku vrstu](razmnozavanje-vocaka.md#izbor-postupka-po-vrstama).
 
 ## Dunja

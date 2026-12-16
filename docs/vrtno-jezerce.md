@@ -22,6 +22,8 @@ Položaj obeleži crevom ili kanapom i proveri kote ruba crevnom vagom. Od gotov
 
 Za sadnju koristi označene biljke iz rasadnika i vrste prikladne lokalnim uslovima. Na vlažnom rubu možeš razmotriti vrbicu (*Lythrum salicaria*), na plitkoj polici situ (*Juncus effusus*), a za deo pod vodom rogolist (*Ceratophyllum demersum*). Proveri naziv, odraslu širinu i dubinu koju traži svaka biljka. Probaj mali broj jedinki i prati koliko se šire. Životinje i vodene larve pusti da same nasele mesto. Ako želiš stanište za vodozemce i sitne vodene beskičmenjake, malu baru ostavi bez riba, koje mogu jesti larve i smanjiti broj drugih stanovnika.
 
+Male bare nisu ukras bez značaja. U poljoprivrednom kraju južne Engleske [Williams i saradnici (2004)](https://eprints.soton.ac.uk/15414) poredili su reke, potoke, kanale i bare: bare su doprinele ukupnom broju vodenih vrsta kraja koliko i reke.
+
 ## Održavaj po sezonama
 
 - **Proleće.** Pogledaj ulaz i preliv posle jače kiše. Beleži da li ima larvi, punoglavaca ili insekata na istoj tački obale. Odloži zahvat tamo gde vidiš jaja ili mlade životinje.

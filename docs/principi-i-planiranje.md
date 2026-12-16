@@ -33,12 +33,27 @@ Za svaki deo napiši šta mu treba i šta može da pruži drugom delu. Na skici 
 
 Važne potrebe proveri i kada jedna veza zakaže. Za vodu proceni šta se dešava kad nema nove kiše, a mlad zasad i rasadnik istovremeno traže zalivanje. Ako zaliha tada ne pokriva planirani obim, smanji probnu površinu, promeni ritam po zonama ili obezbedi dopunu. Vlažnost tla proveri pre nego što proceniš koliko treba dodati.
 
+**Višak kao resurs.** Jedno od načela permakulture glasi da je problem ujedno i rešenje: puževi u bašti postaju hrana za patke, a orezane grane malč ili gorivo ([Holmgrenovi principi](https://permacultureprinciples.com/resources/free-downloads/)). Svaku takvu vezu proveri kao i ostale: koliko posla, hrane i nove štete donosi rešenje.
+
 <span id="zone"></span>
 <span id="plan-rasporeda"></span>
 
 ## Uporedi rasporede pre sadnje
 
 Napravi bar dve verzije iste skice. Mesta koja često obilaziš rasporedi prema stvarnom putu od ulaza, vode i alata. To je upotreba **zona**. Zabeleži broj odlazaka tokom dana ili nedelje. Obiđi oba zamišljena rasporeda sa kolicima ili opremom koju koristiš. Na oba ucrtaj senku odraslih krošnji i smerove spoljašnjih uticaja, odnosno **sektore**.
+
+Bil Molison (Bill Mollison) u priručniku [*Permaculture: A Designers' Manual*](https://search.worldcat.org/title/29481293) opisuje zone kao način da se rasporede ljudski rad, mašine, otpaci i gorivo. Ono što obilaziš češće ide bliže kući, a ono što obilaziš retko ide dalje. Uobičajena podela, prema [udžbeniku Oregon State University](https://open.oregonstate.education/permaculture/chapter/design-methods-resources/):
+
+| Zona | Šta je obično tu | Koliko često je obilaziš |
+|---|---|---|
+| 0 | Kuća ili radno mesto | Stalno |
+| 1 | Povrtnjak, začinsko bilje, rasad, kompost | Svakog dana |
+| 2 | Voćnjak, kokoške, veće leje | Nekoliko puta nedeljno |
+| 3 | Glavni usevi, pašnjak, voćnjak za preradu | Povremeno, u sezoni radova |
+| 4 | Poludivlji deo za ogrev, drvo i ispašu | Retko |
+| 5 | Divlji deo bez zahvata, za posmatranje | Gotovo nikad |
+
+Podela je polazna tačka, ne pravilo: na imanju sa dve lokacije svaka ima svoju nultu tačku, a zona zavisi od stvarnog puta, ne od kruga na papiru. Sektori su uticaji koji dolaze spolja: sunce leti i zimi, jak i hladan vetar, voda posle pljuska, požar, mraz, pogled koji želiš da zadržiš ili zakloniš i divlje životinje. Ucrtaj ih kao klinove iz pravca iz kog dolaze.
 
 | Raspored za probu | Kada ima smisla | Šta može da ga ograniči |
 |---|---|---|
@@ -83,6 +98,6 @@ Pri odluci o proširenju proveri tri ishoda. Da li tlo ostaje pokriveno i voda i
 | Iskoristi ili dopuni zaklon i pokrov tla | [Vetrobrani](vetrobrani.md) · [Niže kulture između voćaka](nize-kulture.md) · [Uloga četinara u ekosistemu](uloga-cetinara.md) |
 | Složi kulture koje dele površinu ili napravi jestivi rub | [Združeno gajenje kultura](zdruzeno-gajenje.md) · [Voćne žive ograde](vocne-zive-ograde.md) |
 | Odredi ritam rada u rasadniku i probaj traku aromatičnog bilja | [Rasadnik četinara](rasadnik-cetinara.md) · [Sopstveni rasadnik](rasadnik.md) · [Gajenje aromatičnog bilja](aromaticno-bilje.md) |
-| Produži berbu i proveri koliko pomaže zimsko sunce | [Produženje sezone gajenja](plastenik.md) · [Plastenici](tunelski-plastenici.md) · [Poluukopani staklenici](poluukopani-staklenici.md) |
+| Produži berbu i proveri koliko pomaže zimsko sunce | [Produženje sezone gajenja](produzenje-sezone.md) · [Plastenici](plastenici.md) · [Poluukopani staklenici](poluukopani-staklenici.md) |
 | Obezbedi hranu i zaklon za korisne vrste | [Pčele, korisni insekti i ptice](oprasivaci.md) · [Šumska bašta](sumska-basta.md) |
 | Smesti berbu i vrati zdrave biljne ostatke u tlo | [Od berbe do skladišta](berba-i-prerada.md) · [Kućno kompostiranje biljnih ostataka](kucno-kompostiranje.md) |

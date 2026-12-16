@@ -8,6 +8,14 @@ Izaberi jednu sortu, odvoji nekoliko zdravih, tipičnih biljaka i obeleži ih pr
 2. **Obeleži više biljaka.** Izaberi zdrave biljke koje imaju osobine sorte i dobro napreduju u datim uslovima. Za očuvanje sorte broj biljaka prilagodi vrsti i cilju. Seme samo jednog velikog ploda predstavlja vrlo uzak izbor, naročito kod kultura koje se redovno oprašuju sa drugih biljaka. Seme sa biljaka sa sumnjivim simptomima izdvoji.
 3. **Proveri ko može da ih opraši.** Kod pasulja i paradajza rizik je niži, ali cvet mogu posećivati insekti. Kad želiš pouzdanu sortnu čistoću, koristi odgovarajući razmak, odvoji vreme cvetanja ili zaštiti pupoljak pre otvaranja finom, prozračnom vrećicom. Kod tikava proveri botaničku vrstu svih sorti u blizini. Tikvica, patišon i neke bundeve pripadaju istoj vrsti (*Cucurbita pepo*) i mogu se ukrštati. Izbor vrsta i cvetova pravi se pre zametanja ploda.
 
+| Kultura | Način oprašivanja | Razmak između sorti za kućno seme | Broj matičnih biljaka |
+|---|---|---|---|
+| Paradajz | pretežno samooprašivanje | oko 3 m; više za stare sorte sa krompirastim listom | 6 do 10 |
+| Pasulj | pretežno samooprašivanje | oko 3 m | 6 do 10 |
+| Tikve iste vrste | insekti | do oko 800 m, ili ručno oprašivanje | bar 10 |
+
+Razmaci su iz tabela [UGA Extension](https://fieldreport.caes.uga.edu/wp-content/uploads/2025/08/C-1242_1.pdf) i [UC Master Gardeners](https://ucanr.edu/sites/MontereyBayMasterGardeners/files/269192.pdf), a broj biljaka po [MOFGA](https://www.mofga.org/?p=22218). Izvori se razlikuju, naročito za tikve, pa su brojevi okvirni. Na malom imanju je ručno oprašivanje tikve sigurnije od traženja razmaka.
+
 ## Paradajz, pasulj i tikva
 
 | Kultura | Kada uzmeš | Kako pripremiš |

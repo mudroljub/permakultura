@@ -15,7 +15,9 @@ Izaberi sunčan deo sa dobrom drenažom, van mesta gde se voda zadržava nakon k
 | Ruzmarin (*Salvia rosmarinus*) | Manja grupa na zaklonjenom mestu i rezervne matične biljke u posudama za prezimljavanje u zaštićenom prostoru. Odluku o većoj sadnji u zemlji odloži do rezultata posle zime. |
 | Majčina dušica ili žalfija | Jedna dopunska vrsta ako već postoji namena i termin prerade. Vodi je kao posebnu seriju. |
 
-Lavandu i lavandin biraj prema nameni, dostupnim sortama i lokalnom iskustvu. Ruzmarin može biti osetljiv na zimu i traži proveru na samoj parceli.
+Lavandu i lavandin biraj prema nameni, dostupnim sortama i lokalnom iskustvu. Ruzmarin može biti osetljiv na zimu i traži proveru na samoj parceli. RHS većinu sorti ruzmarina svrstava u grupu H4, koja podnosi najniže zimske temperature oko −5 do −10 °C, a samo poneke sorte u H5, do oko −15 °C ([RHS, ocene otpornosti](https://www.rhs.org.uk/plants/trials-awards/award-of-garden-merit/rhs-hardiness-rating)). Lavanda češće strada od duge zimske vlage u teškom tlu nego od samog mraza.
+
+Za probni red Ontario navodi razmak od 50 do 80 cm u redu i 1 do 3 m između redova ([OMAFRA](https://omafra.gov.on.ca/CropOp/en/herbs/lavender.html)). Ako planiraš destilaciju, okvirni prinos ulja po hektaru je za pravu lavandu oko 8 do 30 kg, a za lavandin oko 40 do 220 kg, zavisno od mesta, nege i sorte ([Teagasc](https://teagasc.ie/wp-content/uploads/media/website/rural-economy/rural-development/diversification/12---Lavender-Flower--Oil-Production.pdf)). Na 100 m² to je za pravu lavandu oko 80 do 300 g ulja, pa sopstvena oprema retko ima računa bez većeg zasada.
 
 ## Sadnja, zalivanje i rez
 

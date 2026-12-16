@@ -4,6 +4,7 @@
 
 1. Slama (malč). 
 - Sloj slame, sečke, kore ili pokošene trave smanjuje isparavanje, potiskuje korov, hladi tlo. Ne nabijati uz stablo, jer vlaga uz koru podstiče trulež i privlači glodare.
+- Koliko: [FAO-56](https://www.fao.org/4/x0490E/x0490e0g.htm) kao grubu procenu navodi da organski malč smanjuje isparavanje sa tla za oko 5% na svakih 10% pokrivene površine. Ako je pokrivena polovina površine, isparavanje je manje za oko 25%. Ista smernica važi samo za isparavanje sa tla; vodu koju troši sama biljka malč ne smanjuje.
 
 2. Đubrenje. 
 - Kompost i stajnjak poboljšavaju strukturu tla da bolje upija i duže drži vodu.

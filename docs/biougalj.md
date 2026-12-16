@@ -2,6 +2,8 @@
 
 Biougalj nastaje termičkom obradom biomase uz ograničen pristup kiseonika. Efekat u zemljištu zavisi od sirovine, obrade, pH i drugih osobina proizvoda, zemljišta i količine.
 
+Metaanaliza poljskih ogleda [Jeffery i saradnika (2017)](https://doaj.org/article/17368025b8b843ccb0561bde3d310c04) našla je da biougalj u tropima povećava prinos u proseku za 25%, uglavnom na kiselim, siromašnim zemljištima, gde deluje kao krečenje i đubrenje. U umerenom pojasu prinos se u proseku nije menjao. Na plodnom zemljištu umerenog pojasa zato ne očekuj veći prinos, već biougalj probaj samo uz kontrolni deo.
+
 ## Izbor biouglja
 
 Za probu izaberi proizvod namenjen unošenju u zemljište, poznate sirovine i deklarisanih osobina. Proveri pH, udeo pepela, moguće kontaminante i preporuku za doziranje. Orezano granje možeš i usitniti za površinski malč. · [Pokrivanje tla sečkom](zemljiste.md#malč)
